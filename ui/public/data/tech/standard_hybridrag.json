@@ -1,13 +1,13 @@
 {
-  "built_at": "2026-11-23",
+  "built_at": "2026-11-30",
   "technology": {
     "aliases": [
       "HybridRAG",
       "Hybrid RAG"
     ],
-    "attention": 9.755,
+    "attention": 10.337,
     "attention_cohort": null,
-    "attention_raw": 9.755,
+    "attention_raw": 10.337,
     "confidence": 1.0,
     "configuration": {
       "A1": "passage",
@@ -338,10 +338,18 @@
         "type": "publication",
         "value": "venue=International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR); peer_reviewed=true; cited_by=2029; year=2009; citation_velocity=9.755",
         "value_en": null
+      },
+      {
+        "fetched_at": "2026-11-30",
+        "obtained_by": "auto",
+        "source": "https://openalex.org/W2148972377",
+        "type": "publication",
+        "value": "venue=International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR); peer_reviewed=true; cited_by=2150; year=2009; citation_velocity=10.337",
+        "value_en": null
       }
     ],
     "evidence_basis": "computed",
-    "evidence_count": 20,
+    "evidence_count": 21,
     "family": "D",
     "first_published": "2009",
     "groups": [

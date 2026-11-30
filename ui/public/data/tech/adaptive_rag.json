@@ -1,10 +1,10 @@
 {
-  "built_at": "2026-11-23",
+  "built_at": "2026-11-30",
   "technology": {
     "aliases": [],
-    "attention": 3.961,
+    "attention": 3.958,
     "attention_cohort": "2024",
-    "attention_raw": 32.618,
+    "attention_raw": 33.471,
     "confidence": 1.0,
     "configuration": {
       "A1": "passage",
@@ -384,10 +384,18 @@
         "type": "publication",
         "value": "venue=Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT); peer_reviewed=true; cited_by=1109; year=2024; citation_velocity=32.618",
         "value_en": null
+      },
+      {
+        "fetched_at": "2026-11-30",
+        "obtained_by": "auto",
+        "source": "https://openalex.org/W4401042753",
+        "type": "publication",
+        "value": "venue=Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT); peer_reviewed=true; cited_by=1138; year=2024; citation_velocity=33.471",
+        "value_en": null
       }
     ],
     "evidence_basis": "computed",
-    "evidence_count": 22,
+    "evidence_count": 23,
     "family": "D",
     "first_published": "2024",
     "groups": [

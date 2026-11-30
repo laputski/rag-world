@@ -1,10 +1,10 @@
 {
-  "built_at": "2026-11-23",
+  "built_at": "2026-11-30",
   "technology": {
     "aliases": [],
-    "attention": 1.996,
+    "attention": 1.999,
     "attention_cohort": "2024",
-    "attention_raw": 16.438,
+    "attention_raw": 16.906,
     "confidence": 1.0,
     "configuration": {
       "A1": "passage",
@@ -230,10 +230,18 @@
         "type": "publication",
         "value": "venue=arXiv (Cornell University); peer_reviewed=false; cited_by=526; year=2024; citation_velocity=16.438",
         "value_en": null
+      },
+      {
+        "fetched_at": "2026-11-30",
+        "obtained_by": "auto",
+        "source": "https://openalex.org/W4392930030",
+        "type": "publication",
+        "value": "venue=arXiv; peer_reviewed=false; cited_by=541; year=2024; citation_velocity=16.906",
+        "value_en": null
       }
     ],
     "evidence_basis": "computed",
-    "evidence_count": 11,
+    "evidence_count": 12,
     "family": "I",
     "first_published": "2024-03",
     "groups": [

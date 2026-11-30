@@ -1,10 +1,10 @@
 {
-  "built_at": "2026-11-23",
+  "built_at": "2026-11-30",
   "technology": {
     "aliases": [],
-    "attention": 0.805,
+    "attention": 0.793,
     "attention_cohort": "2025",
-    "attention_raw": 3.947,
+    "attention_raw": 4.053,
     "confidence": 1.0,
     "configuration": {},
     "configuration_inapplicable": [],
@@ -264,10 +264,18 @@
         "type": "publication",
         "value": "venue=Lecture notes in computer science; peer_reviewed=true; cited_by=75; year=2025; citation_velocity=3.947",
         "value_en": null
+      },
+      {
+        "fetched_at": "2026-11-30",
+        "obtained_by": "auto",
+        "source": "https://openalex.org/W4409166754",
+        "type": "publication",
+        "value": "venue=Lecture notes in computer science; peer_reviewed=true; cited_by=77; year=2025; citation_velocity=4.053",
+        "value_en": null
       }
     ],
     "evidence_basis": "computed",
-    "evidence_count": 15,
+    "evidence_count": 16,
     "family": null,
     "first_published": "2025",
     "groups": [],

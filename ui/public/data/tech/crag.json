@@ -1,12 +1,12 @@
 {
-  "built_at": "2026-11-23",
+  "built_at": "2026-11-30",
   "technology": {
     "aliases": [
       "Corrective RAG"
     ],
-    "attention": 9.376,
+    "attention": 9.603,
     "attention_cohort": "2024",
-    "attention_raw": 77.2,
+    "attention_raw": 81.2,
     "confidence": 1.0,
     "configuration": {
       "A1": "passage",
@@ -339,10 +339,18 @@
         "type": "publication",
         "value": "venue=ACL Anthology; peer_reviewed=true; cited_by=772; year=2026; citation_velocity=77.2",
         "value_en": null
+      },
+      {
+        "fetched_at": "2026-11-30",
+        "obtained_by": "auto",
+        "source": "https://openalex.org/W4410705984",
+        "type": "publication",
+        "value": "venue=ACL Anthology; peer_reviewed=true; cited_by=812; year=2026; citation_velocity=81.2",
+        "value_en": null
       }
     ],
     "evidence_basis": "computed",
-    "evidence_count": 21,
+    "evidence_count": 22,
     "family": "A",
     "first_published": "2024",
     "groups": [

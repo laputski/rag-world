@@ -1,10 +1,10 @@
 {
-  "built_at": "2026-11-23",
+  "built_at": "2026-11-30",
   "technology": {
     "aliases": [
       "Language-Aware Multilingual Alignment Reranker"
     ],
-    "attention": 0.588,
+    "attention": 0.526,
     "attention_cohort": "2026",
     "attention_raw": 0.5,
     "barriers": "Просто предпочесть язык запроса нельзя: так теряется смысловая относимость, ради которой переранжировщик и нужен. Оценки относимости к тому же несопоставимы между языками.",
@@ -182,10 +182,18 @@
         "type": "publication",
         "value": "venue=arXiv (Cornell University); peer_reviewed=false; cited_by=2; year=2026; citation_velocity=0.5",
         "value_en": null
+      },
+      {
+        "fetched_at": "2026-11-30",
+        "obtained_by": "auto",
+        "source": "https://openalex.org/W7171352433",
+        "type": "publication",
+        "value": "venue=arXiv; peer_reviewed=false; cited_by=2; year=2026; citation_velocity=0.5",
+        "value_en": null
       }
     ],
     "evidence_basis": "computed",
-    "evidence_count": 3,
+    "evidence_count": 4,
     "family": null,
     "first_published": "2026-07",
     "groups": [

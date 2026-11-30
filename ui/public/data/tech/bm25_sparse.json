@@ -1,12 +1,12 @@
 {
-  "built_at": "2026-11-23",
+  "built_at": "2026-11-30",
   "technology": {
     "aliases": [
       "BM25"
     ],
-    "attention": 39.354,
+    "attention": 41.0,
     "attention_cohort": null,
-    "attention_raw": 39.354,
+    "attention_raw": 41.0,
     "confidence": 1.0,
     "configuration": {
       "A1": "passage",
@@ -195,10 +195,18 @@
         "type": "publication",
         "value": "venue=Foundations and Trends® in Information Retrieval; peer_reviewed=true; cited_by=8107; year=2009; citation_velocity=39.354",
         "value_en": null
+      },
+      {
+        "fetched_at": "2026-11-30",
+        "obtained_by": "auto",
+        "source": "https://openalex.org/W4252076394",
+        "type": "publication",
+        "value": "venue=Foundations and Trends® in Information Retrieval; peer_reviewed=true; cited_by=8446; year=2009; citation_velocity=41.0",
+        "value_en": null
       }
     ],
     "evidence_basis": "computed",
-    "evidence_count": 19,
+    "evidence_count": 20,
     "family": null,
     "first_published": null,
     "groups": [

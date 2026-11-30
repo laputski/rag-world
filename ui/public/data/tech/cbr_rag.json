@@ -1,12 +1,12 @@
 {
-  "built_at": "2026-11-23",
+  "built_at": "2026-11-30",
   "technology": {
     "aliases": [
       "CBR-RAG"
     ],
-    "attention": 1.177,
+    "attention": 1.215,
     "attention_cohort": "2024",
-    "attention_raw": 9.69,
+    "attention_raw": 10.276,
     "confidence": 1.0,
     "configuration": {
       "A1": "passage",
@@ -285,10 +285,18 @@
         "type": "publication",
         "value": "venue=Lecture notes in computer science; peer_reviewed=true; cited_by=281; year=2024; citation_velocity=9.69",
         "value_en": null
+      },
+      {
+        "fetched_at": "2026-11-30",
+        "obtained_by": "auto",
+        "source": "https://openalex.org/W4399932275",
+        "type": "publication",
+        "value": "venue=Lecture notes in computer science; peer_reviewed=true; cited_by=298; year=2024; citation_velocity=10.276",
+        "value_en": null
       }
     ],
     "evidence_basis": "computed",
-    "evidence_count": 17,
+    "evidence_count": 18,
     "family": null,
     "first_published": "2024-04",
     "groups": [

@@ -1,10 +1,10 @@
 {
-  "built_at": "2026-11-23",
+  "built_at": "2026-11-30",
   "technology": {
     "aliases": [],
-    "attention": 0.247,
+    "attention": 0.329,
     "attention_cohort": "2023",
-    "attention_raw": 7.2,
+    "attention_raw": 11.567,
     "confidence": 1.0,
     "configuration": {
       "A1": "passage",
@@ -237,10 +237,18 @@
         "type": "publication",
         "value": "venue=International Conference on Learning Representations; peer_reviewed=true; cited_by=216; year=2024; citation_velocity=7.2",
         "value_en": null
+      },
+      {
+        "fetched_at": "2026-11-30",
+        "obtained_by": "auto",
+        "source": "https://openalex.org/W4387322982",
+        "type": "publication",
+        "value": "venue=International Conference on Learning Representations; peer_reviewed=true; cited_by=347; year=2024; citation_velocity=11.567",
+        "value_en": null
       }
     ],
     "evidence_basis": "computed",
-    "evidence_count": 10,
+    "evidence_count": 11,
     "family": "I",
     "first_published": "2023-10",
     "groups": [

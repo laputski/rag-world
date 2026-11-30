@@ -1,10 +1,10 @@
 {
-  "built_at": "2026-11-23",
+  "built_at": "2026-11-30",
   "technology": {
     "aliases": [],
-    "attention": 1.402,
+    "attention": 1.467,
     "attention_cohort": "2025",
-    "attention_raw": 6.875,
+    "attention_raw": 7.5,
     "confidence": 1.0,
     "configuration": {
       "A1": "passage",
@@ -287,10 +287,26 @@
         "type": "publication",
         "value": "venue=AAAI 2026; peer_reviewed=true; citations_semantic_scholar=44; year=2025",
         "value_en": null
+      },
+      {
+        "fetched_at": "2026-11-30",
+        "obtained_by": "auto",
+        "source": "https://openalex.org/W7138190720",
+        "type": "publication",
+        "value": "venue=Proceedings of the AAAI Conference on Artificial Intelligence; peer_reviewed=true; cited_by=60; year=2026; citation_velocity=7.5",
+        "value_en": null
+      },
+      {
+        "fetched_at": "2026-11-30",
+        "obtained_by": "auto",
+        "source": "https://paperswithcode.co/api/v1/papers/2508.06105",
+        "type": "publication",
+        "value": "venue=AAAI 2026; peer_reviewed=true; citations_semantic_scholar=45; year=2025",
+        "value_en": null
       }
     ],
     "evidence_basis": "computed",
-    "evidence_count": 14,
+    "evidence_count": 16,
     "family": null,
     "first_published": "2025-08",
     "groups": [

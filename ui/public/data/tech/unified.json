@@ -1,8 +1,8 @@
 {
-  "built_at": "2026-11-23",
+  "built_at": "2026-11-30",
   "technology": {
     "aliases": [],
-    "attention": 0.147,
+    "attention": 0.132,
     "attention_cohort": "2026",
     "attention_raw": 0.125,
     "barriers": "Общее препятствие состоит в согласовании схем, и оно распадается на четыре части.\n\nПонятия, которыми описаны таблица, граф знаний и указатель представлений, надо свести к общим обозначениям, иначе одна и та же сущность окажется тремя разными. Порядок обращения к хранилищам надо планировать, потому что от того, какое опрашивается первым, зависит объём работы остальных. Упорядочить выдачу единым образом не удаётся напрямую: близость представлений, точное совпадение в таблице и число переходов по графу измеряются в несопоставимых величинах. Наконец, сведение всего к графу само по себе обходится дорого.",
@@ -167,10 +167,18 @@
         "type": "publication",
         "value": "venue=arXiv (Cornell University); peer_reviewed=false; cited_by=1; year=2026; citation_velocity=0.125",
         "value_en": null
+      },
+      {
+        "fetched_at": "2026-11-30",
+        "obtained_by": "auto",
+        "source": "https://openalex.org/W7140314965",
+        "type": "publication",
+        "value": "venue=arXiv; peer_reviewed=false; cited_by=1; year=2026; citation_velocity=0.125",
+        "value_en": null
       }
     ],
     "evidence_basis": "computed",
-    "evidence_count": 3,
+    "evidence_count": 4,
     "family": null,
     "first_published": "2026-03",
     "groups": [

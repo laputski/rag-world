@@ -6,7 +6,14 @@
     <language>ru</language>
     <link>https://ragworld.org/changes</link>
     <atom:link href="https://ragworld.org/data/feed.ru.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 23 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Дайджест за 2026-11-30</title>
+      <description>Собрано 88 свидетельств: 76 о публикациях, 7 о загрузках пакетов, 5 о репозиториях. Сейчас в реестре 76 записей. Уровень L0 у 4 записей, L1 у 20, L2 у 21, L3 у 23, L4 у 3, L5 у 3. У 2 записей уровень не вычислен, потому что свидетельств пока нет.</description>
+      <link>https://ragworld.org/digest</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">digest-2026-11-30</guid>
+    </item>
     <item>
       <title>Дайджест за 2026-11-23</title>
       <description>Поднялись в уровне DSPy с L1 до L2, RA-CM3 с L1 до L2, RA-DIT с L1 до L2, Step-Back Prompting с L1 до L2, Think-on-Graph с L1 до L2. Собрано 88 свидетельств: 73 о публикациях, 8 о репозиториях, 7 о загрузках пакетов. Сейчас в реестре 76 записей. Уровень L0 у 4 записей, L1 у 20, L2 у 21, L3 у 23, L4 у 3, L5 у 3. У 2 записей уровень не вычислен, потому что свидетельств пока нет.</description>
@@ -139,13 +146,6 @@
       <link>https://ragworld.org/digest</link>
       <pubDate>Mon, 10 Aug 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">digest-2026-08-10</guid>
-    </item>
-    <item>
-      <title>Дайджест за 2026-08-09</title>
-      <description>Впервые получили уровень Adaptive RAG, ArchRAG, CRAG, CausalRAG, ChatQA, ColBERT, ColPali, Dense X и ещё 40 записей — 48 записей. Поднялись в уровне: Adaptive RAG (L1 → L2), ArchRAG (L1 → L2), CausalRAG (L0 → L3), ChatQA (L1 → L2), Federated RAG (L0 → L3), FLARE (L1 → L2), HyDE (L1 → L2), IRCoT (L1 → L2) и ещё 11 записей. Добавлено 92 свидетельства (публикации — 65, репозитории — 11, загрузки пакетов — 7, присутствие во фреймворках — 5, промышленное применение — 4). Сейчас в реестре 54 записи: L0 — 9, L1 — 17, L2 — 18, L3 — 3, L5 — 1; у 6 записей уровень не вычислен — свидетельств пока нет.</description>
-      <link>https://ragworld.org/digest</link>
-      <pubDate>Sun, 09 Aug 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">digest-2026-08-09</guid>
     </item>
     <item>
       <title>Think-on-Graph: L1 &gt; L2</title>

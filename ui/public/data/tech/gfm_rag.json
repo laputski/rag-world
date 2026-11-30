@@ -1,12 +1,12 @@
 {
-  "built_at": "2026-11-23",
+  "built_at": "2026-11-30",
   "technology": {
     "aliases": [
       "Graph Foundation Model for RAG"
     ],
-    "attention": 1.344,
+    "attention": 1.396,
     "attention_cohort": "2025",
-    "attention_raw": 6.591,
+    "attention_raw": 7.136,
     "confidence": 1.0,
     "configuration": {
       "A1": "passage",
@@ -245,10 +245,18 @@
         "type": "publication",
         "value": "venue=neural information processing systems; peer_reviewed=true; cited_by=145; year=2025; citation_velocity=6.591",
         "value_en": null
+      },
+      {
+        "fetched_at": "2026-11-30",
+        "obtained_by": "auto",
+        "source": "https://openalex.org/W4407129024",
+        "type": "publication",
+        "value": "venue=neural information processing systems; peer_reviewed=true; cited_by=157; year=2025; citation_velocity=7.136",
+        "value_en": null
       }
     ],
     "evidence_basis": "computed",
-    "evidence_count": 8,
+    "evidence_count": 9,
     "family": null,
     "first_published": "2025-02",
     "groups": [

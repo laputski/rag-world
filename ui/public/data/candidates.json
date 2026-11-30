@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-11-23",
+  "built_at": "2026-11-30",
   "candidates": [
     {
       "abstract": "Rendering document text as images allows vision-language models to encode documents as visual tokens, which can reduce input sequence length compared with text input. This reduction in input length is particularly useful for reranking, where each query involves scoring multiple candidate documents and token savings apply to each candidate evaluation.",
@@ -371,6 +371,32 @@
       "source": "https://arxiv.org/abs/2409.15566",
       "tasks": [],
       "title": "GEM-RAG: Graphical Eigen Memories For Retrieval Augmented Generation",
+      "verdict": null
+    },
+    {
+      "abstract": "Large language models (LLMs) answer many diet and health questions but can state unsupported claims and cite sources that do not support them. We present SHAKTI (Smart Health Advisor for Knowledge-based Tailored Interventions), a conversational assistant that answers only from retrieved scholarly papers and exact food-composition data, and evaluate it with retrieval, generation, grounding, efficiency and contextawareness metrics.",
+      "arxiv_id": "2611.29988",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 4,
+        "signals": [
+          {
+            "code": "named"
+          },
+          {
+            "code": "mechanismStrong",
+            "count": 6
+          }
+        ]
+      },
+      "found_at": "2026-11-30",
+      "found_by": "archive",
+      "published": "2026-11-23",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2611.29988",
+      "tasks": [],
+      "title": "SHAKTI: Evidence-Grounded Conversational AI for Nutrition and Health",
       "verdict": null
     },
     {
@@ -1135,6 +1161,84 @@
       "source": "https://arxiv.org/abs/2405.16506",
       "tasks": [],
       "title": "GRAG: Graph Retrieval-Augmented Generation",
+      "verdict": null
+    },
+    {
+      "abstract": "Retrieval-augmented generation (RAG) improves the factuality of language models by grounding their responses in external knowledge, but it also exposes them to corpus poisoning attacks. Existing defenses are mainly designed for individual poisoning methods. Because these defenses rely heavily on the initially retrieved documents, they remain vulnerable to complex poisoning that combines multiple attack methods.",
+      "arxiv_id": "2611.36773",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 3,
+        "signals": [
+          {
+            "code": "named"
+          },
+          {
+            "code": "mechanismWeak",
+            "count": 3
+          }
+        ]
+      },
+      "found_at": "2026-11-30",
+      "found_by": "archive",
+      "published": "2026-11-27",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2611.36773",
+      "tasks": [],
+      "title": "ShieldRAG: A Robust RAG Defense Framework Against Complex Corpus-Poisoning Attacks",
+      "verdict": null
+    },
+    {
+      "abstract": "Knowledge-graph retrieval can improve multi-hop question answering in RAG systems. However, systems such as HippoRAG 2 walk the whole graph before they rank passages, and add retrieval-time LLM filtering and a dense-retrieval fallback. We ask how far a retriever gets if it stays local and walks out from the entities the question names.",
+      "arxiv_id": "2611.35414",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 3,
+        "signals": [
+          {
+            "code": "named"
+          },
+          {
+            "code": "mechanismWeak",
+            "count": 5
+          }
+        ]
+      },
+      "found_at": "2026-11-30",
+      "found_by": "archive",
+      "published": "2026-11-26",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2611.35414",
+      "tasks": [],
+      "title": "SHREK: Scoring Hop-chains for Retrieval of Evidence over Knowledge Graphs",
+      "verdict": null
+    },
+    {
+      "abstract": "Retrieval-augmented generation (RAG) ranks memory chunks by semantic similarity to the query. Many methods improve on this by learning from feedback on what was retrieved, but each is a separate heuristic, with no account of when it is the right choice. We introduce BRAG, a generative model of retrieval with use.",
+      "arxiv_id": "2611.31656",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 3,
+        "signals": [
+          {
+            "code": "named"
+          },
+          {
+            "code": "mechanismWeak",
+            "count": 5
+          }
+        ]
+      },
+      "found_at": "2026-11-30",
+      "found_by": "archive",
+      "published": "2026-11-23",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2611.31656",
+      "tasks": [],
+      "title": "BRAG: Bayesian Retrieval Augmented Generation",
       "verdict": null
     },
     {
@@ -2833,6 +2937,226 @@
       "source": "https://arxiv.org/abs/2410.20724",
       "tasks": [],
       "title": "Simple Is Effective: The Roles of Graphs and Large Language Models in Knowledge-Graph-Based Retrieval-Augmented Generation",
+      "verdict": null
+    },
+    {
+      "abstract": "In retrieval-augmented generation (RAG) scenarios, the prefill delay of long inputs to large language models (LLMs) is the dominant component of the time-to-first-token (TTFT). Reusing KV caches across different LLM inputs reduces this cost, but the resulting cross-context mismatch on reused chunks significantly degrades answer quality as it propagates through prefill attention into decode-time logits.",
+      "arxiv_id": "2611.36349",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 2,
+        "signals": [
+          {
+            "code": "named"
+          }
+        ]
+      },
+      "found_at": "2026-11-30",
+      "found_by": "archive",
+      "published": "2026-11-26",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2611.36349",
+      "tasks": [],
+      "title": "KVFocus: A Perturbation-Theoretic Token-Risk Score for Selective KV Cache Reuse in RAG",
+      "verdict": null
+    },
+    {
+      "abstract": "In retrieval-augmented generation (RAG), knowledge conflicts arise when retrieved contexts disagree with each other or with the model's parametric memory. Reinforcement Learning with Verifiable Rewards (RLVR) has emerged as a standard approach to address such conflicts. However, existing RLVR-based methods are typically formulated under a single-conflict assumption.",
+      "arxiv_id": "2611.35803",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 2,
+        "signals": [
+          {
+            "code": "named"
+          }
+        ]
+      },
+      "found_at": "2026-11-30",
+      "found_by": "archive",
+      "published": "2026-11-26",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2611.35803",
+      "tasks": [],
+      "title": "ReCon: Toward Balanced Learning under Inter-Context and Context-Memory Conflicts",
+      "verdict": null
+    },
+    {
+      "abstract": "Agentic memory is critical for accumulating and reusing experience in LLM agents across long interaction horizons and related tasks. While latent-memory approaches offer a compact representation of such experience without incurring additional context overhead, existing methods are designed to encode transient in-context states or rely on pre-trained modules that remain fixed at test time to inject experiential representations.",
+      "arxiv_id": "2611.35707",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 2,
+        "signals": [
+          {
+            "code": "named"
+          }
+        ]
+      },
+      "found_at": "2026-11-30",
+      "found_by": "archive",
+      "published": "2026-11-26",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2611.35707",
+      "tasks": [],
+      "title": "TIMA: Test-Time Internalization for Agentic Memory",
+      "verdict": null
+    },
+    {
+      "abstract": "Reranking and context compression are complementary strategies for identifying relevant document context in retrieval-augmented generation. Despite recent methods that combine both, their joint evaluation remains limited. Existing benchmarks measure end-task accuracy in clean retrieval settings, revealing little about why methods fail or how compression interacts with reranking. We introduce UniCoRn, a three-tier benchmark for unified evaluation of compression and reranking.",
+      "arxiv_id": "2611.35302",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 2,
+        "signals": [
+          {
+            "code": "named"
+          }
+        ]
+      },
+      "found_at": "2026-11-30",
+      "found_by": "archive",
+      "published": "2026-11-25",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2611.35302",
+      "tasks": [],
+      "title": "UniCoRn: A Benchmark for Unified Compression and Reranking",
+      "verdict": null
+    },
+    {
+      "abstract": "Existing defenses against indirect prompt injection in retrieval-augmented generation (RAG) are inherently reactive: prompt-engineering methods are often overridden by the injected instructions, while supervised detectors must be retrained for each new attack style. We propose a different paradigm: defend by maximizing relevance, not by detecting attacks. Our method, MINE, is training-free and attack-agnostic, and it also serves as a query-conditioned reranker.",
+      "arxiv_id": "2611.34188",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 2,
+        "signals": [
+          {
+            "code": "named"
+          }
+        ]
+      },
+      "found_at": "2026-11-30",
+      "found_by": "archive",
+      "published": "2026-11-25",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2611.34188",
+      "tasks": [],
+      "title": "MINE: A Training-Free Defense against Indirect Prompt Injection via Mutual Information and Embedding Variance",
+      "verdict": null
+    },
+    {
+      "abstract": "Retrieval-augmented generation (RAG) typically optimises evidence selection for semantic relevance, whereas compliance-sensitive long-form generation also requires evidence supporting explicit structural obligations. Semantically relevant retrieval may therefore omit information needed for mandatory downstream clauses.",
+      "arxiv_id": "2611.33497",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 2,
+        "signals": [
+          {
+            "code": "named"
+          }
+        ]
+      },
+      "found_at": "2026-11-30",
+      "found_by": "archive",
+      "published": "2026-11-24",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2611.33497",
+      "tasks": [],
+      "title": "CA-RAG: Constraint-Aligned Retrieval for Structurally Faithful Long-Form Generation",
+      "verdict": null
+    },
+    {
+      "abstract": "In some educational institutions, workflows such as the exam deferral process can be slow, inconvenient, and inconsistent, which creates the need to implement novel digital systems. This paper presents Schedulater, a mobile app for managing university exam deferrals. JAMN Bot is a Large Language Model (LLM)-powered chatbot integrated into Schedulater that provides context-aware support to help users understand the deferral process.",
+      "arxiv_id": "2611.32266",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 2,
+        "signals": [
+          {
+            "code": "named"
+          }
+        ]
+      },
+      "found_at": "2026-11-30",
+      "found_by": "archive",
+      "published": "2026-11-24",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2611.32266",
+      "tasks": [],
+      "title": "Unjamming Deferrals: Supporting Students Through JAMN Bot, a Mobile RAG-Grounded Policy Assistant",
+      "verdict": null
+    },
+    {
+      "abstract": "In the manufacturing domain, equipment maintenance tasks depend on expert knowledge. Their documentation is often stored in heterogeneous formats and sources. The enhancement of LLMs with Retrieval-Augmented Generation (RAG) is promising for bridging the scattered knowledge, but traditional vector-based RAG shows weaknesses with two characteristics which are common in real maintenance queries: complex causal chains and cross-domain synthesis.",
+      "arxiv_id": "2611.30588",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 2,
+        "signals": [
+          {
+            "code": "named"
+          }
+        ]
+      },
+      "found_at": "2026-11-30",
+      "found_by": "archive",
+      "published": "2026-11-23",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2611.30588",
+      "tasks": [],
+      "title": "SuSi-RAG: A Hybrid Graph RAG for Equipment Maintenance",
+      "verdict": null
+    },
+    {
+      "abstract": "Quality assessment is essential for determining whether changes to a Retrieval-Augmented Generation system improve or maintain its performance. However, existing evaluation approaches often rely on single-turn or single-hop interactions and therefore do not capture the complexity of multi-hop, multi-turn conversations. We introduce MH-RAG-DIVE, a dynamic interactive user simulation framework designed to evaluate RAG systems in more complex multi-hop and multi-turn settings.",
+      "arxiv_id": "2611.30335",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 2,
+        "signals": [
+          {
+            "code": "named"
+          }
+        ]
+      },
+      "found_at": "2026-11-30",
+      "found_by": "archive",
+      "published": "2026-11-23",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2611.30335",
+      "tasks": [],
+      "title": "MH-RAG-DIVE: Dynamic and Cost-Efficient Multi-Hop RAG Evaluation via Tree-Cached Dialogue Simulation",
+      "verdict": null
+    },
+    {
+      "abstract": "With the growing demand for large language model (LLM) services, optimizing LLM serving systems is becoming increasingly complex, and the bottleneck is no longer predicting how a given configuration will perform. The harder problem is deciding what to investigate: which mechanisms matter for a workload, which configurations are worth testing, and what evidence a decision still needs.",
+      "arxiv_id": "2611.29255",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 2,
+        "signals": [
+          {
+            "code": "named"
+          }
+        ]
+      },
+      "found_at": "2026-11-30",
+      "found_by": "archive",
+      "published": "2026-11-22",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2611.29255",
+      "tasks": [],
+      "title": "NoeVera: Can Knowledge Guide Experiments and Experiments Refine Knowledge?",
       "verdict": null
     },
     {

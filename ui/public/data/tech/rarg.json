@@ -1,10 +1,10 @@
 {
-  "built_at": "2026-11-23",
+  "built_at": "2026-11-30",
   "technology": {
     "aliases": [
       "Relevance-Aware RipGrep Search Agent"
     ],
-    "attention": 1.176,
+    "attention": 1.053,
     "attention_cohort": "2026",
     "attention_raw": 1.0,
     "barriers": "Относимость документа не позволяет ни отыскать нужное место в нём, ни составить ответ из частей, ни проверить его. Внутри длинного документа полезный отрывок теряется среди прочего содержания и в векторном пространстве не выделяется.",
@@ -221,10 +221,18 @@
         "type": "publication",
         "value": "venue=arXiv (Cornell University); peer_reviewed=false; cited_by=4; year=2026; citation_velocity=1.0",
         "value_en": null
+      },
+      {
+        "fetched_at": "2026-11-30",
+        "obtained_by": "auto",
+        "source": "https://openalex.org/W7171505919",
+        "type": "publication",
+        "value": "venue=arXiv; peer_reviewed=false; cited_by=4; year=2026; citation_velocity=1.0",
+        "value_en": null
       }
     ],
     "evidence_basis": "computed",
-    "evidence_count": 7,
+    "evidence_count": 8,
     "family": null,
     "first_published": "2026-07",
     "groups": [

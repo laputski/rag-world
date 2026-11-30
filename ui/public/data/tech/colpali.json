@@ -1,10 +1,10 @@
 {
-  "built_at": "2026-11-23",
+  "built_at": "2026-11-30",
   "technology": {
     "aliases": [],
-    "attention": 2.989,
+    "attention": 4.258,
     "attention_cohort": "2024",
-    "attention_raw": 24.611,
+    "attention_raw": 36.0,
     "confidence": 1.0,
     "configuration": {
       "A1": "page_image",
@@ -355,10 +355,26 @@
         "type": "publication",
         "value": "venue=ICLR 2025; peer_reviewed=true; citations_semantic_scholar=283; year=2024",
         "value_en": null
+      },
+      {
+        "fetched_at": "2026-11-30",
+        "obtained_by": "auto",
+        "source": "https://openalex.org/W4400373146",
+        "type": "publication",
+        "value": "venue=International Conference on Learning Representations; peer_reviewed=true; cited_by=648; year=2025; citation_velocity=36.0",
+        "value_en": null
+      },
+      {
+        "fetched_at": "2026-11-30",
+        "obtained_by": "auto",
+        "source": "https://paperswithcode.co/api/v1/papers/2407.01449",
+        "type": "publication",
+        "value": "venue=ICLR 2025; peer_reviewed=true; citations_semantic_scholar=289; year=2024",
+        "value_en": null
       }
     ],
     "evidence_basis": "computed",
-    "evidence_count": 25,
+    "evidence_count": 27,
     "family": "E",
     "first_published": "2024-07",
     "groups": [

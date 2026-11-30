@@ -1,10 +1,10 @@
 {
-  "built_at": "2026-11-23",
+  "built_at": "2026-11-30",
   "technology": {
     "aliases": [],
-    "attention": 15.526,
+    "attention": 16.421,
     "attention_cohort": null,
-    "attention_raw": 15.526,
+    "attention_raw": 16.421,
     "confidence": 1.0,
     "configuration": {
       "A1": "passage",
@@ -215,10 +215,18 @@
         "type": "publication",
         "value": "venue=International World Wide Web Conference (WWW); peer_reviewed=true; cited_by=295; year=2025; citation_velocity=15.526",
         "value_en": null
+      },
+      {
+        "fetched_at": "2026-11-30",
+        "obtained_by": "auto",
+        "source": "https://openalex.org/W4410089611",
+        "type": "publication",
+        "value": "venue=International World Wide Web Conference (WWW); peer_reviewed=true; cited_by=312; year=2025; citation_velocity=16.421",
+        "value_en": null
       }
     ],
     "evidence_basis": "computed",
-    "evidence_count": 10,
+    "evidence_count": 11,
     "family": "F",
     "first_published": null,
     "groups": [

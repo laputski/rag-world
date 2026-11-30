@@ -1,12 +1,12 @@
 {
-  "built_at": "2026-11-23",
+  "built_at": "2026-11-30",
   "count": 76,
   "technologies": [
     {
       "aliases": [],
-      "attention": 3.961,
+      "attention": 3.958,
       "attention_cohort": "2024",
-      "attention_raw": 32.618,
+      "attention_raw": 33.471,
       "confidence": 1.0,
       "configuration": {
         "A1": "passage",
@@ -223,10 +223,18 @@
           "type": "publication",
           "value": "venue=Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT); peer_reviewed=true; cited_by=1109; year=2024; citation_velocity=32.618",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W4401042753",
+          "type": "publication",
+          "value": "venue=Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT); peer_reviewed=true; cited_by=1138; year=2024; citation_velocity=33.471",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 22,
+      "evidence_count": 23,
       "family": "D",
       "first_published": "2024",
       "groups": [
@@ -427,7 +435,7 @@
         "ACM",
         "Maximem Synap"
       ],
-      "attention": 0.588,
+      "attention": 0.526,
       "attention_cohort": "2026",
       "attention_raw": 0.5,
       "confidence": 1.0,
@@ -483,10 +491,18 @@
           "type": "publication",
           "value": "venue=arXiv (Cornell University); peer_reviewed=false; cited_by=2; year=2026; citation_velocity=0.5",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W7170546313",
+          "type": "publication",
+          "value": "venue=arXiv; peer_reviewed=false; cited_by=2; year=2026; citation_velocity=0.5",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 3,
+      "evidence_count": 4,
       "family": null,
       "first_published": "2026-07",
       "groups": [
@@ -938,9 +954,9 @@
     },
     {
       "aliases": [],
-      "attention": 1.58,
+      "attention": 1.736,
       "attention_cohort": "2025",
-      "attention_raw": 7.75,
+      "attention_raw": 8.875,
       "confidence": 1.0,
       "configuration": {
         "A1": "summary_node",
@@ -1129,10 +1145,26 @@
           "type": "publication",
           "value": "venue=AAAI 2026; peer_reviewed=true; citations_semantic_scholar=45; year=2025",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W4407632367",
+          "type": "publication",
+          "value": "venue=Proceedings of the AAAI Conference on Artificial Intelligence; peer_reviewed=true; cited_by=71; year=2026; citation_velocity=8.875",
+          "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://paperswithcode.co/api/v1/papers/2502.09891",
+          "type": "publication",
+          "value": "venue=AAAI 2026; peer_reviewed=true; citations_semantic_scholar=46; year=2025",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 19,
+      "evidence_count": 21,
       "family": "B",
       "first_published": "2025-02",
       "groups": [
@@ -1267,9 +1299,9 @@
     },
     {
       "aliases": [],
-      "attention": 0.577,
+      "attention": 0.591,
       "attention_cohort": "2024",
-      "attention_raw": 4.75,
+      "attention_raw": 5.0,
       "confidence": 1.0,
       "configuration": {
         "B1": "multi_reformulation",
@@ -1363,10 +1395,18 @@
           "type": "publication",
           "value": "venue=arXiv (Cornell University); peer_reviewed=false; cited_by=114; year=2024; citation_velocity=4.75",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W4405030361",
+          "type": "publication",
+          "value": "venue=arXiv; peer_reviewed=false; cited_by=120; year=2024; citation_velocity=5.0",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 10,
+      "evidence_count": 11,
       "family": null,
       "first_published": "2024",
       "groups": [
@@ -1623,10 +1663,18 @@
           "type": "package_downloads",
           "value": "package=FlagEmbedding; version=1.4.2; downloads_last_month=477890",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://pypi.org/project/FlagEmbedding/",
+          "type": "package_downloads",
+          "value": "package=FlagEmbedding; version=1.4.2; downloads_last_month=471629",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 16,
+      "evidence_count": 17,
       "family": null,
       "first_published": null,
       "groups": [
@@ -1716,9 +1764,9 @@
       "aliases": [
         "BM25"
       ],
-      "attention": 39.354,
+      "attention": 41.0,
       "attention_cohort": null,
-      "attention_raw": 39.354,
+      "attention_raw": 41.0,
       "confidence": 1.0,
       "configuration": {
         "A1": "passage",
@@ -1907,10 +1955,18 @@
           "type": "publication",
           "value": "venue=Foundations and Trends® in Information Retrieval; peer_reviewed=true; cited_by=8107; year=2009; citation_velocity=39.354",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W4252076394",
+          "type": "publication",
+          "value": "venue=Foundations and Trends® in Information Retrieval; peer_reviewed=true; cited_by=8446; year=2009; citation_velocity=41.0",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 19,
+      "evidence_count": 20,
       "family": null,
       "first_published": null,
       "groups": [
@@ -1998,9 +2054,9 @@
     },
     {
       "aliases": [],
-      "attention": 0.38,
+      "attention": 0.409,
       "attention_cohort": "2025",
-      "attention_raw": 1.864,
+      "attention_raw": 2.091,
       "barriers": "Общее препятствие состоит в построении причинного графа, и оно распадается на четыре части.\n\nИзвлекать причинные связи из текста ненадёжно: причинность спорна и для людей, читающих тот же текст. Рассуждение о том, что произошло бы при отсутствии обстоятельства, обходится вычислительно дорого. Общепринятого способа соединить исчисление вмешательств по Джуде Перлу с порождением ответа языковой моделью нет. Наконец, проверка причинного графа требует знания предметной области и потому не поддаётся полной передаче машине.",
       "barriers_en": "The common obstacle is constructing the causal graph, and it falls into four parts.\n\nExtracting causal links from text is unreliable: causality is disputed even among people reading the same text. Reasoning about what would have happened in the absence of a circumstance is computationally expensive. There is no accepted way to join Judea Pearl's calculus of interventions to answer generation by a language model. Finally, validating a causal graph requires knowledge of the field and therefore cannot be handed over to a machine in full.",
       "confidence": 1.0,
@@ -2149,10 +2205,18 @@
           "type": "publication",
           "value": "venue=Findings of the Association for Computational Linguistics: ACL (Findings of ACL); peer_reviewed=true; cited_by=41; year=2025; citation_velocity=1.864",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W4412887679",
+          "type": "publication",
+          "value": "venue=Findings of the Association for Computational Linguistics: ACL (Findings of ACL); peer_reviewed=true; cited_by=46; year=2025; citation_velocity=2.091",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 14,
+      "evidence_count": 15,
       "family": null,
       "first_published": "2025",
       "groups": [
@@ -2320,9 +2384,9 @@
       "aliases": [
         "CBR-RAG"
       ],
-      "attention": 1.177,
+      "attention": 1.215,
       "attention_cohort": "2024",
-      "attention_raw": 9.69,
+      "attention_raw": 10.276,
       "confidence": 1.0,
       "configuration": {
         "A1": "passage",
@@ -2497,10 +2561,18 @@
           "type": "publication",
           "value": "venue=Lecture notes in computer science; peer_reviewed=true; cited_by=281; year=2024; citation_velocity=9.69",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W4399932275",
+          "type": "publication",
+          "value": "venue=Lecture notes in computer science; peer_reviewed=true; cited_by=298; year=2024; citation_velocity=10.276",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 17,
+      "evidence_count": 18,
       "family": null,
       "first_published": "2024-04",
       "groups": [
@@ -2628,9 +2700,9 @@
       "aliases": [
         "ChatQA 2"
       ],
-      "attention": 0.593,
+      "attention": 0.605,
       "attention_cohort": "2024",
-      "attention_raw": 4.882,
+      "attention_raw": 5.118,
       "confidence": 1.0,
       "configuration": {
         "A1": "passage",
@@ -2771,10 +2843,18 @@
           "type": "publication",
           "value": "venue=neural information processing systems; peer_reviewed=true; cited_by=166; year=2024; citation_velocity=4.882",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W4415798682",
+          "type": "publication",
+          "value": "venue=neural information processing systems; peer_reviewed=true; cited_by=174; year=2024; citation_velocity=5.118",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 13,
+      "evidence_count": 14,
       "family": null,
       "first_published": "2024-01",
       "groups": [
@@ -2850,9 +2930,9 @@
     },
     {
       "aliases": [],
-      "attention": 40.382,
+      "attention": 41.658,
       "attention_cohort": null,
-      "attention_raw": 40.382,
+      "attention_raw": 41.658,
       "confidence": 1.0,
       "configuration": {
         "A1": "passage",
@@ -3137,10 +3217,26 @@
           "type": "package_downloads",
           "value": "package=colbert-ai; version=0.2.22; downloads_last_month=159179",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W3021397474",
+          "type": "publication",
+          "value": "venue=International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR); peer_reviewed=true; cited_by=3166; year=2020; citation_velocity=41.658",
+          "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://pypi.org/project/colbert-ai/",
+          "type": "package_downloads",
+          "value": "package=colbert-ai; version=0.2.22; downloads_last_month=215368",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 31,
+      "evidence_count": 33,
       "family": "H",
       "first_published": "2021",
       "groups": [
@@ -3152,7 +3248,7 @@
       "kind": "technique",
       "level": "L4",
       "level_reason": {
-        "confidence": 0.812,
+        "confidence": 0.794,
         "evidence_basis": "computed",
         "missing": [
           "L5",
@@ -3327,9 +3423,9 @@
     },
     {
       "aliases": [],
-      "attention": 2.989,
+      "attention": 4.258,
       "attention_cohort": "2024",
-      "attention_raw": 24.611,
+      "attention_raw": 36.0,
       "confidence": 1.0,
       "configuration": {
         "A1": "page_image",
@@ -3566,10 +3662,26 @@
           "type": "publication",
           "value": "venue=ICLR 2025; peer_reviewed=true; citations_semantic_scholar=283; year=2024",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W4400373146",
+          "type": "publication",
+          "value": "venue=International Conference on Learning Representations; peer_reviewed=true; cited_by=648; year=2025; citation_velocity=36.0",
+          "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://paperswithcode.co/api/v1/papers/2407.01449",
+          "type": "publication",
+          "value": "venue=ICLR 2025; peer_reviewed=true; citations_semantic_scholar=289; year=2024",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 25,
+      "evidence_count": 27,
       "family": "E",
       "first_published": "2024-07",
       "groups": [
@@ -3833,9 +3945,9 @@
       "aliases": [
         "Corrective RAG"
       ],
-      "attention": 9.376,
+      "attention": 9.603,
       "attention_cohort": "2024",
-      "attention_raw": 77.2,
+      "attention_raw": 81.2,
       "confidence": 1.0,
       "configuration": {
         "A1": "passage",
@@ -4043,10 +4155,18 @@
           "type": "publication",
           "value": "venue=ACL Anthology; peer_reviewed=true; cited_by=772; year=2026; citation_velocity=77.2",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W4410705984",
+          "type": "publication",
+          "value": "venue=ACL Anthology; peer_reviewed=true; cited_by=812; year=2026; citation_velocity=81.2",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 21,
+      "evidence_count": 22,
       "family": "A",
       "first_published": "2024",
       "groups": [
@@ -4183,9 +4303,9 @@
     },
     {
       "aliases": [],
-      "attention": 0.318,
+      "attention": 0.279,
       "attention_cohort": "2023",
-      "attention_raw": 9.265,
+      "attention_raw": 9.794,
       "confidence": 1.0,
       "configuration": {
         "A1": "proposition",
@@ -4350,10 +4470,18 @@
           "type": "publication",
           "value": "venue=Conference on Empirical Methods in Natural Language Processing (EMNLP); peer_reviewed=true; cited_by=315; year=2024; citation_velocity=9.265",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W4404783040",
+          "type": "publication",
+          "value": "venue=Conference on Empirical Methods in Natural Language Processing (EMNLP); peer_reviewed=true; cited_by=333; year=2024; citation_velocity=9.794",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 16,
+      "evidence_count": 17,
       "family": "H",
       "first_published": "2023-12",
       "groups": [
@@ -4437,9 +4565,9 @@
     },
     {
       "aliases": [],
-      "attention": 1.479,
+      "attention": 1.45,
       "attention_cohort": "2023",
-      "attention_raw": 43.1,
+      "attention_raw": 50.967,
       "confidence": 1.0,
       "configuration": {
         "B1": "multi_reformulation",
@@ -4573,10 +4701,18 @@
           "type": "publication",
           "value": "venue=International Conference on Learning Representations; peer_reviewed=true; cited_by=1293; year=2024; citation_velocity=43.1",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W4387430850",
+          "type": "publication",
+          "value": "venue=International Conference on Learning Representations; peer_reviewed=true; cited_by=1529; year=2024; citation_velocity=50.967",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 12,
+      "evidence_count": 13,
       "family": null,
       "first_published": "2023",
       "groups": [
@@ -4664,7 +4800,7 @@
     },
     {
       "aliases": [],
-      "attention": 0.824,
+      "attention": 0.737,
       "attention_cohort": "2026",
       "attention_raw": 0.7,
       "barriers": "Общее препятствие состоит в ограниченности ресурсов устройства, и оно распадается на четыре части.\n\nПамять и вычислительная мощность телефона либо встроенного вычислителя ограничивают размер языковой модели, которую там можно запустить. Указатель, помещающийся в память устройства, не вмещает большого собрания, поэтому либо собрание урезается, либо указатель перестраивается. Память о предпочтениях пользователя, ради которой обработку на устройство и переносят, требует хранения и согласования между приложениями. Наконец, соотношение между размером модели и качеством ответа на устройстве жёстче, чем в облаке: уменьшение модели обходится дороже, потому что запаса мощности нет.",
@@ -4751,10 +4887,18 @@
           "type": "publication",
           "value": "venue=arXiv (Cornell University); peer_reviewed=false; cited_by=7; year=2026; citation_velocity=0.7",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W7129328134",
+          "type": "publication",
+          "value": "venue=arXiv; peer_reviewed=false; cited_by=7; year=2026; citation_velocity=0.7",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 6,
+      "evidence_count": 7,
       "family": null,
       "first_published": "2026-02",
       "groups": [
@@ -4894,7 +5038,7 @@
     },
     {
       "aliases": [],
-      "attention": 0.211,
+      "attention": 0.206,
       "attention_cohort": "2024",
       "attention_raw": 1.739,
       "confidence": 1.0,
@@ -4973,10 +5117,18 @@
           "type": "publication",
           "value": "venue=arXiv (Cornell University); peer_reviewed=false; cited_by=40; year=2024; citation_velocity=1.739",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W4405957635",
+          "type": "publication",
+          "value": "venue=arXiv; peer_reviewed=false; cited_by=40; year=2024; citation_velocity=1.739",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 5,
+      "evidence_count": 6,
       "family": "F",
       "first_published": "2024-12",
       "groups": [
@@ -5078,9 +5230,9 @@
     },
     {
       "aliases": [],
-      "attention": 0.439,
+      "attention": 0.446,
       "attention_cohort": "2024",
-      "attention_raw": 3.615,
+      "attention_raw": 3.769,
       "barriers": "Общее препятствие состоит в том, что пространство представляет собой новую модальность, и приёмы, выработанные для текста, к нему прямо не переносятся.\n\nТрёхмерные данные, то есть облака точек, нужно уложить в пространство представлений так, чтобы расстояние в нём отвечало расстоянию в помещении. Указатель приближённого поиска ближайших соседей для этого не годится, и требуются структуры пространственного поиска. Указатель, кроме того, должен работать на нескольких масштабах сразу, потому что вопрос бывает и о комнате, и о предмете на столе. Зрение, язык и геометрию нужно свести в одно извлечение. Наконец, робот видит обстановку лишь частично, поэтому запись о ней всегда неполна, а неполнота должна учитываться, а не замалчиваться.",
       "barriers_en": "The common obstacle is that space is a new modality, and techniques worked out for text do not carry over to it directly.\n\nThree-dimensional data, that is, point clouds, must be placed in a representation space so that distance within it corresponds to distance in the room. An approximate nearest neighbour index will not serve for this, and spatial search structures are required. The index must also work at several scales at once, because a question may be about a room or about an object on a table. Vision, language, and geometry must be brought into a single retrieval. Finally, a robot sees its surroundings only in part, so the record of them is always incomplete, and that incompleteness must be accounted for rather than passed over.",
       "confidence": 1.0,
@@ -5181,10 +5333,18 @@
           "type": "publication",
           "value": "venue=arXiv (Cornell University); peer_reviewed=false; cited_by=94; year=2024; citation_velocity=3.615",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W4403853662",
+          "type": "publication",
+          "value": "venue=arXiv; peer_reviewed=false; cited_by=98; year=2024; citation_velocity=3.769",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 8,
+      "evidence_count": 9,
       "family": null,
       "first_published": "2024-09",
       "groups": [
@@ -5392,7 +5552,7 @@
     },
     {
       "aliases": [],
-      "attention": 0.322,
+      "attention": 0.309,
       "attention_cohort": "2025",
       "attention_raw": 1.579,
       "barriers": "Общее препятствие состоит в противоречии между сохранением тайны и полезностью ответа, и оно распадается на четыре части.\n\nДифференциальная приватность, то есть добавление рассчитанного шума ради невозможности восстановить отдельную запись, ухудшает векторные представления и тем самым снижает полноту выдачи. Совместное обучение представлений требует передачи между участниками больших объёмов, потому что модели представлений велики. Само обращение с запросом небезопасно: и текст запроса, и возвращённое содержимое способны раскрыть охраняемые сведения. Наконец, схемы данных у разных участников различны, и сопоставлять их приходится до всякого поиска.",
@@ -5575,10 +5735,26 @@
           "type": "publication",
           "value": "venue=Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP); peer_reviewed=true; cited_by=29; year=2025; citation_velocity=1.318",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W4416981893",
+          "type": "publication",
+          "value": "venue=arXiv; peer_reviewed=false; cited_by=30; year=2025; citation_velocity=1.579",
+          "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W4416034993",
+          "type": "publication",
+          "value": "venue=Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP); peer_reviewed=true; cited_by=31; year=2025; citation_velocity=1.409",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 18,
+      "evidence_count": 20,
       "family": null,
       "first_published": "2025-04",
       "groups": [
@@ -5736,9 +5912,9 @@
     },
     {
       "aliases": [],
-      "attention": 1.431,
+      "attention": 1.241,
       "attention_cohort": "2023",
-      "attention_raw": 41.696,
+      "attention_raw": 43.63,
       "confidence": 1.0,
       "configuration": {
         "A1": "passage",
@@ -5951,10 +6127,18 @@
           "type": "publication",
           "value": "venue=Conference on Empirical Methods in Natural Language Processing (EMNLP); peer_reviewed=true; cited_by=1918; year=2023; citation_velocity=41.696",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W4389519118",
+          "type": "publication",
+          "value": "venue=Conference on Empirical Methods in Natural Language Processing (EMNLP); peer_reviewed=true; cited_by=2007; year=2023; citation_velocity=43.63",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 22,
+      "evidence_count": 23,
       "family": "A",
       "first_published": "2023",
       "groups": [
@@ -6113,9 +6297,9 @@
       "aliases": [
         "QuadGraph"
       ],
-      "attention": 0.262,
+      "attention": 0.559,
       "attention_cohort": "2025",
-      "attention_raw": 1.286,
+      "attention_raw": 2.857,
       "confidence": 1.0,
       "configuration": {
         "A1": "node_edge",
@@ -6227,10 +6411,18 @@
           "type": "publication",
           "value": "venue=International Conference on Learning Representations; peer_reviewed=true; cited_by=9; year=2026; citation_velocity=1.286",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W4415336418",
+          "type": "publication",
+          "value": "venue=International Conference on Learning Representations; peer_reviewed=true; cited_by=20; year=2026; citation_velocity=2.857",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 10,
+      "evidence_count": 11,
       "family": null,
       "first_published": "2025-09",
       "groups": [
@@ -6375,9 +6567,9 @@
       "aliases": [
         "Graph Foundation Model for RAG"
       ],
-      "attention": 1.344,
+      "attention": 1.396,
       "attention_cohort": "2025",
-      "attention_raw": 6.591,
+      "attention_raw": 7.136,
       "confidence": 1.0,
       "configuration": {
         "A1": "passage",
@@ -6475,10 +6667,18 @@
           "type": "publication",
           "value": "venue=neural information processing systems; peer_reviewed=true; cited_by=145; year=2025; citation_velocity=6.591",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W4407129024",
+          "type": "publication",
+          "value": "venue=neural information processing systems; peer_reviewed=true; cited_by=157; year=2025; citation_velocity=7.136",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 8,
+      "evidence_count": 9,
       "family": null,
       "first_published": "2025-02",
       "groups": [
@@ -6633,9 +6833,9 @@
     },
     {
       "aliases": [],
-      "attention": 1.186,
+      "attention": 1.198,
       "attention_cohort": "2024",
-      "attention_raw": 9.767,
+      "attention_raw": 10.133,
       "confidence": 1.0,
       "configuration": {
         "A1": "node_edge",
@@ -6723,10 +6923,18 @@
           "type": "publication",
           "value": "venue=arXiv (Cornell University); peer_reviewed=false; cited_by=293; year=2024; citation_velocity=9.767",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W4399253046",
+          "type": "publication",
+          "value": "venue=arXiv; peer_reviewed=false; cited_by=304; year=2024; citation_velocity=10.133",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 9,
+      "evidence_count": 10,
       "family": null,
       "first_published": "2024",
       "groups": [
@@ -6815,9 +7023,9 @@
     },
     {
       "aliases": [],
-      "attention": 0.318,
+      "attention": 0.323,
       "attention_cohort": "2024",
-      "attention_raw": 2.618,
+      "attention_raw": 2.735,
       "confidence": 1.0,
       "configuration": {
         "A3": "summary",
@@ -6930,10 +7138,18 @@
           "type": "publication",
           "value": "venue=Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP); peer_reviewed=true; cited_by=89; year=2024; citation_velocity=2.618",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W4404781346",
+          "type": "publication",
+          "value": "venue=Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP); peer_reviewed=true; cited_by=93; year=2024; citation_velocity=2.735",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 12,
+      "evidence_count": 13,
       "family": null,
       "first_published": "2024",
       "groups": [
@@ -7063,9 +7279,9 @@
       "aliases": [
         "HippoRAG 2"
       ],
-      "attention": 4.233,
+      "attention": 4.31,
       "attention_cohort": "2024",
-      "attention_raw": 34.853,
+      "attention_raw": 36.441,
       "confidence": 1.0,
       "configuration": {
         "A1": "passage",
@@ -7350,10 +7566,18 @@
           "type": "publication",
           "value": "venue=neural information processing systems; peer_reviewed=true; cited_by=1185; year=2024; citation_velocity=34.853",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W4415797504",
+          "type": "publication",
+          "value": "venue=neural information processing systems; peer_reviewed=true; cited_by=1239; year=2024; citation_velocity=36.441",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 31,
+      "evidence_count": 32,
       "family": "B",
       "first_published": "2024",
       "groups": [
@@ -7586,9 +7810,9 @@
     },
     {
       "aliases": [],
-      "attention": 28.261,
+      "attention": 29.5,
       "attention_cohort": null,
-      "attention_raw": 28.261,
+      "attention_raw": 29.5,
       "confidence": 1.0,
       "configuration": {
         "A1": "passage",
@@ -7801,10 +8025,18 @@
           "type": "publication",
           "value": "venue=Proceedings of the conference - Association for Computational Linguistics. Meeting; peer_reviewed=true; cited_by=1300; year=2023; citation_velocity=28.261",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W4385565351",
+          "type": "publication",
+          "value": "venue=Proceedings of the conference - Association for Computational Linguistics. Meeting; peer_reviewed=true; cited_by=1357; year=2023; citation_velocity=29.5",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 22,
+      "evidence_count": 23,
       "family": "G",
       "first_published": "2022",
       "groups": [
@@ -7929,9 +8161,9 @@
     },
     {
       "aliases": [],
-      "attention": 1.295,
+      "attention": 1.122,
       "attention_cohort": "2023",
-      "attention_raw": 37.739,
+      "attention_raw": 39.435,
       "confidence": 1.0,
       "configuration": {
         "A1": "passage",
@@ -8136,10 +8368,18 @@
           "type": "publication",
           "value": "venue=Proceedings of the conference - Association for Computational Linguistics. Meeting; peer_reviewed=true; cited_by=1736; year=2023; citation_velocity=37.739",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W4385571271",
+          "type": "publication",
+          "value": "venue=Proceedings of the conference - Association for Computational Linguistics. Meeting; peer_reviewed=true; cited_by=1814; year=2023; citation_velocity=39.435",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 21,
+      "evidence_count": 22,
       "family": "C",
       "first_published": "2023",
       "groups": [
@@ -8322,7 +8562,7 @@
     },
     {
       "aliases": [],
-      "attention": 0.823,
+      "attention": 0.802,
       "attention_cohort": "2024",
       "attention_raw": 6.778,
       "confidence": 1.0,
@@ -8589,7 +8829,7 @@
       "aliases": [
         "Language-Aware Multilingual Alignment Reranker"
       ],
-      "attention": 0.588,
+      "attention": 0.526,
       "attention_cohort": "2026",
       "attention_raw": 0.5,
       "barriers": "Просто предпочесть язык запроса нельзя: так теряется смысловая относимость, ради которой переранжировщик и нужен. Оценки относимости к тому же несопоставимы между языками.",
@@ -8655,10 +8895,18 @@
           "type": "publication",
           "value": "venue=arXiv (Cornell University); peer_reviewed=false; cited_by=2; year=2026; citation_velocity=0.5",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W7171352433",
+          "type": "publication",
+          "value": "venue=arXiv; peer_reviewed=false; cited_by=2; year=2026; citation_velocity=0.5",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 3,
+      "evidence_count": 4,
       "family": null,
       "first_published": "2026-07",
       "groups": [
@@ -8765,9 +9013,9 @@
     },
     {
       "aliases": [],
-      "attention": 0.729,
+      "attention": 0.755,
       "attention_cohort": "2024",
-      "attention_raw": 6.0,
+      "attention_raw": 6.385,
       "confidence": 1.0,
       "configuration": {
         "A1": "passage",
@@ -8884,10 +9132,18 @@
           "type": "publication",
           "value": "venue=arXiv (Cornell University); peer_reviewed=false; cited_by=156; year=2024; citation_velocity=6.0",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W4403882995",
+          "type": "publication",
+          "value": "venue=arXiv; peer_reviewed=false; cited_by=166; year=2024; citation_velocity=6.385",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 10,
+      "evidence_count": 11,
       "family": "H",
       "first_published": "2024",
       "groups": [
@@ -8965,9 +9221,9 @@
       "aliases": [
         "LEDGERMIND"
       ],
-      "attention": 2.353,
+      "attention": 2.368,
       "attention_cohort": "2026",
-      "attention_raw": 2.0,
+      "attention_raw": 2.25,
       "confidence": 1.0,
       "configuration": {
         "A1": "passage",
@@ -9026,10 +9282,18 @@
           "type": "publication",
           "value": "venue=arXiv (Cornell University); peer_reviewed=false; cited_by=8; year=2026; citation_velocity=2.0",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W7171998456",
+          "type": "publication",
+          "value": "venue=arXiv; peer_reviewed=false; cited_by=9; year=2026; citation_velocity=2.25",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 3,
+      "evidence_count": 4,
       "family": null,
       "first_published": "2026-07",
       "groups": [
@@ -9376,9 +9640,9 @@
       "aliases": [
         "Light-RAG"
       ],
-      "attention": 10.185,
+      "attention": 10.689,
       "attention_cohort": "2025",
-      "attention_raw": 49.955,
+      "attention_raw": 54.636,
       "confidence": 1.0,
       "configuration": {
         "A1": "passage",
@@ -9823,10 +10087,34 @@
           "type": "package_downloads",
           "value": "package=lightrag-hku; version=1.5.7; downloads_last_month=160071",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://github.com/HKUDS/LightRAG",
+          "type": "repository",
+          "value": "HKUDS/LightRAG: license=mit, last_push=2026-11-30, releases=yes",
+          "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W4416034797",
+          "type": "publication",
+          "value": "venue=Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP); peer_reviewed=true; cited_by=1202; year=2025; citation_velocity=54.636",
+          "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://pypi.org/project/lightrag-hku/",
+          "type": "package_downloads",
+          "value": "package=lightrag-hku; version=1.5.8; downloads_last_month=166521",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 51,
+      "evidence_count": 54,
       "family": "B",
       "first_published": "2025",
       "groups": [
@@ -9838,7 +10126,7 @@
       "kind": "architecture",
       "level": "L4",
       "level_reason": {
-        "confidence": 0.667,
+        "confidence": 0.625,
         "evidence_basis": "computed",
         "missing": [
           "L5",
@@ -9979,9 +10267,9 @@
     },
     {
       "aliases": [],
-      "attention": 1.402,
+      "attention": 1.467,
       "attention_cohort": "2025",
-      "attention_raw": 6.875,
+      "attention_raw": 7.5,
       "confidence": 1.0,
       "configuration": {
         "A1": "passage",
@@ -10126,10 +10414,26 @@
           "type": "publication",
           "value": "venue=AAAI 2026; peer_reviewed=true; citations_semantic_scholar=44; year=2025",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W7138190720",
+          "type": "publication",
+          "value": "venue=Proceedings of the AAAI Conference on Artificial Intelligence; peer_reviewed=true; cited_by=60; year=2026; citation_velocity=7.5",
+          "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://paperswithcode.co/api/v1/papers/2508.06105",
+          "type": "publication",
+          "value": "venue=AAAI 2026; peer_reviewed=true; citations_semantic_scholar=45; year=2025",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 14,
+      "evidence_count": 16,
       "family": null,
       "first_published": "2025-08",
       "groups": [
@@ -10279,9 +10583,9 @@
     },
     {
       "aliases": [],
-      "attention": 1.167,
+      "attention": 1.163,
       "attention_cohort": "2025",
-      "attention_raw": 5.722,
+      "attention_raw": 5.944,
       "confidence": 1.0,
       "configuration": {
         "A1": "passage",
@@ -10390,10 +10694,18 @@
           "type": "publication",
           "value": "venue=arXiv (Cornell University); peer_reviewed=false; cited_by=103; year=2025; citation_velocity=5.722",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W4414588074",
+          "type": "publication",
+          "value": "venue=arXiv; peer_reviewed=false; cited_by=107; year=2025; citation_velocity=5.944",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 9,
+      "evidence_count": 10,
       "family": "C",
       "first_published": "2025-05",
       "groups": [
@@ -10512,9 +10824,9 @@
       "aliases": [
         "Multi-Graph based Agentic Memory Architecture"
       ],
-      "attention": 9.059,
+      "attention": 8.316,
       "attention_cohort": "2026",
-      "attention_raw": 7.7,
+      "attention_raw": 7.9,
       "confidence": 1.0,
       "configuration": {
         "A1": "node_edge",
@@ -10727,10 +11039,26 @@
           "type": "publication",
           "value": "venue=ACL 2026; peer_reviewed=true; citations_semantic_scholar=67; year=2026",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W7166853577",
+          "type": "publication",
+          "value": "venue=Proceedings of the conference - Association for Computational Linguistics. Meeting; peer_reviewed=true; cited_by=79; year=2026; citation_velocity=7.9",
+          "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://paperswithcode.co/api/v1/papers/2601.03236",
+          "type": "publication",
+          "value": "venue=ACL 2026; peer_reviewed=true; citations_semantic_scholar=69; year=2026",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 22,
+      "evidence_count": 24,
       "family": null,
       "first_published": "2026-01",
       "groups": [
@@ -11042,9 +11370,9 @@
     },
     {
       "aliases": [],
-      "attention": 15.526,
+      "attention": 16.421,
       "attention_cohort": null,
-      "attention_raw": 15.526,
+      "attention_raw": 16.421,
       "confidence": 1.0,
       "configuration": {
         "A1": "passage",
@@ -11161,10 +11489,18 @@
           "type": "publication",
           "value": "venue=International World Wide Web Conference (WWW); peer_reviewed=true; cited_by=295; year=2025; citation_velocity=15.526",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W4410089611",
+          "type": "publication",
+          "value": "venue=International World Wide Web Conference (WWW); peer_reviewed=true; cited_by=312; year=2025; citation_velocity=16.421",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 10,
+      "evidence_count": 11,
       "family": "F",
       "first_published": null,
       "groups": [
@@ -11327,9 +11663,9 @@
       "aliases": [
         "GraphRAG"
       ],
-      "attention": 14.507,
+      "attention": 14.654,
       "attention_cohort": "2024",
-      "attention_raw": 119.452,
+      "attention_raw": 123.903,
       "confidence": 1.0,
       "configuration": {
         "A1": "summary_node",
@@ -11706,10 +12042,34 @@
           "type": "package_downloads",
           "value": "package=graphrag; version=3.3.0; downloads_last_month=43664",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://github.com/microsoft/graphrag",
+          "type": "repository",
+          "value": "microsoft/graphrag: license=mit, last_push=2026-11-30, releases=yes",
+          "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W4395686609",
+          "type": "publication",
+          "value": "venue=arXiv; peer_reviewed=false; cited_by=3841; year=2024; citation_velocity=123.903",
+          "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://pypi.org/project/graphrag/",
+          "type": "package_downloads",
+          "value": "package=graphrag; version=3.3.0; downloads_last_month=39861",
+          "value_en": null
         }
       ],
       "evidence_basis": "manual",
-      "evidence_count": 42,
+      "evidence_count": 45,
       "family": "B",
       "first_published": "2024",
       "groups": [
@@ -12129,9 +12489,9 @@
     },
     {
       "aliases": [],
-      "attention": 7.483,
+      "attention": 7.655,
       "attention_cohort": null,
-      "attention_raw": 7.483,
+      "attention_raw": 7.655,
       "confidence": 1.0,
       "configuration": {
         "A1": "passage",
@@ -12296,10 +12656,18 @@
           "type": "publication",
           "value": "venue=Conference on Empirical Methods in Natural Language Processing (EMNLP); peer_reviewed=true; cited_by=434; year=2022; citation_velocity=7.483",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W4385573236",
+          "type": "publication",
+          "value": "venue=Conference on Empirical Methods in Natural Language Processing (EMNLP); peer_reviewed=true; cited_by=444; year=2022; citation_velocity=7.655",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 16,
+      "evidence_count": 17,
       "family": "E",
       "first_published": "2022",
       "groups": [
@@ -12400,9 +12768,9 @@
     },
     {
       "aliases": [],
-      "attention": 108.085,
+      "attention": 117.024,
       "attention_cohort": null,
-      "attention_raw": 108.085,
+      "attention_raw": 117.024,
       "confidence": 1.0,
       "configuration": {
         "A1": "passage",
@@ -12599,10 +12967,26 @@
           "type": "publication",
           "value": "venue=EMNLP 2020 11; peer_reviewed=true; citations_semantic_scholar=8014; year=2020",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W3015883388",
+          "type": "publication",
+          "value": "venue=Conference on Empirical Methods in Natural Language Processing (EMNLP); peer_reviewed=true; cited_by=9596; year=2020; citation_velocity=117.024",
+          "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://paperswithcode.co/api/v1/papers/2004.04906",
+          "type": "publication",
+          "value": "venue=EMNLP 2020 11; peer_reviewed=true; citations_semantic_scholar=8074; year=2020",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 20,
+      "evidence_count": 22,
       "family": null,
       "first_published": null,
       "groups": [
@@ -12677,9 +13061,9 @@
       "aliases": [
         "neuro-symbolic"
       ],
-      "attention": 1.294,
+      "attention": 1.263,
       "attention_cohort": "2026",
-      "attention_raw": 1.1,
+      "attention_raw": 1.2,
       "barriers": "Общее препятствие состоит в том, что непрерывные представления и дискретный вывод устроены по-разному, и мост между ними приходится строить, а не брать готовым.\n\nЛогический вывод на больших графах разрастается по числу вариантов чрезвычайно быстро. Онтологию либо граф знаний надо построить и согласовать с текстовым собранием, а это либо ручной труд, либо дорогое извлечение языковой моделью. Общепринятого способа соединить поиск по близости представлений с запросами на языках описания знаний нет. Наконец, смешанное решение трудно отлаживать, потому что ошибка бывает и в поиске, и в выводе, и в переходе между ними.",
       "barriers_en": "The common obstacle is that continuous representations and discrete inference are built differently, so the bridge between them must be constructed rather than taken ready-made.\n\nLogical inference over large graphs expands in the number of alternatives extremely fast. An ontology or knowledge graph must be built and reconciled with the text collection, which means either manual labour or expensive extraction by a language model. There is no accepted way to join search by closeness of representations to queries in knowledge description languages. Finally, a mixed solution is hard to debug, because an error can lie in the search, in the inference, or in the passage between them.",
       "confidence": 1.0,
@@ -12820,10 +13204,18 @@
           "type": "publication",
           "value": "venue=IEEE Intelligent Systems; peer_reviewed=true; cited_by=11; year=2026; citation_velocity=1.1",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W7119922069",
+          "type": "publication",
+          "value": "venue=IEEE Intelligent Systems; peer_reviewed=true; cited_by=12; year=2026; citation_velocity=1.2",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 13,
+      "evidence_count": 14,
       "family": null,
       "first_published": "2026-01",
       "groups": [
@@ -13016,9 +13408,9 @@
     },
     {
       "aliases": [],
-      "attention": 1.019,
+      "attention": 1.04,
       "attention_cohort": "2025",
-      "attention_raw": 5.0,
+      "attention_raw": 5.318,
       "confidence": 1.0,
       "configuration": {
         "A1": "node_edge",
@@ -13255,10 +13647,26 @@
           "type": "publication",
           "value": "venue=Conference on Empirical Methods in Natural Language Processing (EMNLP); peer_reviewed=true; cited_by=110; year=2025; citation_velocity=5.0",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W4416035296",
+          "type": "publication",
+          "value": "venue=Conference on Empirical Methods in Natural Language Processing (EMNLP); peer_reviewed=true; cited_by=117; year=2025; citation_velocity=5.318",
+          "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://paperswithcode.co/api/v1/papers/2412.15235",
+          "type": "publication",
+          "value": "venue=EMNLP 2025; peer_reviewed=true; citations_semantic_scholar=68; year=2024",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 25,
+      "evidence_count": 27,
       "family": "B",
       "first_published": "2025",
       "groups": [
@@ -13700,10 +14108,26 @@
           "type": "package_downloads",
           "value": "package=opensearch-py; version=3.2.0; downloads_last_month=35205778",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://github.com/opensearch-project/OpenSearch",
+          "type": "repository",
+          "value": "opensearch-project/OpenSearch: license=apache-2.0, last_push=2026-11-30, releases=yes",
+          "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://pypi.org/project/opensearch-py/",
+          "type": "package_downloads",
+          "value": "package=opensearch-py; version=3.2.0; downloads_last_month=34809279",
+          "value_en": null
         }
       ],
       "evidence_basis": "manual",
-      "evidence_count": 31,
+      "evidence_count": 33,
       "family": null,
       "first_published": null,
       "groups": [
@@ -13799,9 +14223,9 @@
     },
     {
       "aliases": [],
-      "attention": 0.981,
+      "attention": 0.96,
       "attention_cohort": "2025",
-      "attention_raw": 4.81,
+      "attention_raw": 4.905,
       "confidence": 1.0,
       "configuration": {
         "A1": "node_edge",
@@ -14062,10 +14486,26 @@
           "type": "publication",
           "value": "venue=AAAI 2026; peer_reviewed=true; citations_semantic_scholar=115; year=2025",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W6948434932",
+          "type": "publication",
+          "value": "venue=Proceedings of the AAAI Conference on Artificial Intelligence; peer_reviewed=true; cited_by=103; year=2025; citation_velocity=4.905",
+          "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://paperswithcode.co/api/v1/papers/2502.14902",
+          "type": "publication",
+          "value": "venue=AAAI 2026; peer_reviewed=true; citations_semantic_scholar=117; year=2025",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 28,
+      "evidence_count": 30,
       "family": "B",
       "first_published": "2025",
       "groups": [
@@ -14251,7 +14691,7 @@
         "PIXELRAG",
         "Pixel RAG"
       ],
-      "attention": 2.353,
+      "attention": 2.105,
       "attention_cohort": "2026",
       "attention_raw": 2.0,
       "confidence": 1.0,
@@ -14324,10 +14764,18 @@
           "type": "publication",
           "value": "venue=arXiv (Cornell University); peer_reviewed=false; cited_by=10; year=2026; citation_velocity=2.0",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W7166706851",
+          "type": "publication",
+          "value": "venue=arXiv; peer_reviewed=false; cited_by=10; year=2026; citation_velocity=2.0",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 4,
+      "evidence_count": 5,
       "family": null,
       "first_published": "2026-06",
       "groups": [
@@ -14487,9 +14935,9 @@
     },
     {
       "aliases": [],
-      "attention": 0.805,
+      "attention": 0.793,
       "attention_cohort": "2025",
-      "attention_raw": 3.947,
+      "attention_raw": 4.053,
       "confidence": 1.0,
       "configuration": {},
       "configuration_inapplicable": [],
@@ -14617,10 +15065,18 @@
           "type": "publication",
           "value": "venue=Lecture notes in computer science; peer_reviewed=true; cited_by=75; year=2025; citation_velocity=3.947",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W4409166754",
+          "type": "publication",
+          "value": "venue=Lecture notes in computer science; peer_reviewed=true; cited_by=77; year=2025; citation_velocity=4.053",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 15,
+      "evidence_count": 16,
       "family": null,
       "first_published": "2025",
       "groups": [],
@@ -14683,9 +15139,9 @@
     },
     {
       "aliases": [],
-      "attention": 2.436,
+      "attention": 2.846,
       "attention_cohort": "2024",
-      "attention_raw": 20.061,
+      "attention_raw": 24.061,
       "confidence": 1.0,
       "configuration": {},
       "configuration_inapplicable": [],
@@ -14773,10 +15229,18 @@
           "type": "publication",
           "value": "venue=arXiv (Cornell University); peer_reviewed=false; cited_by=662; year=2024; citation_velocity=20.061",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W4391801218",
+          "type": "publication",
+          "value": "venue=arXiv; peer_reviewed=false; cited_by=794; year=2024; citation_velocity=24.061",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 10,
+      "evidence_count": 11,
       "family": "K",
       "first_published": "2024-02",
       "groups": [],
@@ -15115,10 +15579,26 @@
           "type": "package_downloads",
           "value": "package=qdrant-client; version=1.20.0; downloads_last_month=15790798",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://github.com/qdrant/qdrant",
+          "type": "repository",
+          "value": "qdrant/qdrant: license=apache-2.0, last_push=2026-11-30, releases=yes",
+          "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://pypi.org/project/qdrant-client/",
+          "type": "package_downloads",
+          "value": "package=qdrant-client; version=1.20.0; downloads_last_month=16413364",
+          "value_en": null
         }
       ],
       "evidence_basis": "manual",
-      "evidence_count": 30,
+      "evidence_count": 32,
       "family": null,
       "first_published": null,
       "groups": [
@@ -15248,9 +15728,9 @@
     },
     {
       "aliases": [],
-      "attention": 4.729,
+      "attention": 7.9,
       "attention_cohort": null,
-      "attention_raw": 4.729,
+      "attention_raw": 7.9,
       "confidence": 1.0,
       "configuration": {
         "A1": "passage",
@@ -15359,10 +15839,18 @@
           "type": "publication",
           "value": "venue=International Conference on Machine Learning; peer_reviewed=true; cited_by=227; year=2022; citation_velocity=4.729",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W4309953147",
+          "type": "publication",
+          "value": "venue=International Conference on Machine Learning; peer_reviewed=true; cited_by=316; year=2023; citation_velocity=7.9",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 9,
+      "evidence_count": 10,
       "family": null,
       "first_published": "2022-11",
       "groups": [
@@ -15466,9 +15954,9 @@
     },
     {
       "aliases": [],
-      "attention": 0.247,
+      "attention": 0.329,
       "attention_cohort": "2023",
-      "attention_raw": 7.2,
+      "attention_raw": 11.567,
       "confidence": 1.0,
       "configuration": {
         "A1": "passage",
@@ -15585,10 +16073,18 @@
           "type": "publication",
           "value": "venue=International Conference on Learning Representations; peer_reviewed=true; cited_by=216; year=2024; citation_velocity=7.2",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W4387322982",
+          "type": "publication",
+          "value": "venue=International Conference on Learning Representations; peer_reviewed=true; cited_by=347; year=2024; citation_velocity=11.567",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 10,
+      "evidence_count": 11,
       "family": "I",
       "first_published": "2023-10",
       "groups": [
@@ -15664,9 +16160,9 @@
     },
     {
       "aliases": [],
-      "attention": 0.354,
+      "attention": 0.365,
       "attention_cohort": "2024",
-      "attention_raw": 2.912,
+      "attention_raw": 3.088,
       "confidence": 1.0,
       "configuration": {
         "B1": "subquestion_decomposition",
@@ -15792,10 +16288,18 @@
           "type": "publication",
           "value": "venue=Findings of the Association for Computational Linguistics: ACL (Findings of ACL); peer_reviewed=true; cited_by=99; year=2024; citation_velocity=2.912",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W4402670862",
+          "type": "publication",
+          "value": "venue=Findings of the Association for Computational Linguistics: ACL (Findings of ACL); peer_reviewed=true; cited_by=105; year=2024; citation_velocity=3.088",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 14,
+      "evidence_count": 15,
       "family": null,
       "first_published": "2024",
       "groups": [
@@ -15905,9 +16409,9 @@
     },
     {
       "aliases": [],
-      "attention": 1.996,
+      "attention": 1.999,
       "attention_cohort": "2024",
-      "attention_raw": 16.438,
+      "attention_raw": 16.906,
       "confidence": 1.0,
       "configuration": {
         "A1": "passage",
@@ -16032,10 +16536,18 @@
           "type": "publication",
           "value": "venue=arXiv (Cornell University); peer_reviewed=false; cited_by=526; year=2024; citation_velocity=16.438",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W4392930030",
+          "type": "publication",
+          "value": "venue=arXiv; peer_reviewed=false; cited_by=541; year=2024; citation_velocity=16.906",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 11,
+      "evidence_count": 12,
       "family": "I",
       "first_published": "2024-03",
       "groups": [
@@ -16127,9 +16639,9 @@
       "aliases": [
         "RAG Anything"
       ],
-      "attention": 0.91,
+      "attention": 0.903,
       "attention_cohort": "2025",
-      "attention_raw": 4.462,
+      "attention_raw": 4.615,
       "confidence": 1.0,
       "configuration": {
         "A1": "passage",
@@ -16386,10 +16898,26 @@
           "type": "package_downloads",
           "value": "package=raganything; version=1.4.4; downloads_last_month=7657",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W4415270293",
+          "type": "publication",
+          "value": "venue=arXiv; peer_reviewed=false; cited_by=60; year=2025; citation_velocity=4.615",
+          "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://pypi.org/project/raganything/",
+          "type": "package_downloads",
+          "value": "package=raganything; version=1.4.4; downloads_last_month=6957",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 27,
+      "evidence_count": 29,
       "family": "graph_rag",
       "first_published": "2025-10",
       "groups": [
@@ -16602,9 +17130,9 @@
     },
     {
       "aliases": [],
-      "attention": 7.324,
+      "attention": 8.563,
       "attention_cohort": "2025",
-      "attention_raw": 35.923,
+      "attention_raw": 43.769,
       "barriers": "Общее препятствие состоит в управлении тем, как память меняется со временем, и оно распадается на четыре части.\n\nЗаписи нужно сводить в обобщённые и удалять устаревшие, а для этого требуется правило, по которому запись признаётся устаревшей. Между сохранёнными записями возникают противоречия, потому что положение дел меняется, и нужен порядок их разрешения. При многократном пересмотре смысл сохранённого постепенно смещается, и запись перестаёт означать то, ради чего заводилась. Наконец, поиск по изменяющейся памяти нарушает предположение, на котором стоит приближённый поиск ближайших соседей: указатель строится в расчёте на неподвижные векторы.",
       "barriers_en": "The common obstacle is governing how memory changes over time, and it falls into four parts.\n\nRecords must be consolidated and stale ones removed, and that calls for a rule by which a record is judged stale. Contradictions arise among stored records because the state of affairs changes, and an order of resolution is needed. Under repeated revision the meaning of what is stored gradually drifts, and a record ceases to mean what it was written for. Finally, search over a changing memory violates the assumption on which approximate nearest neighbour search rests: the index is built on the premise that vectors stay put.",
       "confidence": 1.0,
@@ -16889,10 +17417,34 @@
           "type": "publication",
           "value": "venue=arXiv (Cornell University); peer_reviewed=false; cited_by=36; year=2026; citation_velocity=4.5",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W4407831980",
+          "type": "publication",
+          "value": "venue=International Conference on Machine Learning; peer_reviewed=true; cited_by=569; year=2025; citation_velocity=43.769",
+          "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://paperswithcode.co/api/v1/papers/2502.14802",
+          "type": "publication",
+          "value": "venue=ICML 2025; peer_reviewed=true; citations_semantic_scholar=317; year=2025",
+          "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W7135244490",
+          "type": "publication",
+          "value": "venue=arXiv; peer_reviewed=false; cited_by=38; year=2026; citation_velocity=4.75",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 31,
+      "evidence_count": 34,
       "family": null,
       "first_published": "2025-02",
       "groups": [
@@ -17242,9 +17794,9 @@
     },
     {
       "aliases": [],
-      "attention": 2.413,
+      "attention": 3.978,
       "attention_cohort": "2024",
-      "attention_raw": 19.867,
+      "attention_raw": 33.633,
       "confidence": 1.0,
       "configuration": {
         "A1": "summary_node",
@@ -17388,10 +17940,18 @@
           "type": "publication",
           "value": "venue=International Conference on Learning Representations; peer_reviewed=true; cited_by=596; year=2024; citation_velocity=19.867",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W4391463108",
+          "type": "publication",
+          "value": "venue=International Conference on Learning Representations; peer_reviewed=true; cited_by=1009; year=2024; citation_velocity=33.633",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 13,
+      "evidence_count": 14,
       "family": "H",
       "first_published": "2024",
       "groups": [
@@ -17558,7 +18118,7 @@
       "aliases": [
         "Relevance-Aware RipGrep Search Agent"
       ],
-      "attention": 1.176,
+      "attention": 1.053,
       "attention_cohort": "2026",
       "attention_raw": 1.0,
       "barriers": "Относимость документа не позволяет ни отыскать нужное место в нём, ни составить ответ из частей, ни проверить его. Внутри длинного документа полезный отрывок теряется среди прочего содержания и в векторном пространстве не выделяется.",
@@ -17637,10 +18197,18 @@
           "type": "publication",
           "value": "venue=arXiv (Cornell University); peer_reviewed=false; cited_by=4; year=2026; citation_velocity=1.0",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W7171505919",
+          "type": "publication",
+          "value": "venue=arXiv; peer_reviewed=false; cited_by=4; year=2026; citation_velocity=1.0",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 7,
+      "evidence_count": 8,
       "family": null,
       "first_published": "2026-07",
       "groups": [
@@ -17840,9 +18408,9 @@
     },
     {
       "aliases": [],
-      "attention": 7.033,
+      "attention": 10.05,
       "attention_cohort": "2023",
-      "attention_raw": 204.878,
+      "attention_raw": 353.333,
       "confidence": 1.0,
       "configuration": {
         "A1": "passage",
@@ -18047,10 +18615,18 @@
           "type": "publication",
           "value": "venue=arXiv (Cornell University); peer_reviewed=false; cited_by=10039; year=2022; citation_velocity=204.878",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W4304195432",
+          "type": "publication",
+          "value": "venue=International Conference on Learning Representations; peer_reviewed=true; cited_by=14840; year=2023; citation_velocity=353.333",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 21,
+      "evidence_count": 22,
       "family": "C",
       "first_published": "2023",
       "groups": [
@@ -18192,9 +18768,9 @@
     },
     {
       "aliases": [],
-      "attention": 1.228,
+      "attention": 1.12,
       "attention_cohort": "2023",
-      "attention_raw": 35.765,
+      "attention_raw": 39.382,
       "confidence": 1.0,
       "configuration": {
         "C3": "none",
@@ -18367,10 +18943,18 @@
           "type": "publication",
           "value": "venue=Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT); peer_reviewed=true; cited_by=1216; year=2024; citation_velocity=35.765",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W4401042773",
+          "type": "publication",
+          "value": "venue=Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT); peer_reviewed=true; cited_by=1339; year=2024; citation_velocity=39.382",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 20,
+      "evidence_count": 21,
       "family": null,
       "first_published": "2023",
       "groups": [
@@ -18505,10 +19089,18 @@
           "type": "publication",
           "value": "venue=arXiv (Cornell University); peer_reviewed=false; cited_by=0; year=2026; citation_velocity=0.0",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W7154505616",
+          "type": "publication",
+          "value": "venue=arXiv; peer_reviewed=false; cited_by=0; year=2026; citation_velocity=0.0",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 2,
+      "evidence_count": 3,
       "family": null,
       "first_published": "2026-04",
       "groups": [
@@ -18658,9 +19250,9 @@
     },
     {
       "aliases": [],
-      "attention": 0.069,
+      "attention": 0.061,
       "attention_cohort": "2023",
-      "attention_raw": 2.024,
+      "attention_raw": 2.143,
       "confidence": 1.0,
       "configuration": {
         "A1": "passage",
@@ -18777,10 +19369,18 @@
           "type": "publication",
           "value": "venue=arXiv (Cornell University); peer_reviewed=false; cited_by=85; year=2023; citation_velocity=2.024",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W4378474184",
+          "type": "publication",
+          "value": "venue=arXiv; peer_reviewed=false; cited_by=90; year=2023; citation_velocity=2.143",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 10,
+      "evidence_count": 11,
       "family": "I",
       "first_published": "2023-05",
       "groups": [
@@ -19245,9 +19845,9 @@
     },
     {
       "aliases": [],
-      "attention": 0.37,
+      "attention": 0.366,
       "attention_cohort": "2024",
-      "attention_raw": 3.045,
+      "attention_raw": 3.091,
       "confidence": 1.0,
       "configuration": {
         "E5": "none",
@@ -19354,10 +19954,18 @@
           "type": "publication",
           "value": "venue=Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT); peer_reviewed=true; cited_by=67; year=2025; citation_velocity=3.045",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W4411119264",
+          "type": "publication",
+          "value": "venue=Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT); peer_reviewed=true; cited_by=68; year=2025; citation_velocity=3.091",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 12,
+      "evidence_count": 13,
       "family": null,
       "first_published": "2024",
       "groups": [
@@ -19418,9 +20026,9 @@
     },
     {
       "aliases": [],
-      "attention": 1.337,
+      "attention": 1.641,
       "attention_cohort": "2025",
-      "attention_raw": 6.556,
+      "attention_raw": 8.389,
       "barriers": "Главная проблема состоит в оценке уверенности. Первая подпроблема заключается в надёжной оценке уверенности для skip-retrieval, поскольку ложноположительный пропуск ведёт к галлюцинации, а ложноотрицательный пропуск теряет оптимизацию. Вторая подпроблема состоит в избегании регрессии корректности при пропуске retrieval. Третья подпроблема заключается в накладных расходах оркестрации, поскольку параллельные гонки draft и retrieve сложнее простой последовательной схемы.",
       "barriers_en": "The central difficulty is confidence estimation. First, a reliable confidence estimate is needed for skipping retrieval: a false positive skip leads to hallucination, a false negative loses the optimisation. Second, correctness must not regress when retrieval is skipped. Third, orchestration overhead: racing draft against retrieve in parallel is harder than a simple sequential scheme.",
       "confidence": 1.0,
@@ -19603,10 +20211,26 @@
           "type": "publication",
           "value": "venue=ICLR 2025; peer_reviewed=true; citations_semantic_scholar=127; year=2024",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W4400611538",
+          "type": "publication",
+          "value": "venue=International Conference on Learning Representations; peer_reviewed=true; cited_by=151; year=2025; citation_velocity=8.389",
+          "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://paperswithcode.co/api/v1/papers/2407.08223",
+          "type": "publication",
+          "value": "venue=ICLR 2025; peer_reviewed=true; citations_semantic_scholar=131; year=2024",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 18,
+      "evidence_count": 20,
       "family": "A",
       "first_published": "2025",
       "groups": [
@@ -19753,9 +20377,9 @@
         "HybridRAG",
         "Hybrid RAG"
       ],
-      "attention": 9.755,
+      "attention": 10.337,
       "attention_cohort": null,
-      "attention_raw": 9.755,
+      "attention_raw": 10.337,
       "confidence": 1.0,
       "configuration": {
         "A1": "passage",
@@ -19952,10 +20576,18 @@
           "type": "publication",
           "value": "venue=International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR); peer_reviewed=true; cited_by=2029; year=2009; citation_velocity=9.755",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W2148972377",
+          "type": "publication",
+          "value": "venue=International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR); peer_reviewed=true; cited_by=2150; year=2009; citation_velocity=10.337",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 20,
+      "evidence_count": 21,
       "family": "D",
       "first_published": "2009",
       "groups": [
@@ -20047,9 +20679,9 @@
     },
     {
       "aliases": [],
-      "attention": 0.335,
+      "attention": 0.381,
       "attention_cohort": "2023",
-      "attention_raw": 9.767,
+      "attention_raw": 13.4,
       "confidence": 1.0,
       "configuration": {
         "A1": "passage",
@@ -20166,10 +20798,18 @@
           "type": "publication",
           "value": "venue=International Conference on Learning Representations; peer_reviewed=true; cited_by=293; year=2024; citation_velocity=9.767",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W4387560733",
+          "type": "publication",
+          "value": "venue=International Conference on Learning Representations; peer_reviewed=true; cited_by=402; year=2024; citation_velocity=13.4",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 10,
+      "evidence_count": 11,
       "family": "G",
       "first_published": "2023-10",
       "groups": [
@@ -20247,9 +20887,9 @@
     },
     {
       "aliases": [],
-      "attention": 0.167,
+      "attention": 0.169,
       "attention_cohort": "2025",
-      "attention_raw": 0.818,
+      "attention_raw": 0.864,
       "barriers": "Общее препятствие состоит в стоимости обновления, и оно распадается на четыре части.\n\nПересчёт векторных представлений при каждом изменении обходится дорого, а полное перестроение указателя занимает существенное время. Согласованность во времени нужно поддерживать особо, потому что утверждение, верное в один момент, ложно в другой, и указатель должен различать эти случаи. События поступают не в том порядке, в каком произошли, и запись, пришедшая позже своего предшественника, нарушает порядок в указателе. Наконец, свежесть и задержка противоречат друг другу: чем ближе указатель к текущему состоянию потока, тем дороже обходится каждый запрос.",
       "barriers_en": "The common obstacle is the cost of updating, and it falls into four parts.\n\nRecomputing vector representations on every change is expensive, and a full rebuild of the index takes considerable time. Consistency over time has to be maintained explicitly, because a statement true at one moment is false at another, and the index must tell the two cases apart. Events arrive out of the order in which they occurred, and a record arriving after its successor disturbs the ordering in the index. Finally, freshness and latency work against each other: the closer the index tracks the current state of the stream, the more each query costs.",
       "confidence": 1.0,
@@ -20349,10 +20989,18 @@
           "type": "publication",
           "value": "venue=arXiv (Cornell University); peer_reviewed=false; cited_by=18; year=2025; citation_velocity=0.818",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W4406840604",
+          "type": "publication",
+          "value": "venue=arXiv; peer_reviewed=false; cited_by=19; year=2025; citation_velocity=0.864",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 8,
+      "evidence_count": 9,
       "family": null,
       "first_published": "2025-01",
       "groups": [
@@ -20521,9 +21169,9 @@
     },
     {
       "aliases": [],
-      "attention": 0.19,
+      "attention": 0.196,
       "attention_cohort": "2025",
-      "attention_raw": 0.933,
+      "attention_raw": 1.0,
       "barriers": "Общее препятствие состоит в стоимости повторений, и оно распадается на четыре части.\n\nКаждый круг складывается из обращения к указателю и вызова языковой модели, поэтому время ответа растёт вместе с числом кругов. Момент остановки надо на чём-то основывать: ранняя остановка теряет часть ответа, поздняя тратит вычисления впустую. Рассуждение склонно замыкаться, возвращаясь к одному и тому же обстоятельству по кругу, и этот случай надо распознавать. Наконец, когда несколько исполнителей работают над вопросом вместе, их надо согласовывать между собой.",
       "barriers_en": "The common obstacle is the cost of repetition, and it falls into four parts.\n\nEvery round consists of a consultation of the index and a language model call, so response time grows with the number of rounds. The moment to stop must rest on something: stopping early loses part of the answer, stopping late spends computation for nothing. Reasoning tends to close on itself, returning to the same circumstance in a loop, and that case must be recognised. Finally, when several agents work on a question together, they have to be coordinated.",
       "confidence": 1.0,
@@ -20648,10 +21296,18 @@
           "type": "publication",
           "value": "venue=Proceedings of the AAAI Conference on Artificial Intelligence; peer_reviewed=true; cited_by=14; year=2025; citation_velocity=0.933",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W7077909566",
+          "type": "publication",
+          "value": "venue=Proceedings of the AAAI Conference on Artificial Intelligence; peer_reviewed=true; cited_by=15; year=2025; citation_velocity=1.0",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 11,
+      "evidence_count": 12,
       "family": null,
       "first_published": "2025-08",
       "groups": [
@@ -20845,9 +21501,9 @@
     },
     {
       "aliases": [],
-      "attention": 0.772,
+      "attention": 0.88,
       "attention_cohort": "2023",
-      "attention_raw": 22.5,
+      "attention_raw": 30.933,
       "confidence": 1.0,
       "configuration": {
         "A1": "node_edge",
@@ -20951,10 +21607,18 @@
           "type": "publication",
           "value": "venue=International Conference on Learning Representations; peer_reviewed=true; cited_by=675; year=2024; citation_velocity=22.5",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W7094459024",
+          "type": "publication",
+          "value": "venue=International Conference on Learning Representations; peer_reviewed=true; cited_by=928; year=2024; citation_velocity=30.933",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 11,
+      "evidence_count": 12,
       "family": null,
       "first_published": "2023",
       "groups": [
@@ -21045,9 +21709,9 @@
       "aliases": [
         "Unified Embedding"
       ],
-      "attention": 0.824,
+      "attention": 0.947,
       "attention_cohort": "2026",
-      "attention_raw": 0.7,
+      "attention_raw": 0.9,
       "barriers": "Разреженное представление получают из словаря модели, а у порождающей модели с причинным вниманием каждая лексема видит только предшествующие. Прямое приписывание весов всему словарю с одной позиции даёт низкое качество.",
       "barriers_en": "A sparse representation is obtained from the model's vocabulary, and in a decoder-only model with causal attention every token sees only the past. Assigning weights over the whole vocabulary from a single position directly gives poor quality.",
       "confidence": 1.0,
@@ -21137,10 +21801,18 @@
           "type": "publication",
           "value": "venue=Conference on Empirical Methods in Natural Language Processing (EMNLP); peer_reviewed=true; cited_by=7; year=2026; citation_velocity=0.7",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W7172392400",
+          "type": "publication",
+          "value": "venue=Conference on Empirical Methods in Natural Language Processing (EMNLP); peer_reviewed=true; cited_by=9; year=2026; citation_velocity=0.9",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 6,
+      "evidence_count": 7,
       "family": null,
       "first_published": "2026-08",
       "groups": [
@@ -21269,7 +21941,7 @@
     },
     {
       "aliases": [],
-      "attention": 0.147,
+      "attention": 0.132,
       "attention_cohort": "2026",
       "attention_raw": 0.125,
       "barriers": "Общее препятствие состоит в согласовании схем, и оно распадается на четыре части.\n\nПонятия, которыми описаны таблица, граф знаний и указатель представлений, надо свести к общим обозначениям, иначе одна и та же сущность окажется тремя разными. Порядок обращения к хранилищам надо планировать, потому что от того, какое опрашивается первым, зависит объём работы остальных. Упорядочить выдачу единым образом не удаётся напрямую: близость представлений, точное совпадение в таблице и число переходов по графу измеряются в несопоставимых величинах. Наконец, сведение всего к графу само по себе обходится дорого.",
@@ -21333,10 +22005,18 @@
           "type": "publication",
           "value": "venue=arXiv (Cornell University); peer_reviewed=false; cited_by=1; year=2026; citation_velocity=0.125",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W7140314965",
+          "type": "publication",
+          "value": "venue=arXiv; peer_reviewed=false; cited_by=1; year=2026; citation_velocity=0.125",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 3,
+      "evidence_count": 4,
       "family": null,
       "first_published": "2026-03",
       "groups": [
@@ -21737,10 +22417,18 @@
           "type": "repository",
           "value": "VectifyAI/PageIndex: license=mit, last_push=2026-11-21, releases=yes",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://github.com/VectifyAI/PageIndex",
+          "type": "repository",
+          "value": "VectifyAI/PageIndex: license=mit, last_push=2026-11-30, releases=yes",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 22,
+      "evidence_count": 23,
       "family": "H",
       "first_published": null,
       "groups": [
@@ -21856,9 +22544,9 @@
     },
     {
       "aliases": [],
-      "attention": 2.745,
+      "attention": 2.807,
       "attention_cohort": "2026",
-      "attention_raw": 2.333,
+      "attention_raw": 2.667,
       "confidence": 1.0,
       "configuration": {
         "A1": "proposition",
@@ -21927,10 +22615,18 @@
           "type": "publication",
           "value": "venue=arXiv (Cornell University); peer_reviewed=false; cited_by=7; year=2026; citation_velocity=2.333",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W7204606869",
+          "type": "publication",
+          "value": "venue=arXiv; peer_reviewed=false; cited_by=8; year=2026; citation_velocity=2.667",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 4,
+      "evidence_count": 5,
       "family": null,
       "first_published": "2026-08",
       "groups": [
@@ -22089,9 +22785,9 @@
     },
     {
       "aliases": [],
-      "attention": 0.718,
+      "attention": 0.727,
       "attention_cohort": "2024",
-      "attention_raw": 5.912,
+      "attention_raw": 6.147,
       "confidence": 1.0,
       "configuration": {
         "A1": "passage",
@@ -22264,10 +22960,18 @@
           "type": "publication",
           "value": "venue=neural information processing systems; peer_reviewed=true; cited_by=201; year=2024; citation_velocity=5.912",
           "value_en": null
+        },
+        {
+          "fetched_at": "2026-11-30",
+          "obtained_by": "auto",
+          "source": "https://openalex.org/W4415795887",
+          "type": "publication",
+          "value": "venue=neural information processing systems; peer_reviewed=true; cited_by=209; year=2024; citation_velocity=6.147",
+          "value_en": null
         }
       ],
       "evidence_basis": "computed",
-      "evidence_count": 17,
+      "evidence_count": 18,
       "family": "F",
       "first_published": "2024",
       "groups": [
