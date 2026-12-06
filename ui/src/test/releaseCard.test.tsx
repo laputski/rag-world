@@ -27,22 +27,30 @@ type Record = { id: string; name: string; level: string | null; evidence_count: 
 type Release = { tag: string; doi?: string };
 
 const releases = (readData("releases/index.json") as { releases: Release[] }).releases;
-const latest = releases[0];
 const oldest = releases[releases.length - 1];
 const recordsOf = (tag: string): Record[] =>
   (readData(`releases/${tag}/registry.json`) as { technologies: Record[] }).technologies;
 const live = (id: string): Record =>
   (readData(`tech/${id}.json`) as { technology: Record }).technology;
+const currentIds = (readData("map.json") as { points: { id: string }[] }).points.map((p) => p.id);
 
-/** A record whose level and evidence have both changed since the latest release. */
-const moved = recordsOf(latest.tag).find((r) => {
+/** A record whose level and evidence have both changed since the given release. */
+const movedSince = (tag: string) => recordsOf(tag).find((r) => {
   const now = live(r.id);
   return r.level && now.level && r.level !== now.level && r.evidence_count !== now.evidence_count;
-})!;
-/** A record the latest release does not hold. */
-const fresh = (readData("map.json") as { points: { id: string }[] }).points
-  .map((p) => p.id)
-  .find((id) => !recordsOf(latest.tag).some((r) => r.id === id))!;
+});
+/** A record the given release does not hold. */
+const freshSince = (tag: string) =>
+  currentIds.find((id) => !recordsOf(tag).some((r) => r.id === id));
+
+/**
+ * The newest release that some record has moved since and some record is
+ * absent from. A release cut today from today's data has neither, and these
+ * tests first stood on the newest release and failed the day one was cut.
+ */
+const then = releases.find((r) => movedSince(r.tag) && freshSince(r.tag))!;
+const moved = movedSince(then.tag)!;
+const fresh = freshSince(then.tag)!;
 
 const originalFetch = globalThis.fetch;
 let requested: string[] = [];
@@ -70,7 +78,8 @@ async function levelShown(name: string) {
 }
 
 describe("the data the test stands on", () => {
-  it("holds a record that moved since the latest release and one the release lacks", () => {
+  it("holds a release with a record that moved since it and one it lacks", () => {
+    expect(then).toBeTruthy();
     expect(moved).toBeTruthy();
     expect(fresh).toBeTruthy();
   });
@@ -78,22 +87,22 @@ describe("the data the test stands on", () => {
 
 describe("a card at a release shows the record as the release holds it", () => {
   it("shows the level of the release, not today's", async () => {
-    open(`/tech/${moved.id}?release=${latest.tag}`);
+    open(`/tech/${moved.id}?release=${then.tag}`);
     const row = await levelShown(moved.name);
     expect(row).toContain(moved.level!);
     expect(row).not.toContain(live(moved.id).level!);
   });
 
   it("shows the evidence of the release, not today's", async () => {
-    open(`/tech/${moved.id}?release=${latest.tag}`);
+    open(`/tech/${moved.id}?release=${then.tag}`);
     await levelShown(moved.name);
     expect(screen.getByText(new RegExp(`\\(${moved.evidence_count}\\)`))).toBeInTheDocument();
   });
 
   it("says which release it shows and leads to the current record", async () => {
-    open(`/tech/${moved.id}?release=${latest.tag}`);
+    open(`/tech/${moved.id}?release=${then.tag}`);
     const note = await screen.findByTestId("release-view");
-    expect(note.textContent).toContain(latest.tag);
+    expect(note.textContent).toContain(then.tag);
     fireEvent.click(within(note).getByRole("link", { name: i18n.t("techCard.releaseCurrent") }));
     expect(nav.path).toBe(`/tech/${moved.id}`);
   });
@@ -119,9 +128,9 @@ describe("a card at a release it cannot show", () => {
   });
 
   it("shows the current record and says the release does not hold it", async () => {
-    open(`/tech/${fresh}?release=${latest.tag}`);
+    open(`/tech/${fresh}?release=${then.tag}`);
     const note = await screen.findByTestId("release-view");
-    expect(note.textContent).toContain(i18n.t("techCard.releaseLacks", { release: latest.tag }));
+    expect(note.textContent).toContain(i18n.t("techCard.releaseLacks", { release: then.tag }));
   });
 
   it("does not put a name it does not know into an address", async () => {

@@ -29,11 +29,31 @@ import { diskFetch, mountNavigable, readData } from "./readerHarness";
 type Point = { id: string; name: string; level: string | null };
 type Release = { tag: string; doi?: string };
 
-const releases = (readData("releases/index.json") as { releases: Release[] }).releases;
-const latest = releases[0];
+const published = (readData("releases/index.json") as { releases: Release[] }).releases;
 const releasePoints = (tag: string): Point[] =>
   (readData(`releases/${tag}/map.json`) as { points: Point[] }).points;
 const current = (readData("map.json") as { points: Point[] }).points;
+
+/**
+ * The releases as they stood when the newest of them was one that some record
+ * has moved since and some record is absent from.
+ *
+ * The block has to be seen in both of those cases, and a release cut today
+ * from today's data has neither: every record is in it, at the level it has.
+ * The tests first stood on the latest release and failed the day a fresh one
+ * was cut. So the portal is served the list of releases as it was before the
+ * newer ones, which is a state it really was in.
+ */
+const releases = published.slice(published.findIndex((release, at) => {
+  const held = new Map(releasePoints(release.tag).map((p) => [p.id, p]));
+  const inAny = new Set(published.slice(at).flatMap((r) => releasePoints(r.tag).map((p) => p.id)));
+  const moved = current.some((p) => {
+    const then = held.get(p.id);
+    return then?.level && p.level && then.level !== p.level;
+  });
+  return moved && current.some((p) => !inAny.has(p.id));
+}));
+const latest = releases[0];
 const inRelease = new Map(releasePoints(latest.tag).map((p) => [p.id, p]));
 const inAnyRelease = new Set(releases.flatMap((r) => releasePoints(r.tag).map((p) => p.id)));
 
@@ -56,7 +76,7 @@ let requested: string[] = [];
 
 beforeEach(async () => {
   await i18n.changeLanguage("en");
-  const disk = diskFetch();
+  const disk = diskFetch({ "releases/index.json": { releases } });
   requested = disk.requested;
   globalThis.fetch = disk.fn;
 });
@@ -79,6 +99,7 @@ async function openCitation(id: string) {
 
 describe("the data the test stands on", () => {
   it("holds a steady record, a moved record and a record in no release", () => {
+    expect(latest).toBeTruthy();
     expect(steady).toBeTruthy();
     expect(moved).toBeTruthy();
     expect(fresh).toBeTruthy();
