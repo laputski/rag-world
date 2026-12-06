@@ -1,6 +1,20 @@
 {
   "releases": [
     {
+      "evidence": 1195,
+      "files": [
+        "registry.json",
+        "map.json",
+        "stats.json",
+        "residuals.json"
+      ],
+      "released_at": "2026-12-06",
+      "reviewed": 76,
+      "tag": "2026-12-06",
+      "technologies": 76,
+      "with_level": 74
+    },
+    {
       "doi": "10.5281/zenodo.21943979",
       "evidence": 211,
       "files": [
