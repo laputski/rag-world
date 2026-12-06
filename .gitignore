@@ -52,6 +52,12 @@ neo4j-data/
 # Local, per-machine settings. .claude/launch.json is shared on purpose:
 # it names the dev-server commands and belongs to everyone.
 .claude/settings.local.json
+# Working notes of assistant sessions, such as a plan of commits or a log of
+# decisions, and the scratch checkouts its agents make. They served one piece
+# of work and were never meant to be published, yet left unignored they showed
+# up as new files in every status and a careless `git add .` would take them.
+.claude/*.md
+.claude/worktrees/
 
 # --- OS ---
 *.DS_Store
