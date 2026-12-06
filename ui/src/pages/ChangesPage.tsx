@@ -1,8 +1,12 @@
 import { useEffect, useMemo, useState } from "react";
 import {
-  Alert, Box, Chip, CircularProgress, Collapse, Link as MuiLink, Typography,
+  Alert, Box, Chip, Collapse, Link as MuiLink, Typography,
 } from "@mui/material";
 import { useTranslation } from "react-i18next";
+import { PageLoading } from "../components/PageLoading";
+import { Reveal } from "../components/Reveal";
+import { RollingNumber } from "../components/RollingNumber";
+import { SlidingChoice } from "../components/SlidingChoice";
 import { useNavigate, useSearchParams } from "react-router-dom";
 import { getChanges } from "../api/client";
 import type { RegistryChange } from "../api/types";
@@ -65,9 +69,11 @@ export function ChangesPage() {
   });
   const navigate = useNavigate();
   const [params, setParams] = useSearchParams();
-  const [changes, setChanges] = useState<RegistryChange[]>([]);
+  // Drawn at once from what this visit has already read: see the registry.
+  const known = getChanges.read();
+  const [changes, setChanges] = useState<RegistryChange[]>(known?.changes ?? []);
   const [error, setError] = useState<string | null>(null);
-  const [loading, setLoading] = useState(true);
+  const [loading, setLoading] = useState(!known);
 
   const window = params.get("window") ?? "month";
 
@@ -120,27 +126,23 @@ export function ChangesPage() {
         {t("changes.subtitle")}
       </Typography>
 
-      <Box sx={{
-        display: "flex", gap: 2.5, py: 1,
-        borderTop: 1, borderBottom: 1, borderColor: "divider",
-      }}>
-        {WINDOWS.map((w) => (
-          <Typography
-            key={w.key}
-            onClick={() => {
-              const next = new URLSearchParams(params);
-              next.set("window", w.key);
-              setParams(next, { replace: true });
-            }}
-            sx={{
-              fontSize: "0.85rem", cursor: "pointer",
-              color: window === w.key ? "text.primary" : "text.secondary",
-              fontWeight: window === w.key ? 600 : 400,
-            }}
-          >
-            {t(`changes.window.${w.key}`)}
-          </Typography>
-        ))}
+      {/*
+        The periods used to be words with a click handler: a reader on a
+        keyboard could not reach them, and a screen reader did not know they
+        could be pressed. They are buttons now, as the choices above the map.
+      */}
+      <Box sx={{ py: 1, borderTop: 1, borderBottom: 1, borderColor: "divider" }}>
+        <SlidingChoice
+          label={t("changes.windowLabel")}
+          options={WINDOWS.map((w) => ({ value: w.key, label: t(`changes.window.${w.key}`) }))}
+          value={window}
+          onChange={(key) => {
+            const next = new URLSearchParams(params);
+            next.set("window", key);
+            // Another period changes the list, not the page: the place stays.
+            setParams(next, { replace: true, preventScrollReset: true });
+          }}
+        />
       </Box>
 
       {/*
@@ -157,7 +159,7 @@ export function ChangesPage() {
                 className="tabular"
                 sx={{ fontSize: "1.5rem", lineHeight: 1.1, color: kindColor(kind) === "warning.main" ? "warning.main" : "text.primary" }}
               >
-                {count}
+                <RollingNumber value={count} />
               </Typography>
               <Typography variant="caption" sx={{ color: kindColor(kind) }}>
                 {t(KIND_LABEL[kind])}
@@ -166,7 +168,7 @@ export function ChangesPage() {
           ))}
           <Box sx={{ ml: "auto", textAlign: "right" }}>
             <Typography className="tabular" sx={{ fontSize: "1.5rem", lineHeight: 1.1 }}>
-              {byDate.length}
+              <RollingNumber value={byDate.length} />
             </Typography>
             <Typography variant="caption" color="text.secondary">
               {t("changes.daysWithChanges", { count: byDate.length })}
@@ -176,31 +178,33 @@ export function ChangesPage() {
       )}
 
       {error && <Alert severity="info">{t("changes.unavailable")}</Alert>}
-      {loading && <CircularProgress sx={{ display: "block", mx: "auto", my: 6 }} />}
+      {loading && <PageLoading />}
       {!loading && !error && visible.length === 0 && (
         <Typography variant="body2" color="text.secondary" sx={{ py: 3 }}>
           {t("changes.empty")}
         </Typography>
       )}
 
-      {byDate.map(({ date, items }) => (
-        <Box key={date} sx={{ mt: 3 }}>
-          <Box sx={{
-            display: "flex", alignItems: "baseline", gap: 1.5,
-            borderBottom: 1, borderColor: "divider", pb: 0.5, mb: 0.5,
-          }}>
-            <Typography className="tabular" sx={{ fontWeight: 600, fontSize: "0.95rem" }}>
-              {date}
-            </Typography>
-            <Typography variant="caption" color="text.secondary">
-              {t("changes.thatDay", { count: items.length })}
-            </Typography>
+      <Reveal>
+        {byDate.map(({ date, items }) => (
+          <Box key={date} sx={{ mt: 3 }}>
+            <Box sx={{
+              display: "flex", alignItems: "baseline", gap: 1.5,
+              borderBottom: 1, borderColor: "divider", pb: 0.5, mb: 0.5,
+            }}>
+              <Typography className="tabular" sx={{ fontWeight: 600, fontSize: "0.95rem" }}>
+                {date}
+              </Typography>
+              <Typography variant="caption" color="text.secondary">
+                {t("changes.thatDay", { count: items.length })}
+              </Typography>
+            </Box>
+            {items.map((change, i) => (
+              <ChangeRow key={`${change.technology_id}-${i}`} change={change} onOpen={navigate} />
+            ))}
           </Box>
-          {items.map((change, i) => (
-            <ChangeRow key={`${change.technology_id}-${i}`} change={change} onOpen={navigate} />
-          ))}
-        </Box>
-      ))}
+        ))}
+      </Reveal>
     </Box>
   );
 }

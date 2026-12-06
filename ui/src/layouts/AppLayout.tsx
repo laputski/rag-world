@@ -1,9 +1,9 @@
-import { Box, CircularProgress, Container, IconButton, Tooltip, Typography, MenuItem, Select, FormControl } from "@mui/material";
+import { Box, Container, IconButton, Tooltip, Typography, MenuItem, Select, FormControl } from "@mui/material";
 import LightModeOutlinedIcon from "@mui/icons-material/LightModeOutlined";
 import DarkModeOutlinedIcon from "@mui/icons-material/DarkModeOutlined";
 import SearchOutlinedIcon from "@mui/icons-material/SearchOutlined";
 import { Suspense } from "react";
-import { NavLink, Outlet } from "react-router-dom";
+import { NavLink, Outlet, useLocation } from "react-router-dom";
 // Loaded with the frame rather than on demand. It is what the reader sees when
 // a page fails, and the commonest failure is a page's own chunk that no longer
 // exists after a redeploy; a page that explains the failure cannot depend on
@@ -15,6 +15,8 @@ import { MONO, SERIF_FAMILY } from "../theme";
 import { Logo } from "../components/Logo";
 import { GitHubIcon, LinkedInIcon } from "../components/BrandIcons";
 import { useMetrikaHit } from "../metrika";
+import { PageLoading } from "../components/PageLoading";
+import { Reveal } from "../components/Reveal";
 
 /** The store of the source code and the data. */
 const REPOSITORY = "https://github.com/laputski/rag-world";
@@ -54,6 +56,7 @@ interface Props {
 
 export function AppLayout({ mode, onToggleMode, lang, onSetLang, onOpenSearch, failed = false }: Props) {
   const { t } = useTranslation();
+  const { pathname } = useLocation();
 
   // The frame is what every page passes through, so the visits are counted from
   // here: a page of its own would have to remember to do it, and a new one
@@ -239,11 +242,16 @@ export function AppLayout({ mode, onToggleMode, lang, onSetLang, onOpenSearch, f
         short.
       */}
       <Container maxWidth="xl" component="main" sx={{ flexGrow: 1, py: 3 }}>
-        <Suspense
-          fallback={<CircularProgress sx={{ display: "block", mx: "auto", my: 8 }} />}
-        >
-          {failed ? <NotFoundPage /> : <Outlet context={{ mode }} />}
-        </Suspense>
+        {/*
+          The page appears anew when the path changes and only then: the key is
+          the path, so another order of the registry or another anchor of the
+          article keeps the page as it is, while another page fades in.
+        */}
+        <Reveal key={pathname}>
+          <Suspense fallback={<PageLoading />}>
+            {failed ? <NotFoundPage /> : <Outlet context={{ mode }} />}
+          </Suspense>
+        </Reveal>
       </Container>
 
       <Box component="footer" sx={{ borderTop: 1, borderColor: "divider", py: 2 }}>

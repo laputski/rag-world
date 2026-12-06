@@ -1,15 +1,17 @@
 import { useEffect, useState } from "react";
 import {
-  Box, Button, Collapse, Link as MuiLink, Paper, Typography,
+  Box, Collapse, Link as MuiLink, Paper, Typography,
 } from "@mui/material";
 import { useTranslation } from "react-i18next";
-import { getStats } from "../api/client";
+import { getReleases, getStats, type Release } from "../api/client";
 import type { RegistryStats } from "../api/types";
 import { toBibTeX, toGost, toPlain } from "../citation";
 import { MONO } from "../theme";
 import { useDocumentHead } from "../useDocumentHead";
 import { ATTENTION_ANCHOR } from "../anchors";
 import { useHashScroll } from "../useHashScroll";
+import { Snippet } from "../components/Snippet";
+import { Marker, splitAround } from "../components/Marker";
 
 /**
  * About: how the data is arranged and how it is updated.
@@ -43,30 +45,17 @@ const REPOSITORY = "https://github.com/laputski/rag-world";
 const SOURCES = ["arXiv", "OpenAlex", "GitHub", "PyPI", "Papers with Code",
                  "Awesome-GraphRAG"];
 
-interface Release { tag: string; doi?: string }
-
-/** A ready citation with a copy button. */
-function Snippet({ text }: { text: string }) {
-  const { t } = useTranslation();
-  const [copied, setCopied] = useState(false);
-  return (
-    <Box sx={{ mt: 1 }}>
-      <Box component="pre" sx={{
-        fontFamily: MONO, fontSize: "0.78rem", lineHeight: 1.6, m: 0,
-        p: 1.5, bgcolor: "action.hover", borderRadius: 1,
-        overflowX: "auto", whiteSpace: "pre-wrap",
-      }}>
-        {text}
-      </Box>
-      <Button size="small" sx={{ mt: 0.5 }} onClick={() => {
-        navigator.clipboard?.writeText(text);
-        setCopied(true);
-        setTimeout(() => setCopied(false), 2000);
-      }}>
-        {copied ? t("cite.copied") : t("cite.copy")}
-      </Button>
-    </Box>
-  );
+/**
+ * How a level is computed, with the sentence the trust in every level rests on
+ * marked: the same evidence always gives the same level. The sentence is found
+ * in the translated text rather than written into it as markup, so a translator
+ * edits plain prose; a test holds that each language still contains it.
+ */
+function LevelsText({ text, sentence }: { text: string; sentence: string }) {
+  const parts = splitAround(text, sentence);
+  if (!parts) return <>{text}</>;
+  const [before, marked, after] = parts;
+  return <>{before}<Marker>{marked}</Marker>{after}</>;
 }
 
 export function AboutPage() {
@@ -86,9 +75,8 @@ export function AboutPage() {
 
   useEffect(() => { getStats().then(setStats).catch(() => setStats(null)); }, []);
   useEffect(() => {
-    fetch("/data/releases/index.json")
-      .then((r) => (r.ok ? r.json() : { releases: [] }))
-      .then((d) => setRelease((d.releases as Release[])?.[0] ?? null))
+    getReleases()
+      .then((list) => setRelease(list[0] ?? null))
       .catch(() => setRelease(null));
   }, []);
 
@@ -101,7 +89,7 @@ export function AboutPage() {
 
       <Typography variant="h5" sx={{ mb: 1 }}>{t("about.howLevels")}</Typography>
       <Typography variant="body1" sx={{ mb: 3, lineHeight: 1.75 }}>
-        {t("about.howLevelsText")}
+        <LevelsText text={t("about.howLevelsText")} sentence={t("about.howLevelsKey")} />
       </Typography>
 
       {/*

@@ -15,6 +15,7 @@ import { DEFAULT_LANGUAGE, savedLanguage } from "./i18n/index";
 import { getTheme, type ThemeMode } from "./theme";
 import { AppLayout } from "./layouts/AppLayout";
 import { CommandPalette } from "./components/CommandPalette";
+import { ScrollMemory } from "./components/ScrollMemory";
 import { useTranslation } from "react-i18next";
 
 /*
@@ -100,6 +101,7 @@ function Shell() {
         onOpen={(id) => navigate(`/tech/${id}`)}
         registerOpener={(fn) => { openSearch.current = fn; }}
       />
+      <ScrollMemory />
     </ThemeProvider>
   );
 }

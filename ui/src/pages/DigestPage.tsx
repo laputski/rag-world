@@ -1,8 +1,10 @@
 import { useEffect, useState } from "react";
 import {
-  Alert, Box, Chip, CircularProgress, Collapse, Divider, Link as MuiLink, Paper, Typography,
+  Alert, Box, Chip, Collapse, Divider, Link as MuiLink, Paper, Typography,
 } from "@mui/material";
 import { useTranslation } from "react-i18next";
+import { PageLoading } from "../components/PageLoading";
+import { Reveal } from "../components/Reveal";
 import { useNavigate } from "react-router-dom";
 import { getDigest } from "../api/client";
 import type { DigestIssue } from "../api/types";
@@ -102,9 +104,11 @@ export function DigestPage() {
     description: t("head.digest.description"),
   });
   const navigate = useNavigate();
-  const [issues, setIssues] = useState<DigestIssue[]>([]);
+  // Drawn at once from what this visit has already read: see the registry.
+  const known = getDigest.read();
+  const [issues, setIssues] = useState<DigestIssue[]>(known?.issues ?? []);
   const [error, setError] = useState<string | null>(null);
-  const [loading, setLoading] = useState(true);
+  const [loading, setLoading] = useState(!known);
 
   useEffect(() => {
     getDigest()
@@ -113,100 +117,102 @@ export function DigestPage() {
       .finally(() => setLoading(false));
   }, []);
 
-  if (loading) return <Box sx={{ p: 4 }}><CircularProgress size={24} /></Box>;
+  if (loading) return <PageLoading />;
   if (error) return <Box sx={{ p: 4 }}><Alert severity="error">{error}</Alert></Box>;
 
   return (
-    <Box sx={{ maxWidth: 860, mx: "auto", px: 3, py: 4 }}>
-      <Typography variant="h4" sx={{ mb: 1 }}>{t("digest.title")}</Typography>
-      <Typography variant="body2" color="text.secondary" sx={{ mb: 1, maxWidth: "62ch" }}>
-        {t("digest.subtitle")}
-      </Typography>
-      <Typography variant="body2" color="text.secondary" sx={{ mb: 1, maxWidth: "62ch" }}>
-        {t("digest.provenance")}
-      </Typography>
-      {/*
-        The page that carries the digest is also where a reader decides whether
-        to keep up with it, and until now the only way to keep up was to come
-        back. The feed is offered in the language the interface is in: a channel
-        declares one language, so handing a Russian reader the English feed
-        would hand them the wrong one.
-      */}
-      <Typography variant="body2" color="text.secondary" sx={{ mb: 4, maxWidth: "62ch" }}>
-        {t("digest.follow")}{" "}
-        <MuiLink
-          href={i18n.language.startsWith("ru") ? "/data/feed.ru.xml" : "/data/feed.xml"}
-          rel="alternate"
-          type="application/rss+xml"
-        >
-          {t("digest.followLink")}
-        </MuiLink>
-      </Typography>
+    <Reveal>
+      <Box sx={{ maxWidth: 860, mx: "auto", px: 3, py: 4 }}>
+        <Typography variant="h4" sx={{ mb: 1 }}>{t("digest.title")}</Typography>
+        <Typography variant="body2" color="text.secondary" sx={{ mb: 1, maxWidth: "62ch" }}>
+          {t("digest.subtitle")}
+        </Typography>
+        <Typography variant="body2" color="text.secondary" sx={{ mb: 1, maxWidth: "62ch" }}>
+          {t("digest.provenance")}
+        </Typography>
+        {/*
+          The page that carries the digest is also where a reader decides whether
+          to keep up with it, and until now the only way to keep up was to come
+          back. The feed is offered in the language the interface is in: a channel
+          declares one language, so handing a Russian reader the English feed
+          would hand them the wrong one.
+        */}
+        <Typography variant="body2" color="text.secondary" sx={{ mb: 4, maxWidth: "62ch" }}>
+          {t("digest.follow")}{" "}
+          <MuiLink
+            href={i18n.language.startsWith("ru") ? "/data/feed.ru.xml" : "/data/feed.xml"}
+            rel="alternate"
+            type="application/rss+xml"
+          >
+            {t("digest.followLink")}
+          </MuiLink>
+        </Typography>
 
-      {issues.length === 0 && (
-        <Alert severity="info">{t("digest.empty")}</Alert>
-      )}
+        {issues.length === 0 && (
+          <Alert severity="info">{t("digest.empty")}</Alert>
+        )}
 
-      {issues.map((issue) => (
-        <Paper key={issue.issued_at} variant="outlined" sx={{ p: 3, mb: 2 }}>
-          <Box sx={{ display: "flex", alignItems: "baseline", gap: 1.5, mb: 1.5 }}>
-            <Typography variant="h6" sx={{ fontFamily: MONO }}>{issue.issued_at}</Typography>
-            <Typography variant="caption" color="text.secondary">
-              {issue.since
-                ? t("digest.period", { since: issue.since })
-                : t("digest.firstIssue")}
+        {issues.map((issue) => (
+          <Paper key={issue.issued_at} variant="outlined" sx={{ p: 3, mb: 2 }}>
+            <Box sx={{ display: "flex", alignItems: "baseline", gap: 1.5, mb: 1.5 }}>
+              <Typography variant="h6" sx={{ fontFamily: MONO }}>{issue.issued_at}</Typography>
+              <Typography variant="caption" color="text.secondary">
+                {issue.since
+                  ? t("digest.period", { since: issue.since })
+                  : t("digest.firstIssue")}
+              </Typography>
+            </Box>
+
+            {/*
+              An issue is never rewritten, so both texts are born with it. For
+              issues published before the localisation there is no English text,
+              and the Russian is shown with a note: a blank space is worse than a
+              text in the other language, because a blank space does not explain
+              itself.
+            */}
+            <Typography variant="body1" sx={{ mb: 2 }}>
+              {i18n.language === "en" ? (issue.text_en || issue.text) : issue.text}
             </Typography>
-          </Box>
-
-          {/*
-            An issue is never rewritten, so both texts are born with it. For
-            issues published before the localisation there is no English text,
-            and the Russian is shown with a note: a blank space is worse than a
-            text in the other language, because a blank space does not explain
-            itself.
-          */}
-          <Typography variant="body1" sx={{ mb: 2 }}>
-            {i18n.language === "en" ? (issue.text_en || issue.text) : issue.text}
-          </Typography>
-          {i18n.language === "en" && !issue.text_en && (
-            <Typography variant="caption" color="text.secondary" sx={{ display: "block", mb: 2 }}>
-              {t("digest.noTranslation")}
-            </Typography>
-          )}
-
-          {(issue.added.length > 0 || issue.promoted.length > 0 || issue.demoted.length > 0) && (
-            <>
-              <Divider sx={{ my: 2 }} />
-              {/*
-                Under the retelling lies what it was assembled from, but
-                collapsed: a reader of an issue wants the issue, and a list of
-                fifty records pushes it off the screen. For anyone who wants to
-                check, opening it costs one click and does not lead away from the
-                page.
-              */}
-              <BasisList
-                issue={issue}
-                onOpen={(id) => navigate(`/tech/${id}`)}
-              />
-            </>
-          )}
-
-          <Box sx={{ display: "flex", gap: 1, flexWrap: "wrap", mt: 2 }}>
-            {issue.evidence_added > 0 && (
-              <Chip size="small" variant="outlined"
-                    label={t("digest.evidenceChip", { count: issue.evidence_added })} />
+            {i18n.language === "en" && !issue.text_en && (
+              <Typography variant="caption" color="text.secondary" sx={{ display: "block", mb: 2 }}>
+                {t("digest.noTranslation")}
+              </Typography>
             )}
-            {issue.links_checked > 0 && (
-              <Chip size="small" variant="outlined"
-                    label={t("digest.linksChip", { count: issue.links_checked })} />
+
+            {(issue.added.length > 0 || issue.promoted.length > 0 || issue.demoted.length > 0) && (
+              <>
+                <Divider sx={{ my: 2 }} />
+                {/*
+                  Under the retelling lies what it was assembled from, but
+                  collapsed: a reader of an issue wants the issue, and a list of
+                  fifty records pushes it off the screen. For anyone who wants to
+                  check, opening it costs one click and does not lead away from the
+                  page.
+                */}
+                <BasisList
+                  issue={issue}
+                  onOpen={(id) => navigate(`/tech/${id}`)}
+                />
+              </>
             )}
-            {issue.links_broken > 0 && (
-              <Chip size="small" color="warning" variant="outlined"
-                    label={t("digest.brokenChip", { count: issue.links_broken })} />
-            )}
-          </Box>
-        </Paper>
-      ))}
-    </Box>
+
+            <Box sx={{ display: "flex", gap: 1, flexWrap: "wrap", mt: 2 }}>
+              {issue.evidence_added > 0 && (
+                <Chip size="small" variant="outlined"
+                      label={t("digest.evidenceChip", { count: issue.evidence_added })} />
+              )}
+              {issue.links_checked > 0 && (
+                <Chip size="small" variant="outlined"
+                      label={t("digest.linksChip", { count: issue.links_checked })} />
+              )}
+              {issue.links_broken > 0 && (
+                <Chip size="small" color="warning" variant="outlined"
+                      label={t("digest.brokenChip", { count: issue.links_broken })} />
+              )}
+            </Box>
+          </Paper>
+        ))}
+      </Box>
+    </Reveal>
   );
 }

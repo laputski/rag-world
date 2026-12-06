@@ -5,6 +5,7 @@ import { useTheme } from "@mui/material/styles";
 import { useTranslation } from "react-i18next";
 import type { MaturityArtifact, MaturityPoint } from "../api/types";
 import { KIND_SYMBOLS, MONO, stratumColor, type ThemeMode } from "../theme";
+import { MOTION, useReducedMotion } from "../useReducedMotion";
 
 /**
  * The maturity map: maturity across, attention up.
@@ -121,6 +122,7 @@ export function MaturityMap({
   const text = theme.palette.text.primary;
   const muted = theme.palette.text.secondary;
   const line = theme.palette.divider;
+  const reducedMotion = useReducedMotion();
 
   const option = useMemo(() => {
     const levels = artifact.levels;
@@ -236,12 +238,20 @@ export function MaturityMap({
       byKind.set(point.kind, list);
     }
 
+    /*
+      Every series and every point carries an identifier, and the identifier is
+      the record's. The chart pairs the old picture with the new one by them when
+      the placement changes; without them it pairs by position in the list, and
+      a point could fly to the place of another.
+    */
     const scatterSeries = [...byKind.entries()].map(([kind, points]) => ({
+      id: `kind:${kind}`,
       name: t(`kind.${kind}`, { defaultValue: kind }),
       type: "scatter" as const,
       symbol: KIND_SYMBOLS[kind] ?? "circle",
       symbolSize: POINT_SIZE,
       data: points.map((p) => ({
+        id: p.id,
         value: [xOf(p), yOf(p)],
         point: p,
         label: namedIds.has(p.id)
@@ -289,7 +299,17 @@ export function MaturityMap({
       : [];
 
     return {
-      animation: false,
+      /*
+        Motion shows a change and nothing else. When the attention axis changes
+        its placement, every point travels from where it stood to where it
+        stands now, and the reader sees which went where: two still pictures do
+        not show that. The first picture appears at once, since a map flying in
+        only delays it. A reader who asked for reduced motion gets none.
+      */
+      animation: !reducedMotion,
+      animationDuration: 0,
+      animationDurationUpdate: MOTION.durationMs,
+      animationEasingUpdate: MOTION.easingChart,
       grid: { left: 56, right: 24, top: 16, bottom: 52 },
       tooltip: {
         trigger: "item",
@@ -416,6 +436,7 @@ export function MaturityMap({
       series: [
         ...scatterSeries,
         {
+          id: "movement",
           type: "lines" as const,
           coordinateSystem: "cartesian2d" as const,
           data: movement,
@@ -428,6 +449,7 @@ export function MaturityMap({
         {
           // The separators of the "no data" bands: without them an absent
           // quantity would look like a merely small one.
+          id: "bands",
           type: "line" as const,
           data: [],
           markLine: {
@@ -479,7 +501,7 @@ export function MaturityMap({
         },
       ],
     };
-  }, [artifact, showMovement, scale, mode, theme, t, line, muted, text]);
+  }, [artifact, showMovement, scale, mode, theme, t, line, muted, text, reducedMotion]);
 
   return (
     <Box sx={{ width: "100%" }}>

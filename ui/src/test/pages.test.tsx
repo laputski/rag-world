@@ -1,5 +1,5 @@
 import { afterEach, beforeAll, describe, expect, it, vi } from "vitest";
-import { fireEvent, render, screen, waitFor, within } from "@testing-library/react";
+import { act, fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { ThemeProvider } from "@mui/material";
 import { Outlet, RouterProvider, createMemoryRouter } from "react-router-dom";
 
@@ -21,6 +21,7 @@ import { ResidualsPage } from "../pages/ResidualsPage";
 import { AboutPage } from "../pages/AboutPage";
 import { NotFoundPage } from "../pages/NotFoundPage";
 import { GeneralizedArticlePage } from "../pages/GeneralizedArticlePage";
+import { mountNavigable, nav } from "./readerHarness";
 
 /**
  * The pages of the portal over the real data.
@@ -345,5 +346,144 @@ describe("the English version shows no Russian text", () => {
       /[а-яё]{3,}\s+[а-яё]{3,}/gi
     );
     expect(russianPhrases ?? []).toEqual([]);
+  });
+});
+
+// ─── The choices above a view are controls ───────────────────────────────────
+//
+// They were spans with a click handler. A mouse could choose, the keyboard
+// could not reach them, and a screen reader announced them as plain text, so a
+// reader without a mouse had one view of the map and one order of the registry.
+
+describe("the choices above a view are buttons", () => {
+  it("the map offers its views, placements and movement as buttons", async () => {
+    show(<HomePage />);
+    await screen.findByRole("button", { name: i18n.t("map.projection.map") });
+    for (const key of [
+      "map.projection.grid", "map.scale.log", "map.scale.linear", "map.showMovement",
+    ]) {
+      expect(screen.getByRole("button", { name: i18n.t(key) })).toBeInTheDocument();
+    }
+    const log = screen.getByRole("button", { name: i18n.t("map.scale.log") });
+    expect(log).toHaveAttribute("aria-pressed", "true");
+    fireEvent.click(screen.getByRole("button", { name: i18n.t("map.scale.linear") }));
+    expect(log).toHaveAttribute("aria-pressed", "false");
+  });
+
+  it("the registry offers its orders as buttons", async () => {
+    show(<RegistryPage />);
+    await screen.findByRole("button", { name: i18n.t("registry.sort.level") });
+    for (const key of ["attention", "recent", "name"]) {
+      expect(
+        screen.getByRole("button", { name: i18n.t(`registry.sort.${key}`) })
+      ).toBeInTheDocument();
+    }
+  });
+
+  it("the chronicle offers its periods as buttons", async () => {
+    show(<ChangesPage />);
+    const all = await screen.findByRole("button", { name: i18n.t("changes.window.all") });
+    const month = screen.getByRole("button", { name: i18n.t("changes.window.month") });
+    expect(screen.getByRole("button", { name: i18n.t("changes.window.week") })).toBeInTheDocument();
+    expect(month).toHaveAttribute("aria-pressed", "true");
+    expect(all).toHaveAttribute("aria-pressed", "false");
+    // Choosing one writes the address, which this router cannot do here; it is
+    // pressed in scrollMemory.test.tsx, whose router can.
+  });
+});
+
+// ─── The sentence the trust in a level rests on ──────────────────────────────
+//
+// The About page marks one sentence: the same evidence always gives the same
+// level. The sentence is found in the translated paragraph, so a translation
+// edited without it would lose the mark without a word; this holds that every
+// language still carries it.
+
+describe("the About page marks the sentence the levels rest on", () => {
+  it.each(["en", "ru"])("in %s", async (lang) => {
+    await i18n.changeLanguage(lang);
+    const { container } = show(<AboutPage />);
+    await screen.findByRole("heading", { name: i18n.t("about.howLevels") });
+    const marks = container.querySelectorAll("mark");
+    expect(marks).toHaveLength(1);
+    expect(marks[0].textContent).toBe(i18n.t("about.howLevelsKey"));
+  });
+});
+
+// ─── The counts the reader changes roll ──────────────────────────────────────
+
+describe("the counts a reader changes roll to their new value", () => {
+  it("the total of the registry", async () => {
+    show(<RegistryPage />);
+    await screen.findByRole("button", { name: i18n.t("registry.sort.level") });
+    await waitFor(() => expect(screen.getAllByTestId("rolling-number").length).toBe(1));
+  });
+
+});
+
+// ─── A link inside the portal does not reload it ─────────────────────────────
+//
+// Some links inside the portal were plain anchors. Following one reloaded the
+// whole portal: the header was drawn anew, the fonts and the frame were fetched
+// again, and the reader saw the screen blink, which the shell is built to avoid.
+// In the test environment a plain anchor goes nowhere at all, so a link that
+// does not pass through the router leaves the address where it was.
+
+describe("a link inside the portal goes through the router", () => {
+  const elsewhere = { path: "*", element: <div data-testid="elsewhere" /> };
+
+  it("the front page opens the registry and the chronicle", async () => {
+    for (const [key, target] of [["map.openRegistry", "/registry"], ["changes.all", "/changes"]]) {
+      const { unmount } = mountNavigable([{ path: "/", element: <HomePage /> }, elsewhere], "/");
+      fireEvent.click(await screen.findByRole("link", { name: i18n.t(key) }));
+      expect(nav.path).toBe(target);
+      unmount();
+    }
+  });
+
+  it("a card leads back to the registry", async () => {
+    const tech = registry.technologies[0];
+    mountNavigable([{ path: "/tech/:id", element: <TechCardPage /> }, elsewhere], `/tech/${tech.id}`);
+    fireEvent.click(await screen.findByRole("link", { name: i18n.t("techCard.backToRegistry") }));
+    expect(nav.path).toBe("/registry");
+  });
+});
+
+// ─── A copy reports what happened ────────────────────────────────────────────
+//
+// The copy button said "copied" the moment it was pressed, before the browser
+// had answered. Where the clipboard is not available, or the browser refuses
+// it, the reader was told the citation was copied, went to paste it, and found
+// nothing: a confirmation that lies is worse than none.
+
+describe("a copied citation is reported only when it was copied", () => {
+  const clipboard = Object.getOwnPropertyDescriptor(navigator, "clipboard");
+  afterEach(() => {
+    if (clipboard) Object.defineProperty(navigator, "clipboard", clipboard);
+    else delete (navigator as { clipboard?: unknown }).clipboard;
+  });
+
+  async function pressFirstCopy() {
+    show(<AboutPage />);
+    const heading = await screen.findByText(i18n.t("about.cite"));
+    const section = heading.parentElement as HTMLElement;
+    const button = within(section).getAllByRole("button", { name: i18n.t("cite.copy") })[0];
+    await act(async () => { fireEvent.click(button); });
+    return section;
+  }
+
+  it("does not say copied where there is no clipboard", async () => {
+    Object.defineProperty(navigator, "clipboard", { value: undefined, configurable: true });
+    const section = await pressFirstCopy();
+    expect(within(section).queryByText(i18n.t("cite.copied"))).toBeNull();
+  });
+
+  it("does not say copied when the browser refuses", async () => {
+    Object.defineProperty(navigator, "clipboard", {
+      value: { writeText: () => Promise.reject(new Error("denied")) },
+      configurable: true,
+    });
+    const section = await pressFirstCopy();
+    expect(within(section).queryByText(i18n.t("cite.copied"))).toBeNull();
   });
 });

@@ -14,6 +14,7 @@
     "repository": "Source code and data on GitHub"
   },
   "common": {
+    "loading": "Loading…",
     "expand": "Expand",
     "collapse": "Collapse",
     "keywords": "Keywords",
@@ -122,6 +123,8 @@
       "log": "logarithmic",
       "linear": "linear"
     },
+    "projectionLabel": "view",
+    "scaleLabel": "citation axis",
     "showMovement": "show movement",
     "stale": "data is stale",
     "subtitle": "Position shows evidence-backed maturity and how often a technology is cited. Data is rebuilt automatically.",
@@ -144,6 +147,7 @@
     "colLevel": "Level",
     "total": "records total",
     "builtAt": "data built",
+    "sortLabel": "order",
     "sort": {
       "level": "by maturity",
       "attention": "by citation rate",
@@ -152,6 +156,11 @@
     }
   },
   "techCard": {
+    "releaseShown": "This is the record as release {{release}} holds it: the level, the configuration and the evidence are those of the release. The descriptive texts are today's.",
+    "releaseCurrent": "see the current record",
+    "releaseUnknown": "No release named {{release}} has been published, so the current record is shown.",
+    "releaseLacks": "Release {{release}} does not hold this record, so the current record is shown.",
+    "releaseUnreadable": "Release {{release}} could not be read, so the current record is shown.",
     "aliases": "Aliases",
     "backToRegistry": "← Back to the registry",
     "barriers": "Barriers",
@@ -196,6 +205,7 @@
     "whyLevelPending": "The full derivation will appear together with the maturity journal."
   },
   "changes": {
+    "windowLabel": "Period",
     "title": "Changelog",
     "subtitle": "What changed in the registry, and on what grounds.",
     "levelUp": "level raised",
@@ -239,6 +249,7 @@
     "title": "About",
     "intro": "RAG World collects verifiable information about Retrieval-Augmented Generation technologies. The portal reports what has been proposed, what corroborates it, and how a technology's standing changes over time. Every claim comes with the evidence needed to check it yourself.",
     "howLevels": "How the level is computed",
+    "howLevelsKey": "The same evidence always yields the same level",
     "howLevelsText": "The maturity level is computed by a rule from collected evidence: publications, repository state, presence in frameworks, documented production use. The same evidence always yields the same level, so any value reproduces on a repeat run. Where no machine-readable source exists, a person enters the evidence with a link to its confirmation, and such a record is marked separately.",
     "howAttention": "What the second axis shows",
     "howAttentionText": "The vertical of the map shows the citation rate: how often other scientific works cite the technology's source paper. The count of citations is divided by the number of months since publication, giving citations per month.",
@@ -354,7 +365,14 @@
     "bibtex": "BibTeX",
     "recordTitle": "Citing a single record",
     "copy": "copy",
-    "copied": "copied"
+    "copied": "copied",
+    "copyFailed": "select the text and copy it by hand",
+    "recordShow": "how to cite this record",
+    "recordHide": "hide the citation",
+    "notReleased": "This record entered the registry after the latest release, {{release}}, and no release holds it yet. It becomes citable with the next release.",
+    "noReleases": "No release has been published yet, so there is nothing fixed to cite.",
+    "releasesUnavailable": "The list of releases could not be read, so no citation can be given now.",
+    "levelDiffers": "Release {{release}} holds this record at {{then}}; the card shows the current level, {{now}}. A citation supports what the release holds."
   },
   "article": {
     "foundationsNote": "This text explains what the rest rests on: why there are twenty-eight dimensions, why index topology is separated from the search operator, and what a residual means. The registry and the map report facts about technologies, and those facts are checked by collectors. Here is the model that gives the facts meaning, and no collector can confirm it — it is justified by reasoning. As standalone work the text is published separately; on the portal it serves as the foundation."

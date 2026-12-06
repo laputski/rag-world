@@ -2,6 +2,7 @@ import { useMemo } from "react";
 import { Box, Chip, Link as MuiLink, Typography } from "@mui/material";
 import { useTheme } from "@mui/material/styles";
 import { useTranslation } from "react-i18next";
+import { Link as RouterLink } from "react-router-dom";
 import { DIMENSIONS, STRATA } from "../schema.generated";
 import { getValueLabel } from "../i18n/index";
 import { stratumColor, type ThemeMode } from "../theme";
@@ -117,7 +118,8 @@ export function ConfigFlow({ configuration, variable = [] }: Props) {
               </Typography>
               {idle ? (
                 <MuiLink
-                  href={`/article#${BASE_CONFIGURATION_ID}`}
+                  component={RouterLink}
+                  to={`/article#${BASE_CONFIGURATION_ID}`}
                   variant="body2"
                   color="text.secondary"
                 >

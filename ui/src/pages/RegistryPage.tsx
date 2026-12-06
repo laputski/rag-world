@@ -1,10 +1,14 @@
 import { useEffect, useMemo, useState } from "react";
-import { Alert, Box, CircularProgress, Typography } from "@mui/material";
+import { Alert, Box, Typography } from "@mui/material";
 import { useTranslation } from "react-i18next";
 import { useNavigate, useSearchParams } from "react-router-dom";
 import { getRegistry } from "../api/client";
 import { FacetRail, type FacetOption } from "../components/FacetRail";
 import { FeedRow, type FeedItem } from "../components/FeedRow";
+import { PageLoading } from "../components/PageLoading";
+import { Reveal } from "../components/Reveal";
+import { SlidingChoice } from "../components/SlidingChoice";
+import { RollingNumber } from "../components/RollingNumber";
 import { StratumChip } from "../components/StratumChip";
 import { STRATA } from "../schema.generated";
 import { useDocumentHead } from "../useDocumentHead";
@@ -44,10 +48,14 @@ export function RegistryPage() {
   });
   const navigate = useNavigate();
   const [params, setParams] = useSearchParams();
-  const [all, setAll] = useState<FeedItem[]>([]);
-  const [builtAt, setBuiltAt] = useState("");
+  // A registry already read in this visit is drawn whole at once, so that a
+  // reader coming back from a card finds the list long enough to be returned
+  // to their place in it.
+  const known = getRegistry.read();
+  const [all, setAll] = useState<FeedItem[]>((known?.technologies ?? []) as unknown as FeedItem[]);
+  const [builtAt, setBuiltAt] = useState(known?.built_at ?? "");
   const [error, setError] = useState<string | null>(null);
-  const [loading, setLoading] = useState(true);
+  const [loading, setLoading] = useState(!known);
 
   const kind = params.get("kind") ?? "";
   const stratum = params.get("stratum") ?? "";
@@ -57,11 +65,14 @@ export function RegistryPage() {
     const next = new URLSearchParams(params);
     if (value) next.set(key, value);
     else next.delete(key);
-    setParams(next, { replace: true });
+    // A filter changes the list under the reader, not the page they are on:
+    // the place on the page stays where it was.
+    setParams(next, { replace: true, preventScrollReset: true });
   };
 
   useEffect(() => {
-    setLoading(true);
+    // Not marked as loading again here: for a registry already drawn that
+    // would empty the list for a moment and lose the reader's place.
     getRegistry()
       .then((res) => {
         setAll(res.technologies as unknown as FeedItem[]);
@@ -151,21 +162,15 @@ export function RegistryPage() {
             py: 1, borderBottom: 1, borderColor: "divider", mb: 1,
           }}
         >
-          {SORTS.map((s) => (
-            <Typography
-              key={s}
-              onClick={() => setParam("sort", s)}
-              sx={{
-                fontSize: "0.82rem", cursor: "pointer",
-                color: sort === s ? "text.primary" : "text.secondary",
-                fontWeight: sort === s ? 600 : 400,
-              }}
-            >
-              {t(`registry.sort.${s}`)}
-            </Typography>
-          ))}
+          <SlidingChoice
+            label={t("registry.sortLabel")}
+            options={SORTS.map((value) => ({ value, label: t(`registry.sort.${value}`) }))}
+            value={sort}
+            onChange={(value) => setParam("sort", value)}
+            fontSize="0.82rem"
+          />
           <Typography variant="caption" className="tabular" sx={{ ml: "auto" }}>
-            {items.length} {t("registry.total")}
+            <RollingNumber value={items.length} /> {t("registry.total")}
             {/*
               The date is shown as it is written, as on every other page. Read
               through `Date` it became midnight in Greenwich, and a reader west of
@@ -177,11 +182,15 @@ export function RegistryPage() {
         </Box>
 
         {error && <Alert severity="info" sx={{ mb: 2 }}>{t("registry.unavailable")}</Alert>}
-        {loading && <CircularProgress sx={{ display: "block", mx: "auto", my: 6 }} />}
+        {loading && <PageLoading />}
 
-        {!loading && !error && items.map((item) => (
-          <FeedRow key={item.id} item={item} onOpen={(id) => navigate(`/tech/${id}`)} />
-        ))}
+        {!loading && !error && (
+          <Reveal>
+            {items.map((item) => (
+              <FeedRow key={item.id} item={item} onOpen={(id) => navigate(`/tech/${id}`)} />
+            ))}
+          </Reveal>
+        )}
       </Box>
     </Box>
   );
