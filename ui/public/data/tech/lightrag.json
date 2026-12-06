@@ -632,7 +632,7 @@
     "kind": "architecture",
     "level": "L4",
     "level_reason": {
-      "confidence": 0.625,
+      "confidence": 0.562,
       "evidence_basis": "computed",
       "missing": [
         "L5",
