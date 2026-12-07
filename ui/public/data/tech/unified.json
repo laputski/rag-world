@@ -1,10 +1,10 @@
 {
-  "built_at": "2026-11-30",
+  "built_at": "2026-12-07",
   "technology": {
     "aliases": [],
-    "attention": 0.132,
+    "attention": 0.137,
     "attention_cohort": "2026",
-    "attention_raw": 0.125,
+    "attention_raw": 0.111,
     "barriers": "Общее препятствие состоит в согласовании схем, и оно распадается на четыре части.\n\nПонятия, которыми описаны таблица, граф знаний и указатель представлений, надо свести к общим обозначениям, иначе одна и та же сущность окажется тремя разными. Порядок обращения к хранилищам надо планировать, потому что от того, какое опрашивается первым, зависит объём работы остальных. Упорядочить выдачу единым образом не удаётся напрямую: близость представлений, точное совпадение в таблице и число переходов по графу измеряются в несопоставимых величинах. Наконец, сведение всего к графу само по себе обходится дорого.",
     "barriers_en": "The common obstacle is reconciling schemas, and it falls into four parts.\n\nThe notions describing a table, a knowledge graph, and a representation index must be brought to common designations, or one and the same entity ends up as three different ones. The order in which stores are consulted must be planned, because which one is asked first decides how much work the others face. Results cannot be ordered uniformly in any direct way: closeness of representations, an exact match in a table, and a number of graph hops are measured in incommensurable quantities. Finally, reducing everything to a graph is itself expensive.",
     "confidence": 1.0,
@@ -175,10 +175,18 @@
         "type": "publication",
         "value": "venue=arXiv; peer_reviewed=false; cited_by=1; year=2026; citation_velocity=0.125",
         "value_en": null
+      },
+      {
+        "fetched_at": "2026-12-07",
+        "obtained_by": "auto",
+        "source": "https://openalex.org/W7140314965",
+        "type": "publication",
+        "value": "venue=arXiv; peer_reviewed=false; cited_by=1; year=2026; citation_velocity=0.111",
+        "value_en": null
       }
     ],
     "evidence_basis": "computed",
-    "evidence_count": 4,
+    "evidence_count": 5,
     "family": null,
     "first_published": "2026-03",
     "groups": [

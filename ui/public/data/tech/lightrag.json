@@ -1,12 +1,12 @@
 {
-  "built_at": "2026-11-30",
+  "built_at": "2026-12-07",
   "technology": {
     "aliases": [
       "Light-RAG"
     ],
-    "attention": 10.689,
+    "attention": 10.817,
     "attention_cohort": "2025",
-    "attention_raw": 54.636,
+    "attention_raw": 53.783,
     "confidence": 1.0,
     "configuration": {
       "A1": "passage",
@@ -617,10 +617,34 @@
         "type": "package_downloads",
         "value": "package=lightrag-hku; version=1.5.8; downloads_last_month=166521",
         "value_en": null
+      },
+      {
+        "fetched_at": "2026-12-07",
+        "obtained_by": "auto",
+        "source": "https://github.com/HKUDS/LightRAG",
+        "type": "repository",
+        "value": "HKUDS/LightRAG: license=mit, last_push=2026-12-07, releases=yes",
+        "value_en": null
+      },
+      {
+        "fetched_at": "2026-12-07",
+        "obtained_by": "auto",
+        "source": "https://openalex.org/W4416034797",
+        "type": "publication",
+        "value": "venue=Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP); peer_reviewed=true; cited_by=1237; year=2025; citation_velocity=53.783",
+        "value_en": null
+      },
+      {
+        "fetched_at": "2026-12-07",
+        "obtained_by": "auto",
+        "source": "https://pypi.org/project/lightrag-hku/",
+        "type": "package_downloads",
+        "value": "package=lightrag-hku; version=1.5.8; downloads_last_month=180047",
+        "value_en": null
       }
     ],
     "evidence_basis": "computed",
-    "evidence_count": 54,
+    "evidence_count": 57,
     "family": "B",
     "first_published": "2025",
     "groups": [
@@ -632,7 +656,7 @@
     "kind": "architecture",
     "level": "L4",
     "level_reason": {
-      "confidence": 0.562,
+      "confidence": 0.529,
       "evidence_basis": "computed",
       "missing": [
         "L5",

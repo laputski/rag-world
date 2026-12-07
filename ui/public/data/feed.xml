@@ -6,7 +6,14 @@
     <language>en</language>
     <link>https://ragworld.org/changes</link>
     <atom:link href="https://ragworld.org/data/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Digest for 2026-12-07</title>
+      <description>Rose in level: PoisonedRAG from L1 to L2. Collected 88 pieces of evidence: 74 about publications, 7 about package downloads, 7 about repositories. The registry now holds 76 records. Level L0 in 4 records, L1 in 19, L2 in 22, L3 in 23, L4 in 3, L5 in 3. For 2 records no level is computed, because there is no evidence yet.</description>
+      <link>https://ragworld.org/digest</link>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">digest-2026-12-07</guid>
+    </item>
     <item>
       <title>Digest for 2026-11-30</title>
       <description>Collected 88 pieces of evidence: 76 about publications, 7 about package downloads, 5 about repositories. The registry now holds 76 records. Level L0 in 4 records, L1 in 20, L2 in 21, L3 in 23, L4 in 3, L5 in 3. For 2 records no level is computed, because there is no evidence yet.</description>
@@ -141,11 +148,11 @@
       <guid isPermaLink="false">digest-2026-08-12</guid>
     </item>
     <item>
-      <title>Digest for 2026-08-10</title>
-      <description>Rose in level: HippoRAG from L0 to L4, Dense X from L1 to L2, Edge and On-Device RAG from L0 to L1. Collected 45 pieces of evidence: 35 about publications, 7 about package downloads, 3 about repositories. The registry now holds 53 records. Level L0 in 7 records, L1 in 17, L2 in 19, L3 in 3, L4 in 1, L5 in 1. For 5 records no level is computed, because there is no evidence yet.</description>
-      <link>https://ragworld.org/digest</link>
-      <pubDate>Mon, 10 Aug 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">digest-2026-08-10</guid>
+      <title>PoisonedRAG: L1 &gt; L2</title>
+      <description>publication https://arxiv.org/abs/2402.07867, publication https://openalex.org/W4391801218, publication https://openalex.org/W4391801218, publication https://openalex.org/W4391801218, publication https://openalex.org/W4391801218</description>
+      <link>https://ragworld.org/tech/poisonedrag</link>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">poisonedrag-2026-12-07-L2</guid>
     </item>
     <item>
       <title>Think-on-Graph: L1 &gt; L2</title>
@@ -489,13 +496,6 @@
       <link>https://ragworld.org/tech/naive_dense</link>
       <pubDate>Wed, 12 Aug 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">naive_dense-2026-08-12-L2</guid>
-    </item>
-    <item>
-      <title>ColPali: L1 &gt; L2</title>
-      <description>publication https://arxiv.org/abs/2407.01449, publication https://openalex.org/W4400373146, publication https://paperswithcode.co/api/v1/papers/2407.01449</description>
-      <link>https://ragworld.org/tech/colpali</link>
-      <pubDate>Wed, 12 Aug 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">colpali-2026-08-12-L2</guid>
     </item>
   </channel>
 </rss>

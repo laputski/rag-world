@@ -1,10 +1,10 @@
 {
-  "built_at": "2026-11-30",
+  "built_at": "2026-12-07",
   "technology": {
     "aliases": [],
-    "attention": 41.658,
+    "attention": 41.74,
     "attention_cohort": null,
-    "attention_raw": 41.658,
+    "attention_raw": 41.74,
     "confidence": 1.0,
     "configuration": {
       "A1": "passage",
@@ -437,10 +437,26 @@
         "type": "package_downloads",
         "value": "package=colbert-ai; version=0.2.22; downloads_last_month=215368",
         "value_en": null
+      },
+      {
+        "fetched_at": "2026-12-07",
+        "obtained_by": "auto",
+        "source": "https://openalex.org/W3021397474",
+        "type": "publication",
+        "value": "venue=International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR); peer_reviewed=true; cited_by=3214; year=2020; citation_velocity=41.74",
+        "value_en": null
+      },
+      {
+        "fetched_at": "2026-12-07",
+        "obtained_by": "auto",
+        "source": "https://pypi.org/project/colbert-ai/",
+        "type": "package_downloads",
+        "value": "package=colbert-ai; version=0.2.22; downloads_last_month=237115",
+        "value_en": null
       }
     ],
     "evidence_basis": "computed",
-    "evidence_count": 33,
+    "evidence_count": 35,
     "family": "H",
     "first_published": "2021",
     "groups": [
@@ -452,7 +468,7 @@
     "kind": "technique",
     "level": "L4",
     "level_reason": {
-      "confidence": 0.765,
+      "confidence": 0.75,
       "evidence_basis": "computed",
       "missing": [
         "L5",

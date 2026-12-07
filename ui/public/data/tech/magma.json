@@ -1,12 +1,12 @@
 {
-  "built_at": "2026-11-30",
+  "built_at": "2026-12-07",
   "technology": {
     "aliases": [
       "Multi-Graph based Agentic Memory Architecture"
     ],
-    "attention": 8.316,
+    "attention": 9.215,
     "attention_cohort": "2026",
-    "attention_raw": 7.9,
+    "attention_raw": 7.455,
     "confidence": 1.0,
     "configuration": {
       "A1": "node_edge",
@@ -393,10 +393,26 @@
         "type": "publication",
         "value": "venue=ACL 2026; peer_reviewed=true; citations_semantic_scholar=69; year=2026",
         "value_en": null
+      },
+      {
+        "fetched_at": "2026-12-07",
+        "obtained_by": "auto",
+        "source": "https://openalex.org/W7166853577",
+        "type": "publication",
+        "value": "venue=Proceedings of the conference - Association for Computational Linguistics. Meeting; peer_reviewed=true; cited_by=82; year=2026; citation_velocity=7.455",
+        "value_en": null
+      },
+      {
+        "fetched_at": "2026-12-07",
+        "obtained_by": "auto",
+        "source": "https://paperswithcode.co/api/v1/papers/2601.03236",
+        "type": "publication",
+        "value": "venue=ACL 2026; peer_reviewed=true; citations_semantic_scholar=71; year=2026",
+        "value_en": null
       }
     ],
     "evidence_basis": "computed",
-    "evidence_count": 24,
+    "evidence_count": 26,
     "family": null,
     "first_published": "2026-01",
     "groups": [

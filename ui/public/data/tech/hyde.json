@@ -1,10 +1,10 @@
 {
-  "built_at": "2026-11-30",
+  "built_at": "2026-12-07",
   "technology": {
     "aliases": [],
-    "attention": 29.5,
+    "attention": 29.511,
     "attention_cohort": null,
-    "attention_raw": 29.5,
+    "attention_raw": 29.511,
     "confidence": 1.0,
     "configuration": {
       "A1": "passage",
@@ -324,10 +324,18 @@
         "type": "publication",
         "value": "venue=Proceedings of the conference - Association for Computational Linguistics. Meeting; peer_reviewed=true; cited_by=1357; year=2023; citation_velocity=29.5",
         "value_en": null
+      },
+      {
+        "fetched_at": "2026-12-07",
+        "obtained_by": "auto",
+        "source": "https://openalex.org/W4385565351",
+        "type": "publication",
+        "value": "venue=Proceedings of the conference - Association for Computational Linguistics. Meeting; peer_reviewed=true; cited_by=1387; year=2023; citation_velocity=29.511",
+        "value_en": null
       }
     ],
     "evidence_basis": "computed",
-    "evidence_count": 23,
+    "evidence_count": 24,
     "family": "G",
     "first_published": "2022",
     "groups": [

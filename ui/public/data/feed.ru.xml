@@ -6,7 +6,14 @@
     <language>ru</language>
     <link>https://ragworld.org/changes</link>
     <atom:link href="https://ragworld.org/data/feed.ru.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Дайджест за 2026-12-07</title>
+      <description>Поднялись в уровне PoisonedRAG с L1 до L2. Собрано 88 свидетельств: 74 о публикациях, 7 о загрузках пакетов, 7 о репозиториях. Сейчас в реестре 76 записей. Уровень L0 у 4 записей, L1 у 19, L2 у 22, L3 у 23, L4 у 3, L5 у 3. У 2 записей уровень не вычислен, потому что свидетельств пока нет.</description>
+      <link>https://ragworld.org/digest</link>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">digest-2026-12-07</guid>
+    </item>
     <item>
       <title>Дайджест за 2026-11-30</title>
       <description>Собрано 88 свидетельств: 76 о публикациях, 7 о загрузках пакетов, 5 о репозиториях. Сейчас в реестре 76 записей. Уровень L0 у 4 записей, L1 у 20, L2 у 21, L3 у 23, L4 у 3, L5 у 3. У 2 записей уровень не вычислен, потому что свидетельств пока нет.</description>
@@ -141,11 +148,11 @@
       <guid isPermaLink="false">digest-2026-08-12</guid>
     </item>
     <item>
-      <title>Дайджест за 2026-08-10</title>
-      <description>Поднялись в уровне HippoRAG с L0 до L4, Dense X с L1 до L2, Edge and On-Device RAG с L0 до L1. Собрано 45 свидетельств: 35 о публикациях, 7 о загрузках пакетов, 3 о репозиториях. Сейчас в реестре 53 записи. Уровень L0 у 7 записей, L1 у 17, L2 у 19, L3 у 3, L4 у 1, L5 у 1. У 5 записей уровень не вычислен, потому что свидетельств пока нет.</description>
-      <link>https://ragworld.org/digest</link>
-      <pubDate>Mon, 10 Aug 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">digest-2026-08-10</guid>
+      <title>PoisonedRAG: L1 &gt; L2</title>
+      <description>publication https://arxiv.org/abs/2402.07867, publication https://openalex.org/W4391801218, publication https://openalex.org/W4391801218, publication https://openalex.org/W4391801218, publication https://openalex.org/W4391801218</description>
+      <link>https://ragworld.org/tech/poisonedrag</link>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">poisonedrag-2026-12-07-L2</guid>
     </item>
     <item>
       <title>Think-on-Graph: L1 &gt; L2</title>
@@ -489,13 +496,6 @@
       <link>https://ragworld.org/tech/naive_dense</link>
       <pubDate>Wed, 12 Aug 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">naive_dense-2026-08-12-L2</guid>
-    </item>
-    <item>
-      <title>ColPali: L1 &gt; L2</title>
-      <description>publication https://arxiv.org/abs/2407.01449, publication https://openalex.org/W4400373146, publication https://paperswithcode.co/api/v1/papers/2407.01449</description>
-      <link>https://ragworld.org/tech/colpali</link>
-      <pubDate>Wed, 12 Aug 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">colpali-2026-08-12-L2</guid>
     </item>
   </channel>
 </rss>

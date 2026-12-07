@@ -1,10 +1,10 @@
 {
-  "built_at": "2026-11-30",
+  "built_at": "2026-12-07",
   "technology": {
     "aliases": [],
-    "attention": 0.279,
+    "attention": 0.281,
     "attention_cohort": "2023",
-    "attention_raw": 9.794,
+    "attention_raw": 9.714,
     "confidence": 1.0,
     "configuration": {
       "A1": "proposition",
@@ -301,10 +301,18 @@
         "type": "publication",
         "value": "venue=Conference on Empirical Methods in Natural Language Processing (EMNLP); peer_reviewed=true; cited_by=333; year=2024; citation_velocity=9.794",
         "value_en": null
+      },
+      {
+        "fetched_at": "2026-12-07",
+        "obtained_by": "auto",
+        "source": "https://openalex.org/W4404783040",
+        "type": "publication",
+        "value": "venue=Conference on Empirical Methods in Natural Language Processing (EMNLP); peer_reviewed=true; cited_by=340; year=2024; citation_velocity=9.714",
+        "value_en": null
       }
     ],
     "evidence_basis": "computed",
-    "evidence_count": 17,
+    "evidence_count": 18,
     "family": "H",
     "first_published": "2023-12",
     "groups": [

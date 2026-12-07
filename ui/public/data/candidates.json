@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-11-30",
+  "built_at": "2026-12-07",
   "candidates": [
     {
       "abstract": "Rendering document text as images allows vision-language models to encode documents as visual tokens, which can reduce input sequence length compared with text input. This reduction in input length is particularly useful for reranking, where each query involves scoring multiple candidate documents and token savings apply to each candidate evaluation.",
@@ -371,6 +371,137 @@
       "source": "https://arxiv.org/abs/2409.15566",
       "tasks": [],
       "title": "GEM-RAG: Graphical Eigen Memories For Retrieval Augmented Generation",
+      "verdict": null
+    },
+    {
+      "abstract": "Retrieval-augmented generation is moving onto phones and other edge devices, where the retrieval layer must fit in a small binary, run without a server, and perform well on mobile processors. We present EdgeVDB, an open-source embedded vector database written in C++17 with a single C interface used by Kotlin, Swift and Python bindings.",
+      "arxiv_id": "2612.07423",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 4,
+        "signals": [
+          {
+            "code": "named"
+          },
+          {
+            "code": "mechanismStrong",
+            "count": 6
+          }
+        ]
+      },
+      "found_at": "2026-12-07",
+      "found_by": "archive",
+      "published": "2026-12-04",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2612.07423",
+      "tasks": [],
+      "title": "EdgeVDB: A 324 KB Vector Database for Sub-Millisecond On-Device RAG",
+      "verdict": null
+    },
+    {
+      "abstract": "Multi-hop retrieval-augmented generation confronts a sharp cost-accuracy dilemma: flat retrieval misses cross-document bridges, OpenIE Graph-RAG invokes tens of thousands of indexing LLM calls, parent-boosted containment trees monopolize single documents, and standard cross-encoders demote unstated second-hop passages. We present Ontology-RAG, a generic retrieval architecture built purely on Entitir's executable OntologyWorld and receiver-typed Outline VirtualSet algebra.",
+      "arxiv_id": "2612.05414",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 4,
+        "signals": [
+          {
+            "code": "named"
+          },
+          {
+            "code": "mechanismStrong",
+            "count": 6
+          }
+        ]
+      },
+      "found_at": "2026-12-07",
+      "found_by": "archive",
+      "published": "2026-12-03",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2612.05414",
+      "tasks": [],
+      "title": "Ontology-RAG: Zero-LLM-Index Subject-Document Ontologies and Receiver-Typed VirtualSet Traversal for Multi-Hop Reasoning",
+      "verdict": null
+    },
+    {
+      "abstract": "Information retrieval (IR) is widely used to obtain information relevant to a query, and a query reveals what its user intends to do; in retrieval-augmented generation (RAG), every user prompt becomes such a query.",
+      "arxiv_id": "2612.03596",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 4,
+        "signals": [
+          {
+            "code": "named"
+          },
+          {
+            "code": "mechanismStrong",
+            "count": 6
+          }
+        ]
+      },
+      "found_at": "2026-12-07",
+      "found_by": "archive",
+      "published": "2026-12-02",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2612.03596",
+      "tasks": [],
+      "title": "ENCORE: Private Retrieval Beyond Vector Similarity",
+      "verdict": null
+    },
+    {
+      "abstract": "Industrial maintenance assistants use Retrieval-Augmented Generation (RAG) to answer questions from equipment manuals, standard operating procedures, inspection reports, and troubleshooting records. Access-aware retrieval, document versioning, evidence tracking, grounding checks, and abstention address individual failure modes, but do not jointly preserve the scope of a human deployment approval as sources and their derived indexes change.",
+      "arxiv_id": "2612.02208",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 4,
+        "signals": [
+          {
+            "code": "named"
+          },
+          {
+            "code": "mechanismStrong",
+            "count": 7
+          }
+        ]
+      },
+      "found_at": "2026-12-07",
+      "found_by": "archive",
+      "published": "2026-12-01",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2612.02208",
+      "tasks": [],
+      "title": "GovernRAG: Governance of Retrieval and Response Generation",
+      "verdict": null
+    },
+    {
+      "abstract": "It is known that adapting large pre-trained decoder models for sentence embeddings achieves strong performance. However, it remains unclear whether this advantage comes from the decoder itself or from substantially larger pre-training. In this study, we systematically align encoder and decoder pairs with identical parameter counts, tokenizers, training data, and training procedures, and evaluate them in Japanese and English at 0.5B and 1B parameters.",
+      "arxiv_id": "2611.41554",
+      "citations": 0,
+      "curated_by": [],
+      "fit": {
+        "score": 4,
+        "signals": [
+          {
+            "code": "coreTask",
+            "tasks": [
+              "embedding-models"
+            ]
+          }
+        ]
+      },
+      "found_at": "2026-12-07",
+      "found_by": "catalogue",
+      "published": "2026-11-30",
+      "repositories": [],
+      "source": "https://paperswithcode.co/api/v1/papers/2611.41554",
+      "tasks": [
+        "embedding-models"
+      ],
+      "title": "What Makes Decoder-Based Sentence Embeddings Strong? Rethinking Encoder and Decoder Architectures for Sentence Embeddings",
       "verdict": null
     },
     {
@@ -1161,6 +1292,136 @@
       "source": "https://arxiv.org/abs/2405.16506",
       "tasks": [],
       "title": "GRAG: Graph Retrieval-Augmented Generation",
+      "verdict": null
+    },
+    {
+      "abstract": "Long-horizon enterprise AI agents must preserve evolving facts, implicit preferences, and policy revisions across extended multi-session histories. Existing agent memory pipelines often invoke LLMs and dense embeddings at write time to extract facts or rewrite summaries, adding per-turn inference costs, endpoint coupling, and provenance loss.",
+      "arxiv_id": "2612.04831",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 3,
+        "signals": [
+          {
+            "code": "named"
+          },
+          {
+            "code": "mechanismWeak",
+            "count": 4
+          }
+        ]
+      },
+      "found_at": "2026-12-07",
+      "found_by": "archive",
+      "published": "2026-12-03",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2612.04831",
+      "tasks": [],
+      "title": "LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents",
+      "verdict": null
+    },
+    {
+      "abstract": "Long-horizon sparse state evolution reasoning seeks to explain how environments, infrastructure, and biological states evolve from sparse, asynchronous observations. Unlike dense video understanding, this setting provides fragmented snapshots separated by long temporal gaps and acquired under varying conditions, requiring models to distinguish genuine state evolution from observation-induced pseudo-change.",
+      "arxiv_id": "2612.03803",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 3,
+        "signals": [
+          {
+            "code": "named"
+          },
+          {
+            "code": "mechanismWeak",
+            "count": 4
+          }
+        ]
+      },
+      "found_at": "2026-12-07",
+      "found_by": "archive",
+      "published": "2026-12-02",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2612.03803",
+      "tasks": [],
+      "title": "STEM: Active Abductive Reasoning for Long-Horizon Sparse State Evolution via Spatio-Temporal Episodic Memory",
+      "verdict": null
+    },
+    {
+      "abstract": "Objective: To build a traceable multi-agent platform for breast-cancer liquid-biopsy research that supports biomarker discovery, evidence-grounded interpretation, controlled execution, and measured self-improvement of its own workflow. Methods: Biomarker-discovery agents coordinate modality-specific preprocessing, candidate screening, sparse modeling and evidence-based interpretation.",
+      "arxiv_id": "2611.41288",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 3,
+        "signals": [
+          {
+            "code": "named"
+          },
+          {
+            "code": "mechanismWeak",
+            "count": 3
+          }
+        ]
+      },
+      "found_at": "2026-12-07",
+      "found_by": "archive",
+      "published": "2026-11-30",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2611.41288",
+      "tasks": [],
+      "title": "BioMed Harness: A Traceable, Self-Improving Agentic Platform for Liquid-Biopsy Biomarker Discovery and Patient Data Analytics",
+      "verdict": null
+    },
+    {
+      "abstract": "Approximate nearest neighbor (ANN) search is increasingly used to power retrieval-augmented generation (a.k.a. RAG) pipelines, which are used to ground LLMs in external data. To keep retrieval accurate, existing methods set the search effort of a query before it runs, with the goal of hitting a predefined \"recall target\" at any cost. For a growing class of compute- or time-constrained workloads, this is not possible.",
+      "arxiv_id": "2611.41192",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 3,
+        "signals": [
+          {
+            "code": "named"
+          },
+          {
+            "code": "mechanismWeak",
+            "count": 3
+          }
+        ]
+      },
+      "found_at": "2026-12-07",
+      "found_by": "archive",
+      "published": "2026-11-30",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2611.41192",
+      "tasks": [],
+      "title": "Ledger: Learned Budget Allocation For Approximate Nearest Neighbor Search",
+      "verdict": null
+    },
+    {
+      "abstract": "Multimodal retrieval-augmented generation (MRAG) degrades when coarse retrievers pass visually similar distractors, redundant pages, and unpruned forms to strong readers. Existing 2B-8B rerankers perform coarse ordering only without calibration, while visual citation frameworks restrict scope to documents or couple grounding to heavy autoregressive decoding.",
+      "arxiv_id": "2611.40413",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 3,
+        "signals": [
+          {
+            "code": "named"
+          },
+          {
+            "code": "mechanismWeak",
+            "count": 4
+          }
+        ]
+      },
+      "found_at": "2026-12-07",
+      "found_by": "archive",
+      "published": "2026-11-30",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2611.40413",
+      "tasks": [],
+      "title": "SieveVL: A Sub-Billion Dual-Granularity Evidence Reranker and Localizer for Multimodal Retrieval-Augmented Generation",
       "verdict": null
     },
     {
@@ -2937,6 +3198,228 @@
       "source": "https://arxiv.org/abs/2410.20724",
       "tasks": [],
       "title": "Simple Is Effective: The Roles of Graphs and Large Language Models in Knowledge-Graph-Based Retrieval-Augmented Generation",
+      "verdict": null
+    },
+    {
+      "abstract": "Universities face growing demand for generative AI while managing constraints in GPU capacity, service governance, and model integration. We present USC AIHub, a university-hosted generative AI service integrating Open WebUI, LiteLLM, Ollama, and vLLM on a server equipped with four NVIDIA H100 GPUs.",
+      "arxiv_id": "2612.06141",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 2,
+        "signals": [
+          {
+            "code": "named"
+          }
+        ]
+      },
+      "found_at": "2026-12-07",
+      "found_by": "archive",
+      "published": "2026-12-03",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2612.06141",
+      "tasks": [],
+      "title": "USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure for Higher Education",
+      "verdict": null
+    },
+    {
+      "abstract": "Memory-augmented LLM agents leverage historical experiences and contextual knowledge to support robust long-horizon reasoning and interactions. However, existing RL-based memory agents face critical bottlenecks: memory construction often operates on pre-defined structures and isolated sentences or fixed-length chunks, ignoring cross-turn semantic dependencies and leading to severe redundancy and fragmentation.",
+      "arxiv_id": "2612.05645",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 2,
+        "signals": [
+          {
+            "code": "named"
+          }
+        ]
+      },
+      "found_at": "2026-12-07",
+      "found_by": "archive",
+      "published": "2026-12-03",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2612.05645",
+      "tasks": [],
+      "title": "E2Mem: Learning to Evolve Agentic Memory Efficiently via Reasoning within Semantic Boundaries",
+      "verdict": null
+    },
+    {
+      "abstract": "Effective context compression for Retrieval-Augmented Generation (RAG) requires a careful balance among three competing objectives: preserving evidence for accurate answer generation, achieving substantial context reduction, and minimizing latency introduced by the compression process.",
+      "arxiv_id": "2612.03679",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 2,
+        "signals": [
+          {
+            "code": "named"
+          }
+        ]
+      },
+      "found_at": "2026-12-07",
+      "found_by": "archive",
+      "published": "2026-12-02",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2612.03679",
+      "tasks": [],
+      "title": "LEAN: Lightweight Evidence Extraction for Advanced Context Compression through Goal-aligned Training",
+      "verdict": null
+    },
+    {
+      "abstract": "Tables that describe entities by their attributes are a common way to collect and compare information, but the values needed to fill such tables are often spread over web pages that differ in format, recency and reliability. Retrieval-augmented generation (RAG) can fill table cells from the live web and link every value to the evidence that supports it, yet it is unclear how retrieval for this task is best organised.",
+      "arxiv_id": "2612.03623",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 2,
+        "signals": [
+          {
+            "code": "named"
+          }
+        ]
+      },
+      "found_at": "2026-12-07",
+      "found_by": "archive",
+      "published": "2026-12-02",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2612.03623",
+      "tasks": [],
+      "title": "Web-to-Table: A Comparison of RAG Pipelines for Web-based Table Completion",
+      "verdict": null
+    },
+    {
+      "abstract": "Scenario-based testing of automated driving systems must cover safety-critical corner cases, which are difficult to collect on real roads and laborious to script in simulation. Existing methods use language models to generate programs in Scenic, a human- and machine-readable domain-specific language for representing driving scenarios. However, generating diverse, executable scenarios that faithfully reflect the user's query remains challenging.",
+      "arxiv_id": "2612.02878",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 2,
+        "signals": [
+          {
+            "code": "named"
+          }
+        ]
+      },
+      "found_at": "2026-12-07",
+      "found_by": "archive",
+      "published": "2026-12-01",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2612.02878",
+      "tasks": [],
+      "title": "Loop2Scenic: A Self-Refining Agentic Framework with Closed-Loop Visual Feedback for Multimodal Safety-Critical Driving Scenario Generation",
+      "verdict": null
+    },
+    {
+      "abstract": "Retrieval-augmented generation (RAG) depends on effective use of retrieved evidence. Once evidence availability is fixed, how that evidence is organized becomes a distinct, reasoner-dependent optimization target. We hold retrieved evidence and the downstream reasoner fixed, optimizing only a compact planner that generates structured reasoning blueprints.",
+      "arxiv_id": "2612.01200",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 2,
+        "signals": [
+          {
+            "code": "named"
+          }
+        ]
+      },
+      "found_at": "2026-12-07",
+      "found_by": "archive",
+      "published": "2026-12-01",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2612.01200",
+      "tasks": [],
+      "title": "EGBO: Execution-Grounded Blueprint Optimization via Reinforcement Learning for RAG",
+      "verdict": null
+    },
+    {
+      "abstract": "Public map services change over time, and their catalog descriptions often omit the field names and values needed to answer a spatial question. We present GLIMPSE, a system in which large language model agents search a catalog of 730 ArcGIS layers, inspect live schemas, sample stored values, and test filters. A deterministic verifier guides revisions to each spatial query plan.",
+      "arxiv_id": "2612.00323",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 2,
+        "signals": [
+          {
+            "code": "named"
+          }
+        ]
+      },
+      "found_at": "2026-12-07",
+      "found_by": "archive",
+      "published": "2026-11-30",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2612.00323",
+      "tasks": [],
+      "title": "GLIMPSE: Grounding LLM Agents In Live Map Services through Probing, Sampling, and Execution",
+      "verdict": null
+    },
+    {
+      "abstract": "Large language model (LLM)-based agents increasingly rely on external memory to support long-horizon, user-centric interactions. However, most existing memory frameworks treat memory as a static store-and-retrieve component, limiting their ability to capture evolving user needs and generate personalized responses. We propose PRISM, a personalized dual-memory self-evolving framework that jointly models user memory and agent memory.",
+      "arxiv_id": "2611.41123",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 2,
+        "signals": [
+          {
+            "code": "named"
+          }
+        ]
+      },
+      "found_at": "2026-12-07",
+      "found_by": "archive",
+      "published": "2026-11-30",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2611.41123",
+      "tasks": [],
+      "title": "PRISM: A Personalized Dual-Memory Self-Evolving Framework",
+      "verdict": null
+    },
+    {
+      "abstract": "Research ideation is a pivotal first step toward autonomous scientific discovery. Human researchers often identify important problems in accumulated literature knowledge and connect insights within or across fields to propose new explanations or mechanisms for solving problems. Inspired by this process, we combine reusable external knowledge organization with reasoning in an agent's limited working context.",
+      "arxiv_id": "2611.40962",
+      "citations": 0,
+      "curated_by": [],
+      "fit": {
+        "score": 2,
+        "signals": [
+          {
+            "code": "named"
+          }
+        ]
+      },
+      "found_at": "2026-12-07",
+      "found_by": "catalogue",
+      "published": "2026-11-30",
+      "repositories": [],
+      "source": "https://paperswithcode.co/api/v1/papers/2611.40962",
+      "tasks": [
+        "auto-research"
+      ],
+      "title": "InsightPro: Condensed Domain Knowledge as a First Step toward Autonomous Research",
+      "verdict": null
+    },
+    {
+      "abstract": "Recent advances in agentic retrieval-augmented generation (RAG) enable models to iteratively search and reason over external evidence, while multimodal agents further extend these capabilities through visual inspection. However, selecting relevant image-text records and fine-grained visual evidence under limited tool budgets remains challenging, and how these decisions affect the predictability of answer correctness is not well understood.",
+      "arxiv_id": "2611.39967",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 2,
+        "signals": [
+          {
+            "code": "named"
+          }
+        ]
+      },
+      "found_at": "2026-12-07",
+      "found_by": "archive",
+      "published": "2026-11-29",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2611.39967",
+      "tasks": [],
+      "title": "ViBES: Learning Budgeted Multimodal Evidence Selection for Agentic Reasoning",
       "verdict": null
     },
     {
@@ -6716,6 +7199,36 @@
         "summarization"
       ],
       "title": "RAP: A Dataset for Paper-to-Poster Generation via Declarative Markup from Human-Crafted Exemplars",
+      "verdict": null
+    },
+    {
+      "abstract": "Long-horizon reinforcement learning (RL) for Deep Research agents is challenging to scale. Repeated live web search API calls make long rollouts slow and costly, and synthesizing realistic tasks beyond entity-centric web questions remains difficult. Inspired by automatic environment construction for coding agents, we introduce DR-Anything, a framework that co-designs research tasks and simulated search environments for long-horizon RL.",
+      "arxiv_id": "2612.02821",
+      "citations": 0,
+      "curated_by": [],
+      "fit": {
+        "score": 0,
+        "signals": [
+          {
+            "code": "offTask",
+            "tasks": [
+              "coding-agents",
+              "reinforcement-learning"
+            ]
+          }
+        ]
+      },
+      "found_at": "2026-12-07",
+      "found_by": "catalogue",
+      "published": "2026-12-01",
+      "repositories": [],
+      "source": "https://paperswithcode.co/api/v1/papers/2612.02821",
+      "tasks": [
+        "coding-agents",
+        "deep-research-agents",
+        "reinforcement-learning"
+      ],
+      "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
       "verdict": null
     },
     {

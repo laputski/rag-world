@@ -1,13 +1,13 @@
 {
-  "built_at": "2026-11-30",
+  "built_at": "2026-12-07",
   "technology": {
     "aliases": [
       "ACM",
       "Maximem Synap"
     ],
-    "attention": 0.526,
+    "attention": 0.494,
     "attention_cohort": "2026",
-    "attention_raw": 0.5,
+    "attention_raw": 0.4,
     "confidence": 1.0,
     "configuration": {
       "A3": "metadata",
@@ -207,10 +207,18 @@
         "type": "publication",
         "value": "venue=arXiv; peer_reviewed=false; cited_by=2; year=2026; citation_velocity=0.5",
         "value_en": null
+      },
+      {
+        "fetched_at": "2026-12-07",
+        "obtained_by": "auto",
+        "source": "https://openalex.org/W7170546313",
+        "type": "publication",
+        "value": "venue=arXiv; peer_reviewed=false; cited_by=2; year=2026; citation_velocity=0.4",
+        "value_en": null
       }
     ],
     "evidence_basis": "computed",
-    "evidence_count": 4,
+    "evidence_count": 5,
     "family": null,
     "first_published": "2026-07",
     "groups": [

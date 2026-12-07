@@ -1,10 +1,10 @@
 {
-  "built_at": "2026-11-30",
+  "built_at": "2026-12-07",
   "technology": {
     "aliases": [],
-    "attention": 2.846,
+    "attention": 6.22,
     "attention_cohort": "2024",
-    "attention_raw": 24.061,
+    "attention_raw": 51.688,
     "confidence": 1.0,
     "configuration": {},
     "configuration_inapplicable": [],
@@ -235,21 +235,28 @@
         "type": "publication",
         "value": "venue=arXiv; peer_reviewed=false; cited_by=794; year=2024; citation_velocity=24.061",
         "value_en": null
+      },
+      {
+        "fetched_at": "2026-12-07",
+        "obtained_by": "auto",
+        "source": "https://openalex.org/W4391801218",
+        "type": "publication",
+        "value": "venue=USENIX Security Symposium; peer_reviewed=true; cited_by=827; year=2025; citation_velocity=51.688",
+        "value_en": null
       }
     ],
     "evidence_basis": "computed",
-    "evidence_count": 11,
+    "evidence_count": 12,
     "family": "K",
     "first_published": "2024-02",
     "groups": [],
     "id": "poisonedrag",
     "kind": "attack",
-    "level": "L1",
+    "level": "L2",
     "level_reason": {
       "confidence": 1.0,
       "evidence_basis": "computed",
       "missing": [
-        "L2",
         "L3",
         "L4",
         "L5",
@@ -257,7 +264,8 @@
       ],
       "satisfied": [
         "L0",
-        "L1"
+        "L1",
+        "L2"
       ]
     },
     "links": [
