@@ -1,10 +1,10 @@
 {
-  "built_at": "2026-12-07",
+  "built_at": "2026-12-14",
   "technology": {
     "aliases": [
       "Multi-Graph based Agentic Memory Architecture"
     ],
-    "attention": 9.215,
+    "attention": 8.283,
     "attention_cohort": "2026",
     "attention_raw": 7.455,
     "confidence": 1.0,
@@ -409,10 +409,18 @@
         "type": "publication",
         "value": "venue=ACL 2026; peer_reviewed=true; citations_semantic_scholar=71; year=2026",
         "value_en": null
+      },
+      {
+        "fetched_at": "2026-12-14",
+        "obtained_by": "auto",
+        "source": "https://paperswithcode.co/api/v1/papers/2601.03236",
+        "type": "publication",
+        "value": "venue=ACL 2026; peer_reviewed=true; citations_semantic_scholar=72; year=2026",
+        "value_en": null
       }
     ],
     "evidence_basis": "computed",
-    "evidence_count": 26,
+    "evidence_count": 27,
     "family": null,
     "first_published": "2026-01",
     "groups": [
@@ -446,7 +454,7 @@
         "label_en": null,
         "status": "verified",
         "url": "https://arxiv.org/abs/2601.03236",
-        "verified_at": "2026-11-09"
+        "verified_at": "2026-12-14"
       },
       {
         "kind": "paper",
@@ -462,7 +470,7 @@
         "label_en": null,
         "status": "verified",
         "url": "https://github.com/FredJiang0324/MAGMA",
-        "verified_at": "2026-11-09"
+        "verified_at": "2026-12-14"
       }
     ],
     "name": "MAGMA",

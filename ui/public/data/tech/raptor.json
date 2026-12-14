@@ -1,10 +1,10 @@
 {
-  "built_at": "2026-12-07",
+  "built_at": "2026-12-14",
   "technology": {
     "aliases": [],
-    "attention": 4.037,
+    "attention": 3.481,
     "attention_cohort": "2024",
-    "attention_raw": 33.548,
+    "attention_raw": 34.355,
     "confidence": 1.0,
     "configuration": {
       "A1": "summary_node",
@@ -337,10 +337,18 @@
         "type": "publication",
         "value": "venue=International Conference on Learning Representations; peer_reviewed=true; cited_by=1040; year=2024; citation_velocity=33.548",
         "value_en": null
+      },
+      {
+        "fetched_at": "2026-12-14",
+        "obtained_by": "auto",
+        "source": "https://openalex.org/W4391463108",
+        "type": "publication",
+        "value": "venue=International Conference on Learning Representations; peer_reviewed=true; cited_by=1065; year=2024; citation_velocity=34.355",
+        "value_en": null
       }
     ],
     "evidence_basis": "computed",
-    "evidence_count": 15,
+    "evidence_count": 16,
     "family": "H",
     "first_published": "2024",
     "groups": [
@@ -380,7 +388,7 @@
         "label_en": null,
         "status": "verified",
         "url": "https://github.com/parthsarthi03/raptor",
-        "verified_at": "2026-11-09"
+        "verified_at": "2026-12-14"
       }
     ],
     "name": "RAPTOR",

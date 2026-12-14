@@ -1,10 +1,10 @@
 {
-  "built_at": "2026-12-07",
+  "built_at": "2026-12-14",
   "technology": {
     "aliases": [],
-    "attention": 6.22,
+    "attention": 5.382,
     "attention_cohort": "2024",
-    "attention_raw": 51.688,
+    "attention_raw": 53.125,
     "confidence": 1.0,
     "configuration": {},
     "configuration_inapplicable": [],
@@ -243,10 +243,18 @@
         "type": "publication",
         "value": "venue=USENIX Security Symposium; peer_reviewed=true; cited_by=827; year=2025; citation_velocity=51.688",
         "value_en": null
+      },
+      {
+        "fetched_at": "2026-12-14",
+        "obtained_by": "auto",
+        "source": "https://openalex.org/W4391801218",
+        "type": "publication",
+        "value": "venue=USENIX Security Symposium; peer_reviewed=true; cited_by=850; year=2025; citation_velocity=53.125",
+        "value_en": null
       }
     ],
     "evidence_basis": "computed",
-    "evidence_count": 12,
+    "evidence_count": 13,
     "family": "K",
     "first_published": "2024-02",
     "groups": [],

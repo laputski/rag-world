@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-07",
+  "built_at": "2026-12-14",
   "count": 76,
   "levels": [
     "L0",
@@ -12,9 +12,9 @@
   ],
   "points": [
     {
-      "attention": 4.013,
+      "attention": 3.413,
       "attention_cohort": "2024",
-      "attention_raw": 33.343,
+      "attention_raw": 33.686,
       "confidence": 1.0,
       "evidence_basis": "computed",
       "first_published": "2024",
@@ -44,9 +44,9 @@
       "prose_id": "adaptive_rag"
     },
     {
-      "attention": 0.494,
+      "attention": 0.667,
       "attention_cohort": "2026",
-      "attention_raw": 0.4,
+      "attention_raw": 0.6,
       "confidence": 1.0,
       "evidence_basis": "computed",
       "first_published": "2026-07",
@@ -90,7 +90,7 @@
       "prose_id": "agentic_rag"
     },
     {
-      "attention": 1.587,
+      "attention": 1.573,
       "attention_cohort": "2025",
       "attention_raw": 7.889,
       "confidence": 1.0,
@@ -122,7 +122,7 @@
       "prose_id": "archrag"
     },
     {
-      "attention": 0.582,
+      "attention": 0.49,
       "attention_cohort": "2024",
       "attention_raw": 4.84,
       "confidence": 1.0,
@@ -172,9 +172,9 @@
       "prose_id": "bge_m3"
     },
     {
-      "attention": 41.502,
+      "attention": 41.932,
       "attention_cohort": null,
-      "attention_raw": 41.502,
+      "attention_raw": 41.932,
       "confidence": 1.0,
       "evidence_basis": "computed",
       "first_published": null,
@@ -200,9 +200,9 @@
       "prose_id": "bm25_sparse"
     },
     {
-      "attention": 0.411,
+      "attention": 0.416,
       "attention_cohort": "2025",
-      "attention_raw": 2.043,
+      "attention_raw": 2.087,
       "confidence": 1.0,
       "evidence_basis": "computed",
       "first_published": "2025",
@@ -228,7 +228,7 @@
       "prose_id": "causalrag"
     },
     {
-      "attention": 1.199,
+      "attention": 1.01,
       "attention_cohort": "2024",
       "attention_raw": 9.967,
       "confidence": 1.0,
@@ -256,9 +256,9 @@
       "prose_id": "cbr_rag"
     },
     {
-      "attention": 0.595,
+      "attention": 0.498,
       "attention_cohort": "2024",
-      "attention_raw": 4.943,
+      "attention_raw": 4.914,
       "confidence": 1.0,
       "evidence_basis": "computed",
       "first_published": "2024-01",
@@ -283,9 +283,9 @@
       "prose_id": "chatqa"
     },
     {
-      "attention": 41.74,
+      "attention": 42.078,
       "attention_cohort": null,
-      "attention_raw": 41.74,
+      "attention_raw": 42.078,
       "confidence": 1.0,
       "evidence_basis": "computed",
       "first_published": "2021",
@@ -316,9 +316,9 @@
       "prose_id": "colbert"
     },
     {
-      "attention": 4.275,
+      "attention": 3.642,
       "attention_cohort": "2024",
-      "attention_raw": 35.526,
+      "attention_raw": 35.947,
       "confidence": 1.0,
       "evidence_basis": "computed",
       "first_published": "2024-07",
@@ -371,9 +371,9 @@
       "prose_id": "contextual_retrieval"
     },
     {
-      "attention": 9.091,
+      "attention": 7.783,
       "attention_cohort": "2024",
-      "attention_raw": 75.545,
+      "attention_raw": 76.818,
       "confidence": 1.0,
       "evidence_basis": "computed",
       "first_published": "2024",
@@ -401,9 +401,9 @@
       "prose_id": "crag"
     },
     {
-      "attention": 0.281,
+      "attention": 0.284,
       "attention_cohort": "2023",
-      "attention_raw": 9.714,
+      "attention_raw": 9.829,
       "confidence": 1.0,
       "evidence_basis": "computed",
       "first_published": "2023-12",
@@ -432,9 +432,9 @@
       "prose_id": "dense_x_retrieval"
     },
     {
-      "attention": 1.477,
+      "attention": 1.501,
       "attention_cohort": "2023",
-      "attention_raw": 51.065,
+      "attention_raw": 51.903,
       "confidence": 1.0,
       "evidence_basis": "computed",
       "first_published": "2023",
@@ -460,7 +460,7 @@
       "prose_id": "dspy"
     },
     {
-      "attention": 0.786,
+      "attention": 0.707,
       "attention_cohort": "2026",
       "attention_raw": 0.636,
       "confidence": 1.0,
@@ -489,9 +489,9 @@
       "prose_id": "edge"
     },
     {
-      "attention": 0.221,
+      "attention": 0.19,
       "attention_cohort": "2024",
-      "attention_raw": 1.833,
+      "attention_raw": 1.875,
       "confidence": 1.0,
       "evidence_basis": "computed",
       "first_published": "2024-12",
@@ -514,7 +514,7 @@
       "prose_id": "edgerag"
     },
     {
-      "attention": 0.45,
+      "attention": 0.379,
       "attention_cohort": "2024",
       "attention_raw": 3.741,
       "confidence": 1.0,
@@ -539,9 +539,9 @@
       "prose_id": "embodied_rag"
     },
     {
-      "attention": 0.302,
+      "attention": 0.289,
       "attention_cohort": "2025",
-      "attention_raw": 1.5,
+      "attention_raw": 1.45,
       "confidence": 1.0,
       "evidence_basis": "computed",
       "first_published": "2025-04",
@@ -567,9 +567,9 @@
       "prose_id": "federated_rag"
     },
     {
-      "attention": 1.254,
+      "attention": 1.262,
       "attention_cohort": "2023",
-      "attention_raw": 43.34,
+      "attention_raw": 43.617,
       "confidence": 1.0,
       "evidence_basis": "computed",
       "first_published": "2023",
@@ -600,9 +600,9 @@
       "prose_id": "flare"
     },
     {
-      "attention": 0.528,
+      "attention": 0.573,
       "attention_cohort": "2025",
-      "attention_raw": 2.625,
+      "attention_raw": 2.875,
       "confidence": 1.0,
       "evidence_basis": "computed",
       "first_published": "2025-09",
@@ -625,7 +625,7 @@
       "prose_id": "g_reasoner"
     },
     {
-      "attention": 1.425,
+      "attention": 1.413,
       "attention_cohort": "2025",
       "attention_raw": 7.087,
       "confidence": 1.0,
@@ -649,9 +649,9 @@
       "prose_id": "gfm_rag"
     },
     {
-      "attention": 1.196,
+      "attention": 0.99,
       "attention_cohort": "2024",
-      "attention_raw": 9.935,
+      "attention_raw": 9.774,
       "confidence": 1.0,
       "evidence_basis": "computed",
       "first_published": "2024",
@@ -674,9 +674,9 @@
       "prose_id": "gnn_rag"
     },
     {
-      "attention": 0.323,
+      "attention": 0.449,
       "attention_cohort": "2024",
-      "attention_raw": 2.686,
+      "attention_raw": 4.429,
       "confidence": 1.0,
       "evidence_basis": "computed",
       "first_published": "2024",
@@ -699,9 +699,9 @@
       "prose_id": "graphreader"
     },
     {
-      "attention": 4.384,
+      "attention": 3.76,
       "attention_cohort": "2024",
-      "attention_raw": 36.429,
+      "attention_raw": 37.114,
       "confidence": 1.0,
       "evidence_basis": "computed",
       "first_published": "2024",
@@ -727,9 +727,9 @@
       "prose_id": "hipporag"
     },
     {
-      "attention": 29.511,
+      "attention": 29.66,
       "attention_cohort": null,
-      "attention_raw": 29.511,
+      "attention_raw": 29.66,
       "confidence": 1.0,
       "evidence_basis": "computed",
       "first_published": "2022",
@@ -791,9 +791,9 @@
       "prose_id": "ircot"
     },
     {
-      "attention": 0.804,
+      "attention": 1.237,
       "attention_cohort": "2024",
-      "attention_raw": 6.684,
+      "attention_raw": 12.211,
       "confidence": 1.0,
       "evidence_basis": "computed",
       "first_published": "2024",
@@ -820,7 +820,7 @@
       "prose_id": "kag"
     },
     {
-      "attention": 0.494,
+      "attention": 0.444,
       "attention_cohort": "2026",
       "attention_raw": 0.4,
       "confidence": 1.0,
@@ -843,9 +843,9 @@
       "prose_id": "lamar"
     },
     {
-      "attention": 0.74,
+      "attention": 0.619,
       "attention_cohort": "2024",
-      "attention_raw": 6.148,
+      "attention_raw": 6.111,
       "confidence": 1.0,
       "evidence_basis": "computed",
       "first_published": "2024",
@@ -866,7 +866,7 @@
       "prose_id": "late_chunking"
     },
     {
-      "attention": 2.719,
+      "attention": 2.444,
       "attention_cohort": "2026",
       "attention_raw": 2.2,
       "confidence": 1.0,
@@ -891,9 +891,9 @@
       "prose_id": "ledgermind"
     },
     {
-      "attention": 10.817,
+      "attention": 10.949,
       "attention_cohort": "2025",
-      "attention_raw": 53.783,
+      "attention_raw": 54.913,
       "confidence": 1.0,
       "evidence_basis": "computed",
       "first_published": "2025",
@@ -920,9 +920,9 @@
       "prose_id": "lightrag"
     },
     {
-      "attention": 1.363,
+      "attention": 1.396,
       "attention_cohort": "2025",
-      "attention_raw": 6.778,
+      "attention_raw": 7.0,
       "confidence": 1.0,
       "evidence_basis": "computed",
       "first_published": "2025-08",
@@ -949,9 +949,9 @@
       "prose_id": "logicrag"
     },
     {
-      "attention": 1.175,
+      "attention": 1.144,
       "attention_cohort": "2025",
-      "attention_raw": 5.842,
+      "attention_raw": 5.737,
       "confidence": 1.0,
       "evidence_basis": "computed",
       "first_published": "2025-05",
@@ -974,7 +974,7 @@
       "prose_id": "ma_rag"
     },
     {
-      "attention": 9.215,
+      "attention": 8.283,
       "attention_cohort": "2026",
       "attention_raw": 7.455,
       "confidence": 1.0,
@@ -1000,9 +1000,9 @@
       "prose_id": "magma"
     },
     {
-      "attention": 15.85,
+      "attention": 15.55,
       "attention_cohort": null,
-      "attention_raw": 15.85,
+      "attention_raw": 15.55,
       "confidence": 1.0,
       "evidence_basis": "computed",
       "first_published": null,
@@ -1031,9 +1031,9 @@
       "prose_id": "memorag"
     },
     {
-      "attention": 14.765,
+      "attention": 12.607,
       "attention_cohort": "2024",
-      "attention_raw": 122.688,
+      "attention_raw": 124.438,
       "confidence": 1.0,
       "evidence_basis": "manual",
       "first_published": "2024",
@@ -1089,9 +1089,9 @@
       "prose_id": "multi_query"
     },
     {
-      "attention": 7.746,
+      "attention": 7.695,
       "attention_cohort": null,
-      "attention_raw": 7.746,
+      "attention_raw": 7.695,
       "confidence": 1.0,
       "evidence_basis": "computed",
       "first_published": "2022",
@@ -1117,9 +1117,9 @@
       "prose_id": "murag"
     },
     {
-      "attention": 117.205,
+      "attention": 117.735,
       "attention_cohort": null,
-      "attention_raw": 117.205,
+      "attention_raw": 117.735,
       "confidence": 1.0,
       "evidence_basis": "computed",
       "first_published": null,
@@ -1141,7 +1141,7 @@
       "prose_id": "naive_dense"
     },
     {
-      "attention": 1.461,
+      "attention": 1.313,
       "attention_cohort": "2026",
       "attention_raw": 1.182,
       "confidence": 1.0,
@@ -1167,9 +1167,9 @@
       "prose_id": "neuro_symbolic_rag"
     },
     {
-      "attention": 1.049,
+      "attention": 1.058,
       "attention_cohort": "2025",
-      "attention_raw": 5.217,
+      "attention_raw": 5.304,
       "confidence": 1.0,
       "evidence_basis": "computed",
       "first_published": "2025",
@@ -1232,7 +1232,7 @@
       "prose_id": "opensearch"
     },
     {
-      "attention": 0.951,
+      "attention": 0.942,
       "attention_cohort": "2025",
       "attention_raw": 4.727,
       "confidence": 1.0,
@@ -1265,7 +1265,7 @@
       "prose_id": "pathrag"
     },
     {
-      "attention": 2.266,
+      "attention": 2.037,
       "attention_cohort": "2026",
       "attention_raw": 1.833,
       "confidence": 1.0,
@@ -1290,9 +1290,9 @@
       "prose_id": "pixelrag"
     },
     {
-      "attention": 0.784,
+      "attention": 0.768,
       "attention_cohort": "2025",
-      "attention_raw": 3.9,
+      "attention_raw": 3.85,
       "confidence": 1.0,
       "evidence_basis": "computed",
       "first_published": "2025",
@@ -1315,9 +1315,9 @@
       "prose_id": "poison_rag"
     },
     {
-      "attention": 6.22,
+      "attention": 5.382,
       "attention_cohort": "2024",
-      "attention_raw": 51.688,
+      "attention_raw": 53.125,
       "confidence": 1.0,
       "evidence_basis": "computed",
       "first_published": "2024-02",
@@ -1372,9 +1372,9 @@
       "prose_id": "qdrant"
     },
     {
-      "attention": 7.902,
+      "attention": 7.829,
       "attention_cohort": null,
-      "attention_raw": 7.902,
+      "attention_raw": 7.829,
       "confidence": 1.0,
       "evidence_basis": "computed",
       "first_published": "2022-11",
@@ -1401,9 +1401,9 @@
       "prose_id": "ra_cm3"
     },
     {
-      "attention": 0.326,
+      "attention": 0.322,
       "attention_cohort": "2023",
-      "attention_raw": 11.258,
+      "attention_raw": 11.129,
       "confidence": 1.0,
       "evidence_basis": "computed",
       "first_published": "2023-10",
@@ -1428,9 +1428,9 @@
       "prose_id": "ra_dit"
     },
     {
-      "attention": 0.361,
+      "attention": 0.298,
       "attention_cohort": "2024",
-      "attention_raw": 3.0,
+      "attention_raw": 2.943,
       "confidence": 1.0,
       "evidence_basis": "computed",
       "first_published": "2024",
@@ -1457,9 +1457,9 @@
       "prose_id": "ra_isf"
     },
     {
-      "attention": 1.995,
+      "attention": 1.676,
       "attention_cohort": "2024",
-      "attention_raw": 16.576,
+      "attention_raw": 16.545,
       "confidence": 1.0,
       "evidence_basis": "computed",
       "first_published": "2024-03",
@@ -1481,9 +1481,9 @@
       "prose_id": "raft"
     },
     {
-      "attention": 0.905,
+      "attention": 0.911,
       "attention_cohort": "2025",
-      "attention_raw": 4.5,
+      "attention_raw": 4.571,
       "confidence": 1.0,
       "evidence_basis": "computed",
       "first_published": "2025-10",
@@ -1506,9 +1506,9 @@
       "prose_id": "rag_anything"
     },
     {
-      "attention": 8.605,
+      "attention": 8.716,
       "attention_cohort": "2025",
-      "attention_raw": 42.786,
+      "attention_raw": 43.714,
       "confidence": 1.0,
       "evidence_basis": "computed",
       "first_published": "2025-02",
@@ -1558,9 +1558,9 @@
       "prose_id": "rag_fusion"
     },
     {
-      "attention": 4.037,
+      "attention": 3.481,
       "attention_cohort": "2024",
-      "attention_raw": 33.548,
+      "attention_raw": 34.355,
       "confidence": 1.0,
       "evidence_basis": "computed",
       "first_published": "2024",
@@ -1590,7 +1590,7 @@
       "prose_id": "raptor"
     },
     {
-      "attention": 0.989,
+      "attention": 0.889,
       "attention_cohort": "2026",
       "attention_raw": 0.8,
       "confidence": 1.0,
@@ -1615,9 +1615,9 @@
       "prose_id": "rarg"
     },
     {
-      "attention": 10.308,
+      "attention": 10.525,
       "attention_cohort": "2023",
-      "attention_raw": 356.349,
+      "attention_raw": 363.837,
       "confidence": 1.0,
       "evidence_basis": "computed",
       "first_published": "2023",
@@ -1648,9 +1648,9 @@
       "prose_id": "react"
     },
     {
-      "attention": 1.119,
+      "attention": 1.112,
       "attention_cohort": "2023",
-      "attention_raw": 38.686,
+      "attention_raw": 38.429,
       "confidence": 1.0,
       "evidence_basis": "computed",
       "first_published": "2023",
@@ -1696,9 +1696,9 @@
       "prose_id": "roza_graphs"
     },
     {
-      "attention": 0.061,
+      "attention": 0.059,
       "attention_cohort": "2023",
-      "attention_raw": 2.093,
+      "attention_raw": 2.023,
       "confidence": 1.0,
       "evidence_basis": "computed",
       "first_published": "2023-05",
@@ -1770,7 +1770,7 @@
       "prose_id": "self_rag"
     },
     {
-      "attention": 0.356,
+      "attention": 0.3,
       "attention_cohort": "2024",
       "attention_raw": 2.957,
       "confidence": 1.0,
@@ -1793,9 +1793,9 @@
       "prose_id": "simrag"
     },
     {
-      "attention": 1.598,
+      "attention": 1.574,
       "attention_cohort": "2025",
-      "attention_raw": 7.947,
+      "attention_raw": 7.895,
       "confidence": 1.0,
       "evidence_basis": "computed",
       "first_published": "2025",
@@ -1821,9 +1821,9 @@
       "prose_id": "speculative_rag"
     },
     {
-      "attention": 10.593,
+      "attention": 10.9,
       "attention_cohort": null,
-      "attention_raw": 10.593,
+      "attention_raw": 10.9,
       "confidence": 1.0,
       "evidence_basis": "computed",
       "first_published": "2009",
@@ -1846,9 +1846,9 @@
       "prose_id": "standard_hybridrag"
     },
     {
-      "attention": 0.38,
+      "attention": 0.383,
       "attention_cohort": "2023",
-      "attention_raw": 13.129,
+      "attention_raw": 13.226,
       "confidence": 1.0,
       "evidence_basis": "computed",
       "first_published": "2023-10",
@@ -1873,7 +1873,7 @@
       "prose_id": "step_back"
     },
     {
-      "attention": 0.175,
+      "attention": 0.173,
       "attention_cohort": "2025",
       "attention_raw": 0.87,
       "confidence": 1.0,
@@ -1897,7 +1897,7 @@
       "prose_id": "streaming_rag"
     },
     {
-      "attention": 0.214,
+      "attention": 0.212,
       "attention_cohort": "2025",
       "attention_raw": 1.062,
       "confidence": 1.0,
@@ -1926,9 +1926,9 @@
       "prose_id": "test_time"
     },
     {
-      "attention": 0.881,
+      "attention": 0.888,
       "attention_cohort": "2023",
-      "attention_raw": 30.452,
+      "attention_raw": 30.71,
       "confidence": 1.0,
       "evidence_basis": "computed",
       "first_published": "2023",
@@ -1955,9 +1955,9 @@
       "prose_id": "think_on_graph"
     },
     {
-      "attention": 1.011,
+      "attention": 1.111,
       "attention_cohort": "2026",
-      "attention_raw": 0.818,
+      "attention_raw": 1.0,
       "confidence": 1.0,
       "evidence_basis": "computed",
       "first_published": "2026-08",
@@ -1982,7 +1982,7 @@
       "prose_id": "uembed"
     },
     {
-      "attention": 0.137,
+      "attention": 0.123,
       "attention_cohort": "2026",
       "attention_raw": 0.111,
       "confidence": 1.0,
@@ -2030,7 +2030,7 @@
       "prose_id": "vectorless"
     },
     {
-      "attention": 2.472,
+      "attention": 2.222,
       "attention_cohort": "2026",
       "attention_raw": 2.0,
       "confidence": 1.0,
@@ -2055,9 +2055,9 @@
       "prose_id": "voicemem"
     },
     {
-      "attention": 0.736,
+      "attention": 0.622,
       "attention_cohort": "2024",
-      "attention_raw": 6.114,
+      "attention_raw": 6.143,
       "confidence": 1.0,
       "evidence_basis": "computed",
       "first_published": "2024",

@@ -1,8 +1,8 @@
 {
-  "built_at": "2026-12-07",
+  "built_at": "2026-12-14",
   "technology": {
     "aliases": [],
-    "attention": 0.951,
+    "attention": 0.942,
     "attention_cohort": "2025",
     "attention_raw": 4.727,
     "confidence": 1.0,
@@ -431,10 +431,18 @@
         "type": "publication",
         "value": "venue=Proceedings of the AAAI Conference on Artificial Intelligence; peer_reviewed=true; cited_by=104; year=2025; citation_velocity=4.727",
         "value_en": null
+      },
+      {
+        "fetched_at": "2026-12-14",
+        "obtained_by": "auto",
+        "source": "https://paperswithcode.co/api/v1/papers/2502.14902",
+        "type": "publication",
+        "value": "venue=AAAI 2026; peer_reviewed=true; citations_semantic_scholar=121; year=2025",
+        "value_en": null
       }
     ],
     "evidence_basis": "computed",
-    "evidence_count": 31,
+    "evidence_count": 32,
     "family": "B",
     "first_published": "2025",
     "groups": [
@@ -475,7 +483,7 @@
         "label_en": null,
         "status": "verified",
         "url": "https://github.com/BUPT-GAMMA/PathRAG",
-        "verified_at": "2026-11-09"
+        "verified_at": "2026-12-14"
       }
     ],
     "name": "PathRAG",

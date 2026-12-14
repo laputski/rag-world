@@ -1,10 +1,10 @@
 {
-  "built_at": "2026-12-07",
+  "built_at": "2026-12-14",
   "technology": {
     "aliases": [],
-    "attention": 41.74,
+    "attention": 42.078,
     "attention_cohort": null,
-    "attention_raw": 41.74,
+    "attention_raw": 42.078,
     "confidence": 1.0,
     "configuration": {
       "A1": "passage",
@@ -453,10 +453,26 @@
         "type": "package_downloads",
         "value": "package=colbert-ai; version=0.2.22; downloads_last_month=237115",
         "value_en": null
+      },
+      {
+        "fetched_at": "2026-12-14",
+        "obtained_by": "auto",
+        "source": "https://openalex.org/W3021397474",
+        "type": "publication",
+        "value": "venue=International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR); peer_reviewed=true; cited_by=3240; year=2020; citation_velocity=42.078",
+        "value_en": null
+      },
+      {
+        "fetched_at": "2026-12-14",
+        "obtained_by": "auto",
+        "source": "https://pypi.org/project/colbert-ai/",
+        "type": "package_downloads",
+        "value": "package=colbert-ai; version=0.2.22; downloads_last_month=234961",
+        "value_en": null
       }
     ],
     "evidence_basis": "computed",
-    "evidence_count": 35,
+    "evidence_count": 37,
     "family": "H",
     "first_published": "2021",
     "groups": [
@@ -468,7 +484,7 @@
     "kind": "technique",
     "level": "L4",
     "level_reason": {
-      "confidence": 0.75,
+      "confidence": 0.737,
       "evidence_basis": "computed",
       "missing": [
         "L5",
@@ -497,7 +513,7 @@
         "label_en": null,
         "status": "verified",
         "url": "https://github.com/stanford-futuredata/ColBERT",
-        "verified_at": "2026-11-09"
+        "verified_at": "2026-12-14"
       }
     ],
     "name": "ColBERT",

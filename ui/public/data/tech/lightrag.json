@@ -1,12 +1,12 @@
 {
-  "built_at": "2026-12-07",
+  "built_at": "2026-12-14",
   "technology": {
     "aliases": [
       "Light-RAG"
     ],
-    "attention": 10.817,
+    "attention": 10.949,
     "attention_cohort": "2025",
-    "attention_raw": 53.783,
+    "attention_raw": 54.913,
     "confidence": 1.0,
     "configuration": {
       "A1": "passage",
@@ -641,10 +641,34 @@
         "type": "package_downloads",
         "value": "package=lightrag-hku; version=1.5.8; downloads_last_month=180047",
         "value_en": null
+      },
+      {
+        "fetched_at": "2026-12-14",
+        "obtained_by": "auto",
+        "source": "https://github.com/HKUDS/LightRAG",
+        "type": "repository",
+        "value": "HKUDS/LightRAG: license=mit, last_push=2026-12-14, releases=yes",
+        "value_en": null
+      },
+      {
+        "fetched_at": "2026-12-14",
+        "obtained_by": "auto",
+        "source": "https://openalex.org/W4416034797",
+        "type": "publication",
+        "value": "venue=Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP); peer_reviewed=true; cited_by=1263; year=2025; citation_velocity=54.913",
+        "value_en": null
+      },
+      {
+        "fetched_at": "2026-12-14",
+        "obtained_by": "auto",
+        "source": "https://pypi.org/project/lightrag-hku/",
+        "type": "package_downloads",
+        "value": "package=lightrag-hku; version=1.5.8; downloads_last_month=193907",
+        "value_en": null
       }
     ],
     "evidence_basis": "computed",
-    "evidence_count": 57,
+    "evidence_count": 60,
     "family": "B",
     "first_published": "2025",
     "groups": [
@@ -656,7 +680,7 @@
     "kind": "architecture",
     "level": "L4",
     "level_reason": {
-      "confidence": 0.529,
+      "confidence": 0.5,
       "evidence_basis": "computed",
       "missing": [
         "L5",
@@ -685,7 +709,7 @@
         "label_en": null,
         "status": "verified",
         "url": "https://arxiv.org/abs/2410.05779",
-        "verified_at": "2026-11-09"
+        "verified_at": "2026-12-14"
       }
     ],
     "name": "LightRAG",

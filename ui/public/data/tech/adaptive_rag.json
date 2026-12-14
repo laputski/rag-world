@@ -1,10 +1,10 @@
 {
-  "built_at": "2026-12-07",
+  "built_at": "2026-12-14",
   "technology": {
     "aliases": [],
-    "attention": 4.013,
+    "attention": 3.413,
     "attention_cohort": "2024",
-    "attention_raw": 33.343,
+    "attention_raw": 33.686,
     "confidence": 1.0,
     "configuration": {
       "A1": "passage",
@@ -400,10 +400,18 @@
         "type": "publication",
         "value": "venue=Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT); peer_reviewed=true; cited_by=1167; year=2024; citation_velocity=33.343",
         "value_en": null
+      },
+      {
+        "fetched_at": "2026-12-14",
+        "obtained_by": "auto",
+        "source": "https://openalex.org/W4401042753",
+        "type": "publication",
+        "value": "venue=Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT); peer_reviewed=true; cited_by=1179; year=2024; citation_velocity=33.686",
+        "value_en": null
       }
     ],
     "evidence_basis": "computed",
-    "evidence_count": 24,
+    "evidence_count": 25,
     "family": "D",
     "first_published": "2024",
     "groups": [
@@ -443,7 +451,7 @@
         "label_en": null,
         "status": "verified",
         "url": "https://github.com/starsuzi/Adaptive-RAG",
-        "verified_at": "2026-11-09"
+        "verified_at": "2026-12-14"
       }
     ],
     "name": "Adaptive RAG",

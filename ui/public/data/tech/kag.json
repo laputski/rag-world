@@ -1,10 +1,10 @@
 {
-  "built_at": "2026-12-07",
+  "built_at": "2026-12-14",
   "technology": {
     "aliases": [],
-    "attention": 0.804,
+    "attention": 1.237,
     "attention_cohort": "2024",
-    "attention_raw": 6.684,
+    "attention_raw": 12.211,
     "confidence": 1.0,
     "configuration": {
       "A3": "extracted_triples",
@@ -319,10 +319,18 @@
         "type": "publication",
         "value": "venue=International World Wide Web Conference (WWW); peer_reviewed=true; cited_by=127; year=2025; citation_velocity=6.684",
         "value_en": null
+      },
+      {
+        "fetched_at": "2026-12-14",
+        "obtained_by": "auto",
+        "source": "https://openalex.org/W4410636953",
+        "type": "publication",
+        "value": "venue=International World Wide Web Conference (WWW); peer_reviewed=true; cited_by=232; year=2025; citation_velocity=12.211",
+        "value_en": null
       }
     ],
     "evidence_basis": "computed",
-    "evidence_count": 17,
+    "evidence_count": 18,
     "family": null,
     "first_published": "2024",
     "groups": [
@@ -363,7 +371,7 @@
         "label_en": null,
         "status": "verified",
         "url": "https://github.com/OpenSPG/KAG",
-        "verified_at": "2026-11-09"
+        "verified_at": "2026-12-14"
       }
     ],
     "name": "KAG",

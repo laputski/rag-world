@@ -1,12 +1,12 @@
 {
-  "built_at": "2026-12-07",
+  "built_at": "2026-12-14",
   "technology": {
     "aliases": [
       "Unified Embedding"
     ],
-    "attention": 1.011,
+    "attention": 1.111,
     "attention_cohort": "2026",
-    "attention_raw": 0.818,
+    "attention_raw": 1.0,
     "barriers": "Разреженное представление получают из словаря модели, а у порождающей модели с причинным вниманием каждая лексема видит только предшествующие. Прямое приписывание весов всему словарю с одной позиции даёт низкое качество.",
     "barriers_en": "A sparse representation is obtained from the model's vocabulary, and in a decoder-only model with causal attention every token sees only the past. Assigning weights over the whole vocabulary from a single position directly gives poor quality.",
     "confidence": 1.0,
@@ -262,10 +262,26 @@
         "type": "publication",
         "value": "venue=Conference on Empirical Methods in Natural Language Processing (EMNLP); peer_reviewed=true; cited_by=9; year=2026; citation_velocity=0.818",
         "value_en": null
+      },
+      {
+        "fetched_at": "2026-12-14",
+        "obtained_by": "auto",
+        "source": "https://openalex.org/W7172392400",
+        "type": "publication",
+        "value": "venue=Conference on Empirical Methods in Natural Language Processing (EMNLP); peer_reviewed=true; cited_by=11; year=2026; citation_velocity=1.0",
+        "value_en": null
+      },
+      {
+        "fetched_at": "2026-12-14",
+        "obtained_by": "auto",
+        "source": "https://paperswithcode.co/api/v1/papers/2608.02583",
+        "type": "publication",
+        "value": "venue=EMNLP 2026; peer_reviewed=true; citations_semantic_scholar=11; year=2026",
+        "value_en": null
       }
     ],
     "evidence_basis": "computed",
-    "evidence_count": 8,
+    "evidence_count": 10,
     "family": null,
     "first_published": "2026-08",
     "groups": [

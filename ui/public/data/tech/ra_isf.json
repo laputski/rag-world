@@ -1,10 +1,10 @@
 {
-  "built_at": "2026-12-07",
+  "built_at": "2026-12-14",
   "technology": {
     "aliases": [],
-    "attention": 0.361,
+    "attention": 0.298,
     "attention_cohort": "2024",
-    "attention_raw": 3.0,
+    "attention_raw": 2.943,
     "confidence": 1.0,
     "configuration": {
       "B1": "subquestion_decomposition",
@@ -280,10 +280,18 @@
         "type": "publication",
         "value": "venue=Findings of the Association for Computational Linguistics: ACL (Findings of ACL); peer_reviewed=true; cited_by=105; year=2024; citation_velocity=3.0",
         "value_en": null
+      },
+      {
+        "fetched_at": "2026-12-14",
+        "obtained_by": "auto",
+        "source": "https://openalex.org/W4402670862",
+        "type": "publication",
+        "value": "venue=Findings of the Association for Computational Linguistics: ACL (Findings of ACL); peer_reviewed=true; cited_by=103; year=2024; citation_velocity=2.943",
+        "value_en": null
       }
     ],
     "evidence_basis": "computed",
-    "evidence_count": 16,
+    "evidence_count": 17,
     "family": null,
     "first_published": "2024",
     "groups": [
@@ -324,7 +332,7 @@
         "label_en": null,
         "status": "verified",
         "url": "https://github.com/OceannTwT/ra-isf",
-        "verified_at": "2026-11-09"
+        "verified_at": "2026-12-14"
       }
     ],
     "name": "RA-ISF",

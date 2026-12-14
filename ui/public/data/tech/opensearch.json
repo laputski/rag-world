@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-07",
+  "built_at": "2026-12-14",
   "technology": {
     "aliases": [],
     "attention": null,
@@ -471,10 +471,26 @@
         "type": "package_downloads",
         "value": "package=opensearch-py; version=3.2.0; downloads_last_month=34709657",
         "value_en": null
+      },
+      {
+        "fetched_at": "2026-12-14",
+        "obtained_by": "auto",
+        "source": "https://github.com/opensearch-project/OpenSearch",
+        "type": "repository",
+        "value": "opensearch-project/OpenSearch: license=apache-2.0, last_push=2026-12-14, releases=yes",
+        "value_en": null
+      },
+      {
+        "fetched_at": "2026-12-14",
+        "obtained_by": "auto",
+        "source": "https://pypi.org/project/opensearch-py/",
+        "type": "package_downloads",
+        "value": "package=opensearch-py; version=3.2.0; downloads_last_month=34552604",
+        "value_en": null
       }
     ],
     "evidence_basis": "manual",
-    "evidence_count": 35,
+    "evidence_count": 37,
     "family": null,
     "first_published": null,
     "groups": [
@@ -514,7 +530,7 @@
         "label_en": null,
         "status": "verified",
         "url": "https://github.com/opensearch-project/OpenSearch",
-        "verified_at": "2026-11-09"
+        "verified_at": "2026-12-14"
       }
     ],
     "name": "OpenSearch",

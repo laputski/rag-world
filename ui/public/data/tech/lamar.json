@@ -1,10 +1,10 @@
 {
-  "built_at": "2026-12-07",
+  "built_at": "2026-12-14",
   "technology": {
     "aliases": [
       "Language-Aware Multilingual Alignment Reranker"
     ],
-    "attention": 0.494,
+    "attention": 0.444,
     "attention_cohort": "2026",
     "attention_raw": 0.4,
     "barriers": "Просто предпочесть язык запроса нельзя: так теряется смысловая относимость, ради которой переранжировщик и нужен. Оценки относимости к тому же несопоставимы между языками.",

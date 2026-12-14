@@ -1,11 +1,11 @@
 {
-  "built_at": "2026-12-07",
+  "built_at": "2026-12-14",
   "technology": {
     "aliases": [
       "PIXELRAG",
       "Pixel RAG"
     ],
-    "attention": 2.266,
+    "attention": 2.037,
     "attention_cohort": "2026",
     "attention_raw": 1.833,
     "confidence": 1.0,

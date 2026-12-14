@@ -1,10 +1,10 @@
 {
-  "built_at": "2026-12-07",
+  "built_at": "2026-12-14",
   "technology": {
     "aliases": [
       "CBR-RAG"
     ],
-    "attention": 1.199,
+    "attention": 1.01,
     "attention_cohort": "2024",
     "attention_raw": 9.967,
     "confidence": 1.0,
@@ -344,7 +344,7 @@
         "label_en": null,
         "status": "verified",
         "url": "https://github.com/rgu-iit-bt/cbr-for-legal-rag",
-        "verified_at": "2026-11-09"
+        "verified_at": "2026-12-14"
       }
     ],
     "name": "CBR-RAG",

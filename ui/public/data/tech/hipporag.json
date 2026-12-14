@@ -1,12 +1,12 @@
 {
-  "built_at": "2026-12-07",
+  "built_at": "2026-12-14",
   "technology": {
     "aliases": [
       "HippoRAG 2"
     ],
-    "attention": 4.384,
+    "attention": 3.76,
     "attention_cohort": "2024",
-    "attention_raw": 36.429,
+    "attention_raw": 37.114,
     "confidence": 1.0,
     "configuration": {
       "A1": "passage",
@@ -431,10 +431,18 @@
         "type": "publication",
         "value": "venue=neural information processing systems; peer_reviewed=true; cited_by=1275; year=2024; citation_velocity=36.429",
         "value_en": null
+      },
+      {
+        "fetched_at": "2026-12-14",
+        "obtained_by": "auto",
+        "source": "https://openalex.org/W4415797504",
+        "type": "publication",
+        "value": "venue=neural information processing systems; peer_reviewed=true; cited_by=1299; year=2024; citation_velocity=37.114",
+        "value_en": null
       }
     ],
     "evidence_basis": "computed",
-    "evidence_count": 33,
+    "evidence_count": 34,
     "family": "B",
     "first_published": "2024",
     "groups": [

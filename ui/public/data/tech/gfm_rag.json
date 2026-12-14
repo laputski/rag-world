@@ -1,10 +1,10 @@
 {
-  "built_at": "2026-12-07",
+  "built_at": "2026-12-14",
   "technology": {
     "aliases": [
       "Graph Foundation Model for RAG"
     ],
-    "attention": 1.425,
+    "attention": 1.413,
     "attention_cohort": "2025",
     "attention_raw": 7.087,
     "confidence": 1.0,

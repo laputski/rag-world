@@ -1,10 +1,10 @@
 {
-  "built_at": "2026-12-07",
+  "built_at": "2026-12-14",
   "technology": {
     "aliases": [],
-    "attention": 10.308,
+    "attention": 10.525,
     "attention_cohort": "2023",
-    "attention_raw": 356.349,
+    "attention_raw": 363.837,
     "confidence": 1.0,
     "configuration": {
       "A1": "passage",
@@ -342,10 +342,18 @@
         "type": "publication",
         "value": "venue=International Conference on Learning Representations; peer_reviewed=true; cited_by=15323; year=2023; citation_velocity=356.349",
         "value_en": null
+      },
+      {
+        "fetched_at": "2026-12-14",
+        "obtained_by": "auto",
+        "source": "https://openalex.org/W4304195432",
+        "type": "publication",
+        "value": "venue=International Conference on Learning Representations; peer_reviewed=true; cited_by=15645; year=2023; citation_velocity=363.837",
+        "value_en": null
       }
     ],
     "evidence_basis": "computed",
-    "evidence_count": 23,
+    "evidence_count": 24,
     "family": "C",
     "first_published": "2023",
     "groups": [
@@ -386,7 +394,7 @@
         "label_en": null,
         "status": "verified",
         "url": "https://github.com/ysymyth/ReAct",
-        "verified_at": "2026-11-09"
+        "verified_at": "2026-12-14"
       }
     ],
     "name": "ReAct",

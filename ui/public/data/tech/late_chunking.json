@@ -1,10 +1,10 @@
 {
-  "built_at": "2026-12-07",
+  "built_at": "2026-12-14",
   "technology": {
     "aliases": [],
-    "attention": 0.74,
+    "attention": 0.619,
     "attention_cohort": "2024",
-    "attention_raw": 6.148,
+    "attention_raw": 6.111,
     "confidence": 1.0,
     "configuration": {
       "A1": "passage",
@@ -266,10 +266,18 @@
         "type": "publication",
         "value": "venue=arXiv; peer_reviewed=false; cited_by=166; year=2024; citation_velocity=6.148",
         "value_en": null
+      },
+      {
+        "fetched_at": "2026-12-14",
+        "obtained_by": "auto",
+        "source": "https://openalex.org/W4403882995",
+        "type": "publication",
+        "value": "venue=arXiv; peer_reviewed=false; cited_by=165; year=2024; citation_velocity=6.111",
+        "value_en": null
       }
     ],
     "evidence_basis": "computed",
-    "evidence_count": 12,
+    "evidence_count": 13,
     "family": "H",
     "first_published": "2024",
     "groups": [
