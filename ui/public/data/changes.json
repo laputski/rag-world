@@ -1,6 +1,76 @@
 {
-  "built_at": "2026-12-14",
+  "built_at": "2026-12-21",
   "changes": [
+    {
+      "changed_at": "2026-12-21",
+      "evidence": [
+        {
+          "source": "https://openalex.org/W4392930030",
+          "type": "publication"
+        },
+        {
+          "source": "https://arxiv.org/abs/2403.10131",
+          "type": "publication"
+        },
+        {
+          "source": "https://openalex.org/W4392930030",
+          "type": "publication"
+        },
+        {
+          "source": "https://openalex.org/W4392930030",
+          "type": "publication"
+        },
+        {
+          "source": "https://openalex.org/W4392930030",
+          "type": "publication"
+        },
+        {
+          "source": "https://openalex.org/W4392930030",
+          "type": "publication"
+        },
+        {
+          "source": "https://openalex.org/W4392930030",
+          "type": "publication"
+        },
+        {
+          "source": "https://openalex.org/W4392930030",
+          "type": "publication"
+        },
+        {
+          "source": "https://openalex.org/W4392930030",
+          "type": "publication"
+        },
+        {
+          "source": "https://openalex.org/W4392930030",
+          "type": "publication"
+        },
+        {
+          "source": "https://openalex.org/W4392930030",
+          "type": "publication"
+        },
+        {
+          "source": "https://openalex.org/W4392930030",
+          "type": "publication"
+        },
+        {
+          "source": "https://openalex.org/W4392930030",
+          "type": "publication"
+        },
+        {
+          "source": "https://openalex.org/W4392930030",
+          "type": "publication"
+        },
+        {
+          "source": "https://openalex.org/W4392930030",
+          "type": "publication"
+        }
+      ],
+      "kind": "level_up",
+      "level_after": "L2",
+      "level_before": "L1",
+      "name": "RAFT",
+      "technology_id": "raft"
+    },
     {
       "changed_at": "2026-12-07",
       "evidence": [

@@ -1,10 +1,10 @@
 {
-  "built_at": "2026-12-14",
+  "built_at": "2026-12-21",
   "technology": {
     "aliases": [],
-    "attention": 7.829,
+    "attention": 8.049,
     "attention_cohort": null,
-    "attention_raw": 7.829,
+    "attention_raw": 8.049,
     "confidence": 1.0,
     "configuration": {
       "A1": "passage",
@@ -260,10 +260,18 @@
         "type": "publication",
         "value": "venue=International Conference on Machine Learning; peer_reviewed=true; cited_by=321; year=2023; citation_velocity=7.829",
         "value_en": null
+      },
+      {
+        "fetched_at": "2026-12-21",
+        "obtained_by": "auto",
+        "source": "https://openalex.org/W4309953147",
+        "type": "publication",
+        "value": "venue=International Conference on Machine Learning; peer_reviewed=true; cited_by=330; year=2023; citation_velocity=8.049",
+        "value_en": null
       }
     ],
     "evidence_basis": "computed",
-    "evidence_count": 12,
+    "evidence_count": 13,
     "family": null,
     "first_published": "2022-11",
     "groups": [

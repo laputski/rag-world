@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-14",
+  "built_at": "2026-12-21",
   "technology": {
     "aliases": [],
     "attention": null,
@@ -338,10 +338,18 @@
         "type": "package_downloads",
         "value": "package=FlagEmbedding; version=1.4.2; downloads_last_month=504190",
         "value_en": null
+      },
+      {
+        "fetched_at": "2026-12-21",
+        "obtained_by": "auto",
+        "source": "https://pypi.org/project/FlagEmbedding/",
+        "type": "package_downloads",
+        "value": "package=FlagEmbedding; version=1.4.2; downloads_last_month=510748",
+        "value_en": null
       }
     ],
     "evidence_basis": "computed",
-    "evidence_count": 19,
+    "evidence_count": 20,
     "family": null,
     "first_published": null,
     "groups": [

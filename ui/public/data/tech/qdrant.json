@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-14",
+  "built_at": "2026-12-21",
   "technology": {
     "aliases": [],
     "attention": null,
@@ -464,10 +464,26 @@
         "type": "package_downloads",
         "value": "package=qdrant-client; version=1.20.1; downloads_last_month=17331549",
         "value_en": null
+      },
+      {
+        "fetched_at": "2026-12-21",
+        "obtained_by": "auto",
+        "source": "https://github.com/qdrant/qdrant",
+        "type": "repository",
+        "value": "qdrant/qdrant: license=apache-2.0, last_push=2026-12-21, releases=yes",
+        "value_en": null
+      },
+      {
+        "fetched_at": "2026-12-21",
+        "obtained_by": "auto",
+        "source": "https://pypi.org/project/qdrant-client/",
+        "type": "package_downloads",
+        "value": "package=qdrant-client; version=1.20.1; downloads_last_month=17487855",
+        "value_en": null
       }
     ],
     "evidence_basis": "manual",
-    "evidence_count": 36,
+    "evidence_count": 38,
     "family": null,
     "first_published": null,
     "groups": [

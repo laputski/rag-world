@@ -6,7 +6,14 @@
     <language>ru</language>
     <link>https://ragworld.org/changes</link>
     <atom:link href="https://ragworld.org/data/feed.ru.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Дайджест за 2026-12-21</title>
+      <description>Поднялись в уровне RAFT с L1 до L2. Собрано 77 свидетельств: 64 о публикациях, 7 о загрузках пакетов, 6 о репозиториях. Сейчас в реестре 76 записей. Уровень L0 у 4 записей, L1 у 18, L2 у 23, L3 у 23, L4 у 3, L5 у 3. У 2 записей уровень не вычислен, потому что свидетельств пока нет.</description>
+      <link>https://ragworld.org/digest</link>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">digest-2026-12-21</guid>
+    </item>
     <item>
       <title>Дайджест за 2026-12-14</title>
       <description>Собрано 69 свидетельств: 56 о публикациях, 7 о загрузках пакетов, 6 о репозиториях. Сейчас в реестре 76 записей. Уровень L0 у 4 записей, L1 у 19, L2 у 22, L3 у 23, L4 у 3, L5 у 3. У 2 записей уровень не вычислен, потому что свидетельств пока нет.</description>
@@ -141,11 +148,11 @@
       <guid isPermaLink="false">digest-2026-08-17</guid>
     </item>
     <item>
-      <title>Дайджест за 2026-08-14</title>
-      <description>Впервые получили уровень 8 записей: LAMAR, RARG, UEmbed, PixelRAG, RAG-Anything, CBR-RAG, ROZA Graphs, Standard HybridRAG. Поднялись в уровне BM25 Sparse с L0 до L2. Собрано 56 свидетельств: 42 о публикациях, 7 о загрузках пакетов, 5 о репозиториях, 2 о промышленном применении. Сейчас в реестре 69 записей. Уровень L0 у 6 записей, L1 у 24, L2 у 32, L3 у 3, L4 у 1, L5 у 1. У 2 записей уровень не вычислен, потому что свидетельств пока нет.</description>
-      <link>https://ragworld.org/digest</link>
-      <pubDate>Fri, 14 Aug 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">digest-2026-08-14</guid>
+      <title>RAFT: L1 &gt; L2</title>
+      <description>publication https://openalex.org/W4392930030, publication https://arxiv.org/abs/2403.10131, publication https://openalex.org/W4392930030, publication https://openalex.org/W4392930030, publication https://openalex.org/W4392930030</description>
+      <link>https://ragworld.org/tech/raft</link>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">raft-2026-12-21-L2</guid>
     </item>
     <item>
       <title>PoisonedRAG: L1 &gt; L2</title>
@@ -489,13 +496,6 @@
       <link>https://ragworld.org/tech/rag_as_memory</link>
       <pubDate>Wed, 12 Aug 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">rag_as_memory-2026-08-12-L2</guid>
-    </item>
-    <item>
-      <title>Naive Dense: нет &gt; L2</title>
-      <description>publication https://paperswithcode.co/api/v1/papers/2004.04906</description>
-      <link>https://ragworld.org/tech/naive_dense</link>
-      <pubDate>Wed, 12 Aug 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">naive_dense-2026-08-12-L2</guid>
     </item>
   </channel>
 </rss>

@@ -1,10 +1,10 @@
 {
-  "built_at": "2026-12-14",
+  "built_at": "2026-12-21",
   "technology": {
     "aliases": [],
-    "attention": 0.449,
+    "attention": 0.448,
     "attention_cohort": "2024",
-    "attention_raw": 4.429,
+    "attention_raw": 4.571,
     "confidence": 1.0,
     "configuration": {
       "A3": "summary",
@@ -307,10 +307,18 @@
         "type": "publication",
         "value": "venue=Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP); peer_reviewed=true; cited_by=155; year=2024; citation_velocity=4.429",
         "value_en": null
+      },
+      {
+        "fetched_at": "2026-12-21",
+        "obtained_by": "auto",
+        "source": "https://openalex.org/W4404781346",
+        "type": "publication",
+        "value": "venue=Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP); peer_reviewed=true; cited_by=160; year=2024; citation_velocity=4.571",
+        "value_en": null
       }
     ],
     "evidence_basis": "computed",
-    "evidence_count": 15,
+    "evidence_count": 16,
     "family": null,
     "first_published": "2024",
     "groups": [

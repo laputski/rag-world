@@ -1,10 +1,10 @@
 {
-  "built_at": "2026-12-14",
+  "built_at": "2026-12-21",
   "technology": {
     "aliases": [],
-    "attention": 0.298,
+    "attention": 0.294,
     "attention_cohort": "2024",
-    "attention_raw": 2.943,
+    "attention_raw": 3.0,
     "confidence": 1.0,
     "configuration": {
       "B1": "subquestion_decomposition",

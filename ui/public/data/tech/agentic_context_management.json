@@ -1,13 +1,13 @@
 {
-  "built_at": "2026-12-14",
+  "built_at": "2026-12-21",
   "technology": {
     "aliases": [
       "ACM",
       "Maximem Synap"
     ],
-    "attention": 0.667,
+    "attention": 0.846,
     "attention_cohort": "2026",
-    "attention_raw": 0.6,
+    "attention_raw": 0.8,
     "confidence": 1.0,
     "configuration": {
       "A3": "metadata",
@@ -223,10 +223,18 @@
         "type": "publication",
         "value": "venue=arXiv; peer_reviewed=false; cited_by=3; year=2026; citation_velocity=0.6",
         "value_en": null
+      },
+      {
+        "fetched_at": "2026-12-21",
+        "obtained_by": "auto",
+        "source": "https://openalex.org/W7170546313",
+        "type": "publication",
+        "value": "venue=arXiv; peer_reviewed=false; cited_by=4; year=2026; citation_velocity=0.8",
+        "value_en": null
       }
     ],
     "evidence_basis": "computed",
-    "evidence_count": 6,
+    "evidence_count": 7,
     "family": null,
     "first_published": "2026-07",
     "groups": [
@@ -260,7 +268,7 @@
         "label_en": null,
         "status": "verified",
         "url": "https://arxiv.org/abs/2607.21503",
-        "verified_at": "2026-11-16"
+        "verified_at": "2026-12-21"
       }
     ],
     "name": "Agentic Context Management",

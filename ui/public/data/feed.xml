@@ -6,7 +6,14 @@
     <language>en</language>
     <link>https://ragworld.org/changes</link>
     <atom:link href="https://ragworld.org/data/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Digest for 2026-12-21</title>
+      <description>Rose in level: RAFT from L1 to L2. Collected 77 pieces of evidence: 64 about publications, 7 about package downloads, 6 about repositories. The registry now holds 76 records. Level L0 in 4 records, L1 in 18, L2 in 23, L3 in 23, L4 in 3, L5 in 3. For 2 records no level is computed, because there is no evidence yet.</description>
+      <link>https://ragworld.org/digest</link>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">digest-2026-12-21</guid>
+    </item>
     <item>
       <title>Digest for 2026-12-14</title>
       <description>Collected 69 pieces of evidence: 56 about publications, 7 about package downloads, 6 about repositories. The registry now holds 76 records. Level L0 in 4 records, L1 in 19, L2 in 22, L3 in 23, L4 in 3, L5 in 3. For 2 records no level is computed, because there is no evidence yet.</description>
@@ -141,11 +148,11 @@
       <guid isPermaLink="false">digest-2026-08-17</guid>
     </item>
     <item>
-      <title>Digest for 2026-08-14</title>
-      <description>Received a level for the first time: 8 records, namely LAMAR, RARG, UEmbed, PixelRAG, RAG-Anything, CBR-RAG, ROZA Graphs, Standard HybridRAG. Rose in level: BM25 Sparse from L0 to L2. Collected 56 pieces of evidence: 42 about publications, 7 about package downloads, 5 about repositories, 2 about industrial use. The registry now holds 69 records. Level L0 in 6 records, L1 in 24, L2 in 32, L3 in 3, L4 in 1, L5 in 1. For 2 records no level is computed, because there is no evidence yet.</description>
-      <link>https://ragworld.org/digest</link>
-      <pubDate>Fri, 14 Aug 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">digest-2026-08-14</guid>
+      <title>RAFT: L1 &gt; L2</title>
+      <description>publication https://openalex.org/W4392930030, publication https://arxiv.org/abs/2403.10131, publication https://openalex.org/W4392930030, publication https://openalex.org/W4392930030, publication https://openalex.org/W4392930030</description>
+      <link>https://ragworld.org/tech/raft</link>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">raft-2026-12-21-L2</guid>
     </item>
     <item>
       <title>PoisonedRAG: L1 &gt; L2</title>
@@ -489,13 +496,6 @@
       <link>https://ragworld.org/tech/rag_as_memory</link>
       <pubDate>Wed, 12 Aug 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">rag_as_memory-2026-08-12-L2</guid>
-    </item>
-    <item>
-      <title>Naive Dense: none &gt; L2</title>
-      <description>publication https://paperswithcode.co/api/v1/papers/2004.04906</description>
-      <link>https://ragworld.org/tech/naive_dense</link>
-      <pubDate>Wed, 12 Aug 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">naive_dense-2026-08-12-L2</guid>
     </item>
   </channel>
 </rss>

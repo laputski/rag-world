@@ -1,10 +1,10 @@
 {
-  "built_at": "2026-12-14",
+  "built_at": "2026-12-21",
   "technology": {
     "aliases": [],
-    "attention": 1.676,
+    "attention": 1.583,
     "attention_cohort": "2024",
-    "attention_raw": 16.545,
+    "attention_raw": 16.143,
     "confidence": 1.0,
     "configuration": {
       "A1": "passage",
@@ -254,10 +254,18 @@
         "type": "publication",
         "value": "venue=arXiv; peer_reviewed=false; cited_by=546; year=2024; citation_velocity=16.545",
         "value_en": null
+      },
+      {
+        "fetched_at": "2026-12-21",
+        "obtained_by": "auto",
+        "source": "https://openalex.org/W4392930030",
+        "type": "publication",
+        "value": "venue=DOI 10.52202; peer_reviewed=true; cited_by=565; year=2024; citation_velocity=16.143",
+        "value_en": null
       }
     ],
     "evidence_basis": "computed",
-    "evidence_count": 14,
+    "evidence_count": 15,
     "family": "I",
     "first_published": "2024-03",
     "groups": [
@@ -266,12 +274,11 @@
     ],
     "id": "raft",
     "kind": "technique",
-    "level": "L1",
+    "level": "L2",
     "level_reason": {
       "confidence": 1.0,
       "evidence_basis": "computed",
       "missing": [
-        "L2",
         "L3",
         "L4",
         "L5",
@@ -279,7 +286,8 @@
       ],
       "satisfied": [
         "L0",
-        "L1"
+        "L1",
+        "L2"
       ]
     },
     "links": [

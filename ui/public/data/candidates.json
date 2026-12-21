@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-14",
+  "built_at": "2026-12-21",
   "candidates": [
     {
       "abstract": "Recent advances in omni-modal large language models (Omni LLMs) offer unprecedented opportunities for learning unified representations across text, images, videos, and audio. However, how to effectively transfer their capabilities into general-purpose embedding models remains underexplored. We introduce Omni2Vec, the first fully open framework for transforming Omni LLMs into unified embedding models for any-to-any multimodal retrieval.",
@@ -406,6 +406,36 @@
       "source": "https://arxiv.org/abs/2409.15566",
       "tasks": [],
       "title": "GEM-RAG: Graphical Eigen Memories For Retrieval Augmented Generation",
+      "verdict": null
+    },
+    {
+      "abstract": "Long-term memory has emerged as a critical component of LLM agents that work with users and with each other over weeks of interaction. However, existing agent memories rely on an implicit assumption that every conflict among remembered facts has a single winner: they let the model pick one version, overwrite older entries with newer ones, or resolve conflicts at read time into one value.",
+      "arxiv_id": "2612.24625",
+      "citations": 0,
+      "curated_by": [],
+      "fit": {
+        "score": 4,
+        "signals": [
+          {
+            "code": "nearTask",
+            "tasks": [
+              "agents"
+            ]
+          },
+          {
+            "code": "named"
+          }
+        ]
+      },
+      "found_at": "2026-12-21",
+      "found_by": "catalogue",
+      "published": "2026-12-15",
+      "repositories": [],
+      "source": "https://paperswithcode.co/api/v1/papers/2612.24625",
+      "tasks": [
+        "agents"
+      ],
+      "title": "CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers",
       "verdict": null
     },
     {
@@ -1434,6 +1464,110 @@
       "source": "https://arxiv.org/abs/2405.16506",
       "tasks": [],
       "title": "GRAG: Graph Retrieval-Augmented Generation",
+      "verdict": null
+    },
+    {
+      "abstract": "Retrieval-augmented generation (RAG) passes the top k passages of a retrieval pipeline to the LLM that answers. For a multi-hop question, the evidence is complete only when the top k holds every passage of the question's evidence chain. But top-k selection scores each passage on its own, by how well it matches the question.",
+      "arxiv_id": "2612.30020",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 3,
+        "signals": [
+          {
+            "code": "named"
+          },
+          {
+            "code": "mechanismWeak",
+            "count": 3
+          }
+        ]
+      },
+      "found_at": "2026-12-21",
+      "found_by": "archive",
+      "published": "2026-12-18",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2612.30020",
+      "tasks": [],
+      "title": "KNIT: Recovering the Passage That Top-k Truncation Cuts",
+      "verdict": null
+    },
+    {
+      "abstract": "Retrieval-Augmented Generation has rapidly emerged as a cornerstone for grounding Large Language Models (LLMs) in domain-specific knowledge. In this context, query-focused retrieval over related documents requires selecting content that is both relevant to a user query and minimally redundant, so that a bounded context window is not spent on near-duplicates.",
+      "arxiv_id": "2612.28510",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 3,
+        "signals": [
+          {
+            "code": "named"
+          },
+          {
+            "code": "mechanismWeak",
+            "count": 5
+          }
+        ]
+      },
+      "found_at": "2026-12-21",
+      "found_by": "archive",
+      "published": "2026-12-17",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2612.28510",
+      "tasks": [],
+      "title": "QMMR: Quantum-Inspired Redundancy Control for Retrieval-Augmented Generation",
+      "verdict": null
+    },
+    {
+      "abstract": "Legal article retrieval remains challenging because users often describe legal problems using informal and context-dependent language, whereas legal statutes rely on formal and abstract terminology. Existing retrieval approaches mainly focus on textual similarity and struggle to bridge the gap between user expressions, statutory language, and practical legal knowledge.",
+      "arxiv_id": "2612.25402",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 3,
+        "signals": [
+          {
+            "code": "named"
+          },
+          {
+            "code": "mechanismWeak",
+            "count": 3
+          }
+        ]
+      },
+      "found_at": "2026-12-21",
+      "found_by": "archive",
+      "published": "2026-12-15",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2612.25402",
+      "tasks": [],
+      "title": "CLAREX: Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory",
+      "verdict": null
+    },
+    {
+      "abstract": "Knowledge graphs (KGs) support many applications, such as question answering, recommendation systems, and retrieval-augmented generation. However, they often contain semantic noise, which refers to incorrect but seemingly reasonable facts (triples). Detecting these errors at scale is difficult because manual verification requires significant time.",
+      "arxiv_id": "2612.22469",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 3,
+        "signals": [
+          {
+            "code": "named"
+          },
+          {
+            "code": "mechanismWeak",
+            "count": 3
+          }
+        ]
+      },
+      "found_at": "2026-12-21",
+      "found_by": "archive",
+      "published": "2026-12-14",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2612.22469",
+      "tasks": [],
+      "title": "QuERA: LLM-Augmented Selective Noise Detection for Cost-Aware Knowledge Graph Quality Assurance",
       "verdict": null
     },
     {
@@ -3574,6 +3708,116 @@
       "source": "https://arxiv.org/abs/2410.20724",
       "tasks": [],
       "title": "Simple Is Effective: The Roles of Graphs and Large Language Models in Knowledge-Graph-Based Retrieval-Augmented Generation",
+      "verdict": null
+    },
+    {
+      "abstract": "AI-driven chip design is reshaping electronic design automation (EDA). As Moores Law slows and 3D stacking and chiplet architectures gain traction, AI-enabled toolchains are expected to automate more of the design flow, leaving manual input to specialized tasks. Recent advances in large language models (LLMs) have accelerated hardware-design automation, especially hardware description language (HDL) generation.",
+      "arxiv_id": "2612.30548",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 2,
+        "signals": [
+          {
+            "code": "named"
+          }
+        ]
+      },
+      "found_at": "2026-12-21",
+      "found_by": "archive",
+      "published": "2026-12-18",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2612.30548",
+      "tasks": [],
+      "title": "SynForge: Agentic AI-assisted Secured High-Level Synthesis for Integrated Circuits",
+      "verdict": null
+    },
+    {
+      "abstract": "Retrieval-augmented generation for clinicians and biomedical researchers stands or falls on reranking, yet the best biomedical rerankers are language models of 4 to 8 billion parameters that need a GPU, out of reach for hospitals and small teams that must keep patient data on site. We present Alambic, three open biomedical rerankers of 68 M, 120 M and 310 M parameters that run on a CPU.",
+      "arxiv_id": "2612.26959",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 2,
+        "signals": [
+          {
+            "code": "named"
+          }
+        ]
+      },
+      "found_at": "2026-12-21",
+      "found_by": "archive",
+      "published": "2026-12-16",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2612.26959",
+      "tasks": [],
+      "title": "Alambic: Open Medical Rerankers",
+      "verdict": null
+    },
+    {
+      "abstract": "Agent harnesses govern consequential runtime decisions around language models, including tool invocation, persistent-state modification, and error recovery. Optimizing these decisions jointly is challenging: intervention placement determines what can be observed and executed, signals and policies must be designed together, and local modifications interact through downstream trajectories.",
+      "arxiv_id": "2612.25069",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 2,
+        "signals": [
+          {
+            "code": "named"
+          }
+        ]
+      },
+      "found_at": "2026-12-21",
+      "found_by": "archive",
+      "published": "2026-12-15",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2612.25069",
+      "tasks": [],
+      "title": "AnchorOpt: Structured Runtime Optimization in Agent Harnesses",
+      "verdict": null
+    },
+    {
+      "abstract": "Self-improvement enables general-purpose agents to accumulate capabilities and adapt to new tasks. Yet task-specific learning can overfit feedback and interfere with prior knowledge, limiting memory generalization. To address this problem, we design BoRSI (Brain-oriented Recursive Self-Improvement), a cognitive agent motivated by complementary learning systems and sleep-related memory consolidation.",
+      "arxiv_id": "2612.24958",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 2,
+        "signals": [
+          {
+            "code": "named"
+          }
+        ]
+      },
+      "found_at": "2026-12-21",
+      "found_by": "archive",
+      "published": "2026-12-15",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2612.24958",
+      "tasks": [],
+      "title": "BoRSI: Brain-Oriented Recursive Self-Improvement for Agents",
+      "verdict": null
+    },
+    {
+      "abstract": "Augmented Reality (AR) meetings enable immersive collaboration but impose high cognitive load because speech, visual context, and 3D spatial interactions aretransientanddifficulttoreview.Thisworkinvestigateswhetherreal- time summarization combined with spatial playback can improve understanding in synchronous AR collaboration.",
+      "arxiv_id": "2612.20534",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 2,
+        "signals": [
+          {
+            "code": "named"
+          }
+        ]
+      },
+      "found_at": "2026-12-21",
+      "found_by": "archive",
+      "published": "2026-12-13",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2612.20534",
+      "tasks": [],
+      "title": "ARM-RSPA: Augmented Reality Meeting with Real-Time Summarization and Playback Assistant",
       "verdict": null
     },
     {

@@ -1,10 +1,10 @@
 {
-  "built_at": "2026-12-14",
+  "built_at": "2026-12-21",
   "technology": {
     "aliases": [
       "QuadGraph"
     ],
-    "attention": 0.573,
+    "attention": 0.549,
     "attention_cohort": "2025",
     "attention_raw": 2.875,
     "confidence": 1.0,
@@ -291,10 +291,18 @@
         "type": "publication",
         "value": "venue=International Conference on Learning Representations; peer_reviewed=true; cited_by=23; year=2026; citation_velocity=2.875",
         "value_en": null
+      },
+      {
+        "fetched_at": "2026-12-21",
+        "obtained_by": "auto",
+        "source": "https://paperswithcode.co/api/v1/papers/2509.24276",
+        "type": "publication",
+        "value": "venue=ICLR 2026; peer_reviewed=true; citations_semantic_scholar=18; year=2026",
+        "value_en": null
       }
     ],
     "evidence_basis": "computed",
-    "evidence_count": 14,
+    "evidence_count": 15,
     "family": null,
     "first_published": "2025-09",
     "groups": [
@@ -327,7 +335,7 @@
         "label_en": null,
         "status": "verified",
         "url": "https://arxiv.org/abs/2509.24276",
-        "verified_at": "2026-11-16"
+        "verified_at": "2026-12-21"
       }
     ],
     "name": "G-reasoner",
