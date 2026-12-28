@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-21",
+  "built_at": "2026-12-28",
   "candidates": [
     {
       "abstract": "Recent advances in omni-modal large language models (Omni LLMs) offer unprecedented opportunities for learning unified representations across text, images, videos, and audio. However, how to effectively transfer their capabilities into general-purpose embedding models remains underexplored. We introduce Omni2Vec, the first fully open framework for transforming Omni LLMs into unified embedding models for any-to-any multimodal retrieval.",
@@ -406,6 +406,32 @@
       "source": "https://arxiv.org/abs/2409.15566",
       "tasks": [],
       "title": "GEM-RAG: Graphical Eigen Memories For Retrieval Augmented Generation",
+      "verdict": null
+    },
+    {
+      "abstract": "Retrieval-Augmented Generation (RAG) faces a trade-off between preserving multi-document context and controlling inference cost. Short-passage retrieval (100-300 tokens) fragments multi-hop evidence, while LongRAG (~4,000-token chunks) improves recall at the cost of long prompts, high pre-fill latency, and distractor noise. We present E-LongRAG, a post-retrieval filtering pipeline that separates coarse retrieval from prompt construction.",
+      "arxiv_id": "2612.39410",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 4,
+        "signals": [
+          {
+            "code": "named"
+          },
+          {
+            "code": "mechanismStrong",
+            "count": 6
+          }
+        ]
+      },
+      "found_at": "2026-12-28",
+      "found_by": "archive",
+      "published": "2026-12-23",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2612.39410",
+      "tasks": [],
+      "title": "E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation",
       "verdict": null
     },
     {
@@ -1464,6 +1490,136 @@
       "source": "https://arxiv.org/abs/2405.16506",
       "tasks": [],
       "title": "GRAG: Graph Retrieval-Augmented Generation",
+      "verdict": null
+    },
+    {
+      "abstract": "The rapid growth and complexity of the biomedical literature create an educational challenge, as manually navigating extensive resources can be difficult and time-consuming. This highlights the need for tools that support efficient engagement with biomedical knowledge. This study presents BioBot, an AI-driven interactive companion for self-directed, evidence-based biomedical learning.",
+      "arxiv_id": "2612.39217",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 3,
+        "signals": [
+          {
+            "code": "named"
+          },
+          {
+            "code": "mechanismWeak",
+            "count": 4
+          }
+        ]
+      },
+      "found_at": "2026-12-28",
+      "found_by": "archive",
+      "published": "2026-12-23",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2612.39217",
+      "tasks": [],
+      "title": "BioBot: An AI-Powered, Retrieval-Augmented Question-Answering System for Evidence-Grounded Biomedical Learning",
+      "verdict": null
+    },
+    {
+      "abstract": "Agentic retrieval-augmented generation (RAG) often assigns retrieval, reranking, and search planning to separate models. We ask how far these stages can specialize through their inputs and computational depth while sharing one set of weights. In multi-hop search, the agent's current query often names the entity that connects a passage to the original question.",
+      "arxiv_id": "2612.37124",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 3,
+        "signals": [
+          {
+            "code": "named"
+          },
+          {
+            "code": "mechanismWeak",
+            "count": 4
+          }
+        ]
+      },
+      "found_at": "2026-12-28",
+      "found_by": "archive",
+      "published": "2026-12-22",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2612.37124",
+      "tasks": [],
+      "title": "MAG: Unifying Retrieval, Reranking, and Search Planning through Shared Parameters",
+      "verdict": null
+    },
+    {
+      "abstract": "Multi-hop question answering (QA) requires large language models to combine evidence from multiple passages. Graph-based retrieval-augmented generation (GraphRAG) links passages through entities and retrieves evidence using graph algorithms such as Personalized PageRank (PPR). However, iterative PPR repeatedly updates passage and entity scores, increasing online retrieval cost.",
+      "arxiv_id": "2612.36907",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 3,
+        "signals": [
+          {
+            "code": "named"
+          },
+          {
+            "code": "mechanismWeak",
+            "count": 4
+          }
+        ]
+      },
+      "found_at": "2026-12-28",
+      "found_by": "archive",
+      "published": "2026-12-22",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2612.36907",
+      "tasks": [],
+      "title": "HighwayRAG: Compiling Entity-Mediated Walks into a Passage Graph for Millisecond Multi-Hop Retrieval",
+      "verdict": null
+    },
+    {
+      "abstract": "Knowledge-graph-based retrieval-augmented generation relies on an LLM extractor to build a graph index, the quality of which directly governs retrieval effectiveness and storage efficiency. Yet existing methods supervise the extractor only through downstream QA accuracy. This sparse, end-to-end signal cannot diagnose whether failures arise from insufficient semantic coverage or from redundant extractions that introduce noise into retrieval.",
+      "arxiv_id": "2612.36662",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 3,
+        "signals": [
+          {
+            "code": "named"
+          },
+          {
+            "code": "mechanismWeak",
+            "count": 4
+          }
+        ]
+      },
+      "found_at": "2026-12-28",
+      "found_by": "archive",
+      "published": "2026-12-22",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2612.36662",
+      "tasks": [],
+      "title": "CoverKG: Coverage and Compactness Dual Rewards for Knowledge Graph Extraction",
+      "verdict": null
+    },
+    {
+      "abstract": "Language model constructed knowledge graphs increasingly power retrieval-augmented generation (RAG), yet fact extraction, entity merging, and summarization frequently sever claims from their supporting evidence, obstructing model and human verification.",
+      "arxiv_id": "2612.33760",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 3,
+        "signals": [
+          {
+            "code": "named"
+          },
+          {
+            "code": "mechanismWeak",
+            "count": 4
+          }
+        ]
+      },
+      "found_at": "2026-12-28",
+      "found_by": "archive",
+      "published": "2026-12-21",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2612.33760",
+      "tasks": [],
+      "title": "ThreadAtlas: A Provenance-Preserving Knowledge Graph Framework for Retrieval-Augmented Generation",
       "verdict": null
     },
     {
@@ -3708,6 +3864,358 @@
       "source": "https://arxiv.org/abs/2410.20724",
       "tasks": [],
       "title": "Simple Is Effective: The Roles of Graphs and Large Language Models in Knowledge-Graph-Based Retrieval-Augmented Generation",
+      "verdict": null
+    },
+    {
+      "abstract": "Informal caregivers of persons with Alzheimer's disease and related dementias often need timely, practical, and emotionally supportive guidance, yet existing large language model (LLM) evaluations for healthcare primarily emphasize clinical correctness, retrieval faithfulness, or general text quality.",
+      "arxiv_id": "2612.41344",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 2,
+        "signals": [
+          {
+            "code": "named"
+          }
+        ]
+      },
+      "found_at": "2026-12-28",
+      "found_by": "archive",
+      "published": "2026-12-24",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2612.41344",
+      "tasks": [],
+      "title": "DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support",
+      "verdict": null
+    },
+    {
+      "abstract": "Automatic verbalization of structured knowledge is a key task for making knowledge graphs accessible to non-expert users and supporting Retrieval-Augmented Generation systems. Although recent advances in Data-to-Text generation have improved multilingual coverage, little attention has been paid to potential biases in the verbalization of rare entities, frequently known as long-tail entities.",
+      "arxiv_id": "2612.40836",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 2,
+        "signals": [
+          {
+            "code": "named"
+          }
+        ]
+      },
+      "found_at": "2026-12-28",
+      "found_by": "archive",
+      "published": "2026-12-24",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2612.40836",
+      "tasks": [],
+      "title": "TailNLG: A Multilingual Benchmark Addressing Verbalization of Long-Tail Entities",
+      "verdict": null
+    },
+    {
+      "abstract": "Agent-memory systems typically rank records by their usefulness to the current query, but persistent authorization asks whether a record may continue influencing future decisions. We formalize persistent authorization as a sequential decision problem and prove that any binary rule reading a scalar score incurs unavoidable worst-case regret when it conflates states whose optimal keep/archive decisions differ.",
+      "arxiv_id": "2612.40302",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 2,
+        "signals": [
+          {
+            "code": "named"
+          }
+        ]
+      },
+      "found_at": "2026-12-28",
+      "found_by": "archive",
+      "published": "2026-12-24",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2612.40302",
+      "tasks": [],
+      "title": "SQCAD: Lifecycle-Aware Authorization for Scope-Qualified Persistent Memory in Long-Term Agents",
+      "verdict": null
+    },
+    {
+      "abstract": "Purpose: We present DocLayout-MM-RAG Bench, a provenance-linked benchmark for evaluating retrieval-augmented generation (RAG) over visually structured documents across document-structure representation, supporting-evidence retrieval, and answer generation. Methods: The benchmark contains 80 reports and 1,559 evidence-linked question-answer instances.",
+      "arxiv_id": "2612.38955",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 2,
+        "signals": [
+          {
+            "code": "named"
+          }
+        ]
+      },
+      "found_at": "2026-12-28",
+      "found_by": "archive",
+      "published": "2026-12-23",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2612.38955",
+      "tasks": [],
+      "title": "DocLayout-MM-RAG Bench: A Provenance-Linked Benchmark for Document-Structure Representation, Supporting-Evidence Retrieval, and Answer Generation",
+      "verdict": null
+    },
+    {
+      "abstract": "Retrieval-Augmented Generation (RAG) remains challenging for complex multi-hop question answering, where evidence is scattered across multiple passages, entities, and reasoning steps. Existing graph-based or decomposition-based RAG methods often suffer from weakly grounded subquestion decomposition, local confidence-based expansion, and noisy graph retrieval.",
+      "arxiv_id": "2612.38516",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 2,
+        "signals": [
+          {
+            "code": "named"
+          }
+        ]
+      },
+      "found_at": "2026-12-28",
+      "found_by": "archive",
+      "published": "2026-12-23",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2612.38516",
+      "tasks": [],
+      "title": "BayesianRAG: Community-Grounded Belief Propagation for Adaptive Multi-Hop Retrieval-Augmented Generation",
+      "verdict": null
+    },
+    {
+      "abstract": "In modern manufacturing and industrial environments, engineers frequently need to consult large collections of technical documents to resolve domain-specific problems. This process demands significant time and expertise, becoming a major bottleneck for operational efficiency and workforce training.",
+      "arxiv_id": "2612.37492",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 2,
+        "signals": [
+          {
+            "code": "named"
+          }
+        ]
+      },
+      "found_at": "2026-12-28",
+      "found_by": "archive",
+      "published": "2026-12-22",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2612.37492",
+      "tasks": [],
+      "title": "HAT-RAG: A Hierarchical Agentic Retrieval-Augmented Generation Framework for Reliable Industrial Knowledge Question Answering",
+      "verdict": null
+    },
+    {
+      "abstract": "Domain-specific chatbot applications have gained popularity since Retrieval-Augmented Generation (RAG) has enabled effective question answering over proprietary corpora. However, standard RAG struggles with queries requiring structured knowledge retrieval, such as traversing equipment hierarchies, identifying asset connections, or aggregating specifications across process streams.",
+      "arxiv_id": "2612.36676",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 2,
+        "signals": [
+          {
+            "code": "named"
+          }
+        ]
+      },
+      "found_at": "2026-12-28",
+      "found_by": "archive",
+      "published": "2026-12-22",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2612.36676",
+      "tasks": [],
+      "title": "GubRAG: Graph-Unified Bridge for Retrieval-Augmented Generation in Process Industry Settings",
+      "verdict": null
+    },
+    {
+      "abstract": "Retrieval-augmented generation (RAG) extends the factual reach of speech language models (SpeechLLMs). Recent speech RAG systems search while the user is speaking but always wait for the result, adding latency even when the model could answer correctly from parametric knowledge. We propose SPAR, a framework that fine-tunes a streaming SpeechLLM for selective and proactive RAG.",
+      "arxiv_id": "2612.35317",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 2,
+        "signals": [
+          {
+            "code": "named"
+          }
+        ]
+      },
+      "found_at": "2026-12-28",
+      "found_by": "archive",
+      "published": "2026-12-21",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2612.35317",
+      "tasks": [],
+      "title": "SPAR: Selective and Proactive RAG for Low-Latency Streaming SpeechLLMs",
+      "verdict": null
+    },
+    {
+      "abstract": "LLM agents increasingly explore alternative actions by forking database state, and disaggregated databases make such forks cheap by sharing unchanged pages across branches in storage. Reading a branch, however, remains expensive. Each branch runs on its own compute node with a cold buffer pool, so the storage layer reconstructs every inherited page version separately for each branch that reads it, even when sibling branches read the same versions.",
+      "arxiv_id": "2612.35121",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 2,
+        "signals": [
+          {
+            "code": "named"
+          }
+        ]
+      },
+      "found_at": "2026-12-28",
+      "found_by": "archive",
+      "published": "2026-12-21",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2612.35121",
+      "tasks": [],
+      "title": "BranchMem: A Shared Page Pool for Efficient Reads in Branching Databases",
+      "verdict": null
+    },
+    {
+      "abstract": "Operators of agentic retrieval-augmented generation (RAG) tutors need to set an average serving-cost target per query, yet reinforcement-learning controllers for agentic RAG take no such target. We introduce ORACLE (Offline RL for Agentic RAG with Cost-aware Lyapunov control in Education), which updates a Lagrangian cost weight from overrun across queries at deployment through a Lyapunov queue.",
+      "arxiv_id": "2612.34804",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 2,
+        "signals": [
+          {
+            "code": "named"
+          }
+        ]
+      },
+      "found_at": "2026-12-28",
+      "found_by": "archive",
+      "published": "2026-12-21",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2612.34804",
+      "tasks": [],
+      "title": "ORACLE: Offline Reinforcement Learning for Agentic RAG with Cost-Aware Lyapunov Control in Education",
+      "verdict": null
+    },
+    {
+      "abstract": "Long-horizon LLM agents increasingly rely on external memory, yet scope-complete queries remain challenging because omitting evidence within a query-defined scope can change the valid answer. Existing approaches face a coverage--cost trade-off: full-scan retrieval avoids candidate omission but must repeatedly scan the entire interaction history, whereas cascading retrieval reduces cost but risks irreversibly excluding relevant evidence.",
+      "arxiv_id": "2612.34253",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 2,
+        "signals": [
+          {
+            "code": "named"
+          }
+        ]
+      },
+      "found_at": "2026-12-28",
+      "found_by": "archive",
+      "published": "2026-12-21",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2612.34253",
+      "tasks": [],
+      "title": "RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory",
+      "verdict": null
+    },
+    {
+      "abstract": "Long-term LLM agents should recover and combine evidence distributed across extended interaction histories. Existing memory systems reduce storage and retrieval costs by grouping and compressing interaction histories. However, these operations can weaken cross topic associations and fail to preserve temporal or entity connections, leaving multi-step queries with incomplete evidence chains.",
+      "arxiv_id": "2612.34056",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 2,
+        "signals": [
+          {
+            "code": "named"
+          }
+        ]
+      },
+      "found_at": "2026-12-28",
+      "found_by": "archive",
+      "published": "2026-12-21",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2612.34056",
+      "tasks": [],
+      "title": "Super-Mem: A Structure-Preserving Agent Memory Framework for Long-Term Large Language Model Agents",
+      "verdict": null
+    },
+    {
+      "abstract": "Graph-based retrieval-augmented generation (GraphRAG) has advanced multi-hop retrieval by exploiting structured knowledge to discover interconnected evidence. Hypergraph-based RAG further extends this paradigm by modeling higher-order semantic dependencies beyond pairwise graphs.",
+      "arxiv_id": "2612.34002",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 2,
+        "signals": [
+          {
+            "code": "named"
+          }
+        ]
+      },
+      "found_at": "2026-12-28",
+      "found_by": "archive",
+      "published": "2026-12-21",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2612.34002",
+      "tasks": [],
+      "title": "HyperGNN-RAG: Learning Hypergraph Retrieval via Higher-Order Message Passing",
+      "verdict": null
+    },
+    {
+      "abstract": "Agent memory is essential for personalized e-commerce agents to reuse user preferences and constraints across interactions. However, existing benchmarks primarily evaluate downstream responses or task outcomes, making it difficult to isolate the quality of the memory itself. We introduce QMemBench, a benchmark for directly evaluating query-conditioned agent memory in personalized e-commerce.",
+      "arxiv_id": "2612.33267",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 2,
+        "signals": [
+          {
+            "code": "named"
+          }
+        ]
+      },
+      "found_at": "2026-12-28",
+      "found_by": "archive",
+      "published": "2026-12-20",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2612.33267",
+      "tasks": [],
+      "title": "QMemBench: Benchmarking Query-Conditioned Agent Memory for Personalized E-Commerce",
+      "verdict": null
+    },
+    {
+      "abstract": "Agent memories go stale as the world changes, and every deletion in a harness acts at an object (one fact), event (one message), or association (file or group) granularity. When a granularity bundles outdated and valid facts, deleting it erases valid memory too, yet existing benchmarks rarely isolate granularity from policy.",
+      "arxiv_id": "2612.33038",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 2,
+        "signals": [
+          {
+            "code": "named"
+          }
+        ]
+      },
+      "found_at": "2026-12-28",
+      "found_by": "archive",
+      "published": "2026-12-20",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2612.33038",
+      "tasks": [],
+      "title": "AgentForgetBench: A Benchmark for Deletion Granularity in Agent Memory",
+      "verdict": null
+    },
+    {
+      "abstract": "Graph retrieval-augmented generation (GraphRAG) has emerged as a powerful paradigm for equipping large language models with relational knowledge stored in graphs to support multi-hop reasoning. A central challenge is how to construct these knowledge graphs efficiently. Most methods build the graph upfront, before observing a single user query, incurring substantial costs to extract and store knowledge that subsequent queries may never use.",
+      "arxiv_id": "2612.31845",
+      "citations": null,
+      "curated_by": [],
+      "fit": {
+        "score": 2,
+        "signals": [
+          {
+            "code": "named"
+          }
+        ]
+      },
+      "found_at": "2026-12-28",
+      "found_by": "archive",
+      "published": "2026-12-19",
+      "repositories": [],
+      "source": "https://arxiv.org/abs/2612.31845",
+      "tasks": [],
+      "title": "PocketGraph: Just-in-Time Knowledge Graphs for Efficient RAG",
       "verdict": null
     },
     {
@@ -8133,6 +8641,55 @@
         "summarization"
       ],
       "title": "RAP: A Dataset for Paper-to-Poster Generation via Declarative Markup from Human-Crafted Exemplars",
+      "verdict": null
+    },
+    {
+      "abstract": "Coding agents based on large language models (LLMs) can work for hours, but a session ends or is summarized when its context window is full, and every later request processes the text in the window again. This paper presents Session Master Kit, an open-source coordination kit that keeps an autonomous loop of such agents running across many sessions.",
+      "arxiv_id": "2612.39690",
+      "citations": 0,
+      "curated_by": [],
+      "fit": {
+        "score": 0,
+        "signals": [
+          {
+            "code": "offTask",
+            "tasks": [
+              "coding-agents"
+            ]
+          }
+        ]
+      },
+      "found_at": "2026-12-28",
+      "found_by": "catalogue",
+      "published": "2026-12-23",
+      "repositories": [],
+      "source": "https://paperswithcode.co/api/v1/papers/2612.39690",
+      "tasks": [
+        "coding-agents",
+        "long-horizon-agents",
+        "multi-agent-systems"
+      ],
+      "title": "Session Master Kit: Running a Long-Lived Autonomous Loop",
+      "verdict": null
+    },
+    {
+      "abstract": "As execution gets faster with AI agents, we are increasingly bottlenecked by our ability to decide what to do. Superintelligence should help us make better decisions. We take a step towards this vision by training language models to predict the consequences of any action in free-form natural language. Users can then decide which action to take based on their preferences.",
+      "arxiv_id": "2612.37771",
+      "citations": 0,
+      "curated_by": [],
+      "fit": {
+        "score": 0,
+        "signals": []
+      },
+      "found_at": "2026-12-28",
+      "found_by": "catalogue",
+      "published": "2026-12-22",
+      "repositories": [],
+      "source": "https://paperswithcode.co/api/v1/papers/2612.37771",
+      "tasks": [
+        "decision-making"
+      ],
+      "title": "Decision Assistants",
       "verdict": null
     },
     {

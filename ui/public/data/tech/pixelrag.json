@@ -1,11 +1,11 @@
 {
-  "built_at": "2026-12-21",
+  "built_at": "2026-12-28",
   "technology": {
     "aliases": [
       "PIXELRAG",
       "Pixel RAG"
     ],
-    "attention": 1.939,
+    "attention": 1.753,
     "attention_cohort": "2026",
     "attention_raw": 1.833,
     "confidence": 1.0,
@@ -271,7 +271,7 @@
         "label_en": null,
         "status": "verified",
         "url": "https://arxiv.org/abs/2606.28344",
-        "verified_at": "2026-11-23"
+        "verified_at": "2026-12-28"
       }
     ],
     "name": "PixelRAG",

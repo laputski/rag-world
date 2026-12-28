@@ -1,10 +1,10 @@
 {
-  "built_at": "2026-12-21",
+  "built_at": "2026-12-28",
   "technology": {
     "aliases": [],
-    "attention": 0.755,
+    "attention": 0.726,
     "attention_cohort": "2025",
-    "attention_raw": 3.95,
+    "attention_raw": 4.0,
     "confidence": 1.0,
     "configuration": {},
     "configuration_inapplicable": [],
@@ -296,10 +296,18 @@
         "type": "publication",
         "value": "venue=Lecture notes in computer science; peer_reviewed=true; cited_by=79; year=2025; citation_velocity=3.95",
         "value_en": null
+      },
+      {
+        "fetched_at": "2026-12-28",
+        "obtained_by": "auto",
+        "source": "https://openalex.org/W4409166754",
+        "type": "publication",
+        "value": "venue=Lecture Notes in Computer Science; peer_reviewed=true; cited_by=80; year=2025; citation_velocity=4.0",
+        "value_en": null
       }
     ],
     "evidence_basis": "computed",
-    "evidence_count": 19,
+    "evidence_count": 20,
     "family": null,
     "first_published": "2025",
     "groups": [],
@@ -328,7 +336,7 @@
         "label_en": null,
         "status": "verified",
         "url": "https://arxiv.org/abs/2501.11759",
-        "verified_at": "2026-11-23"
+        "verified_at": "2026-12-28"
       },
       {
         "kind": "github",

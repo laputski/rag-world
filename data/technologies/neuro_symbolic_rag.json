@@ -52,7 +52,7 @@
       "label_en": null,
       "status": "verified",
       "url": "https://arxiv.org/abs/2601.04568",
-      "verified_at": "2026-11-23"
+      "verified_at": "2026-12-28"
     },
     {
       "kind": "other",
@@ -76,7 +76,7 @@
       "label_en": null,
       "status": "verified",
       "url": "https://www.youtube.com/watch?v=rGrdYOORLc4",
-      "verified_at": "2026-11-23"
+      "verified_at": "2026-12-28"
     }
   ],
   "name": "Neuro-Symbolic RAG",

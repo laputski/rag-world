@@ -6,7 +6,14 @@
     <language>ru</language>
     <link>https://ragworld.org/changes</link>
     <atom:link href="https://ragworld.org/data/feed.ru.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Дайджест за 2026-12-28</title>
+      <description>Собрано 74 свидетельства: 61 о публикациях, 7 о загрузках пакетов, 6 о репозиториях. Сейчас в реестре 76 записей. Уровень L0 у 4 записей, L1 у 18, L2 у 23, L3 у 23, L4 у 3, L5 у 3. У 2 записей уровень не вычислен, потому что свидетельств пока нет.</description>
+      <link>https://ragworld.org/digest</link>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">digest-2026-12-28</guid>
+    </item>
     <item>
       <title>Дайджест за 2026-12-21</title>
       <description>Поднялись в уровне RAFT с L1 до L2. Собрано 77 свидетельств: 64 о публикациях, 7 о загрузках пакетов, 6 о репозиториях. Сейчас в реестре 76 записей. Уровень L0 у 4 записей, L1 у 18, L2 у 23, L3 у 23, L4 у 3, L5 у 3. У 2 записей уровень не вычислен, потому что свидетельств пока нет.</description>
@@ -139,13 +146,6 @@
       <link>https://ragworld.org/digest</link>
       <pubDate>Mon, 24 Aug 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">digest-2026-08-24</guid>
-    </item>
-    <item>
-      <title>Дайджест за 2026-08-17</title>
-      <description>Собрано 26 свидетельств: 16 о публикациях, 8 о загрузках пакетов, 2 о репозиториях. Сейчас в реестре 69 записей. Уровень L0 у 6 записей, L1 у 24, L2 у 32, L3 у 3, L4 у 1, L5 у 1. У 2 записей уровень не вычислен, потому что свидетельств пока нет.</description>
-      <link>https://ragworld.org/digest</link>
-      <pubDate>Mon, 17 Aug 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">digest-2026-08-17</guid>
     </item>
     <item>
       <title>RAFT: L1 &gt; L2</title>

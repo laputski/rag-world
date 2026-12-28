@@ -1,8 +1,8 @@
 {
-  "built_at": "2026-12-21",
+  "built_at": "2026-12-28",
   "technology": {
     "aliases": [],
-    "attention": 0.769,
+    "attention": 0.695,
     "attention_cohort": "2026",
     "attention_raw": 0.727,
     "barriers": "Общее препятствие состоит в ограниченности ресурсов устройства, и оно распадается на четыре части.\n\nПамять и вычислительная мощность телефона либо встроенного вычислителя ограничивают размер языковой модели, которую там можно запустить. Указатель, помещающийся в память устройства, не вмещает большого собрания, поэтому либо собрание урезается, либо указатель перестраивается. Память о предпочтениях пользователя, ради которой обработку на устройство и переносят, требует хранения и согласования между приложениями. Наконец, соотношение между размером модели и качеством ответа на устройстве жёстче, чем в облаке: уменьшение модели обходится дороже, потому что запаса мощности нет.",
@@ -304,7 +304,7 @@
         "label_en": null,
         "status": "verified",
         "url": "https://developers.googleblog.com/google-ai-edge-small-language-models-multimodality-rag-function-calling/",
-        "verified_at": "2026-11-23"
+        "verified_at": "2026-12-28"
       },
       {
         "kind": "preprint",
@@ -312,7 +312,7 @@
         "label_en": null,
         "status": "verified",
         "url": "https://arxiv.org/abs/2602.13229",
-        "verified_at": "2026-11-23"
+        "verified_at": "2026-12-28"
       },
       {
         "kind": "other",
@@ -320,7 +320,7 @@
         "label_en": null,
         "status": "guarded",
         "url": "https://www.sciencedirect.com/science/article/pii/S1877050926019010",
-        "verified_at": "2026-11-23"
+        "verified_at": "2026-12-28"
       },
       {
         "kind": "product",
@@ -328,7 +328,7 @@
         "label_en": null,
         "status": "verified",
         "url": "https://learn.microsoft.com/azure/azure-arc/edge-rag/release-notes",
-        "verified_at": "2026-11-23"
+        "verified_at": "2026-12-28"
       }
     ],
     "maturity_note": "Ранний продукт. Библиотека Google AI Edge RAG для Android и Microsoft Edge RAG через Azure Arc доступны в предварительных версиях.",

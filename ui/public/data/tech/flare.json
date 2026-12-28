@@ -1,10 +1,10 @@
 {
-  "built_at": "2026-12-21",
+  "built_at": "2026-12-28",
   "technology": {
     "aliases": [],
-    "attention": 1.329,
+    "attention": 1.333,
     "attention_cohort": "2023",
-    "attention_raw": 47.043,
+    "attention_raw": 47.681,
     "confidence": 1.0,
     "configuration": {
       "A1": "passage",
@@ -386,10 +386,18 @@
         "type": "publication",
         "value": "venue=Conference on Empirical Methods in Natural Language Processing (EMNLP); peer_reviewed=true; cited_by=2211; year=2023; citation_velocity=47.043",
         "value_en": null
+      },
+      {
+        "fetched_at": "2026-12-28",
+        "obtained_by": "auto",
+        "source": "https://openalex.org/W4389519118",
+        "type": "publication",
+        "value": "venue=Conference on Empirical Methods in Natural Language Processing (EMNLP); peer_reviewed=true; cited_by=2241; year=2023; citation_velocity=47.681",
+        "value_en": null
       }
     ],
     "evidence_basis": "computed",
-    "evidence_count": 26,
+    "evidence_count": 27,
     "family": "A",
     "first_published": "2023",
     "groups": [
@@ -422,7 +430,7 @@
         "label_en": null,
         "status": "verified",
         "url": "https://arxiv.org/abs/2305.06983",
-        "verified_at": "2026-11-23"
+        "verified_at": "2026-12-28"
       },
       {
         "kind": "github",

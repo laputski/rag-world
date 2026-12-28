@@ -1,8 +1,8 @@
 {
-  "built_at": "2026-12-21",
+  "built_at": "2026-12-28",
   "technology": {
     "aliases": [],
-    "attention": 0.294,
+    "attention": 0.292,
     "attention_cohort": "2024",
     "attention_raw": 3.0,
     "confidence": 1.0,
@@ -324,7 +324,7 @@
         "label_en": null,
         "status": "verified",
         "url": "https://arxiv.org/abs/2403.06840",
-        "verified_at": "2026-11-23"
+        "verified_at": "2026-12-28"
       },
       {
         "kind": "github",

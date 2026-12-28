@@ -1,10 +1,10 @@
 {
-  "built_at": "2026-12-21",
+  "built_at": "2026-12-28",
   "technology": {
     "aliases": [],
     "attention": 0.99,
     "attention_cohort": "2024",
-    "attention_raw": 10.097,
+    "attention_raw": 10.161,
     "confidence": 1.0,
     "configuration": {
       "A1": "node_edge",
@@ -239,10 +239,18 @@
         "type": "publication",
         "value": "venue=arXiv; peer_reviewed=false; cited_by=313; year=2024; citation_velocity=10.097",
         "value_en": null
+      },
+      {
+        "fetched_at": "2026-12-28",
+        "obtained_by": "auto",
+        "source": "https://openalex.org/W4399253046",
+        "type": "publication",
+        "value": "venue=arXiv; peer_reviewed=false; cited_by=315; year=2024; citation_velocity=10.161",
+        "value_en": null
       }
     ],
     "evidence_basis": "computed",
-    "evidence_count": 13,
+    "evidence_count": 14,
     "family": null,
     "first_published": "2024",
     "groups": [
@@ -275,7 +283,7 @@
         "label_en": null,
         "status": "verified",
         "url": "https://arxiv.org/abs/2405.20139",
-        "verified_at": "2026-11-23"
+        "verified_at": "2026-12-28"
       }
     ],
     "name": "GNN-RAG",

@@ -1,10 +1,10 @@
 {
-  "built_at": "2026-12-21",
+  "built_at": "2026-12-28",
   "technology": {
     "aliases": [],
-    "attention": 1.156,
+    "attention": 1.162,
     "attention_cohort": "2023",
-    "attention_raw": 40.915,
+    "attention_raw": 41.553,
     "confidence": 1.0,
     "configuration": {
       "A1": "passage",
@@ -353,10 +353,18 @@
         "type": "publication",
         "value": "venue=Proceedings of the conference - Association for Computational Linguistics. Meeting; peer_reviewed=true; cited_by=1923; year=2023; citation_velocity=40.915",
         "value_en": null
+      },
+      {
+        "fetched_at": "2026-12-28",
+        "obtained_by": "auto",
+        "source": "https://openalex.org/W4385571271",
+        "type": "publication",
+        "value": "venue=Proceedings of the conference - Association for Computational Linguistics. Meeting; peer_reviewed=true; cited_by=1953; year=2023; citation_velocity=41.553",
+        "value_en": null
       }
     ],
     "evidence_basis": "computed",
-    "evidence_count": 24,
+    "evidence_count": 25,
     "family": "C",
     "first_published": "2023",
     "groups": [
@@ -389,7 +397,7 @@
         "label_en": null,
         "status": "verified",
         "url": "https://arxiv.org/abs/2212.10509",
-        "verified_at": "2026-11-23"
+        "verified_at": "2026-12-28"
       },
       {
         "kind": "github",

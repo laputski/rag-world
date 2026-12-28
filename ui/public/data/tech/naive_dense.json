@@ -1,10 +1,10 @@
 {
-  "built_at": "2026-12-21",
+  "built_at": "2026-12-28",
   "technology": {
     "aliases": [],
-    "attention": 125.542,
+    "attention": 127.253,
     "attention_cohort": null,
-    "attention_raw": 125.542,
+    "attention_raw": 127.253,
     "confidence": 1.0,
     "configuration": {
       "A1": "passage",
@@ -399,10 +399,26 @@
         "type": "publication",
         "value": "venue=EMNLP 2020 11; peer_reviewed=true; citations_semantic_scholar=8417; year=2020",
         "value_en": null
+      },
+      {
+        "fetched_at": "2026-12-28",
+        "obtained_by": "auto",
+        "source": "https://openalex.org/W3015883388",
+        "type": "publication",
+        "value": "venue=Conference on Empirical Methods in Natural Language Processing (EMNLP); peer_reviewed=true; cited_by=10562; year=2020; citation_velocity=127.253",
+        "value_en": null
+      },
+      {
+        "fetched_at": "2026-12-28",
+        "obtained_by": "auto",
+        "source": "https://paperswithcode.co/api/v1/papers/2004.04906",
+        "type": "publication",
+        "value": "venue=EMNLP 2020 11; peer_reviewed=true; citations_semantic_scholar=8556; year=2020",
+        "value_en": null
       }
     ],
     "evidence_basis": "computed",
-    "evidence_count": 28,
+    "evidence_count": 30,
     "family": null,
     "first_published": null,
     "groups": [
@@ -434,7 +450,7 @@
         "label_en": null,
         "status": "verified",
         "url": "https://arxiv.org/abs/2004.04906",
-        "verified_at": "2026-11-23"
+        "verified_at": "2026-12-28"
       }
     ],
     "name": "Naive Dense",

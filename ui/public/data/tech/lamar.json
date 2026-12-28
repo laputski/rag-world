@@ -1,10 +1,10 @@
 {
-  "built_at": "2026-12-21",
+  "built_at": "2026-12-28",
   "technology": {
     "aliases": [
       "Language-Aware Multilingual Alignment Reranker"
     ],
-    "attention": 0.423,
+    "attention": 0.383,
     "attention_cohort": "2026",
     "attention_raw": 0.4,
     "barriers": "Просто предпочесть язык запроса нельзя: так теряется смысловая относимость, ради которой переранжировщик и нужен. Оценки относимости к тому же несопоставимы между языками.",
@@ -232,7 +232,7 @@
         "label_en": null,
         "status": "verified",
         "url": "https://arxiv.org/abs/2607.22042",
-        "verified_at": "2026-11-23"
+        "verified_at": "2026-12-28"
       }
     ],
     "name": "LAMAR",

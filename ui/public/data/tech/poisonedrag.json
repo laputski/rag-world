@@ -1,10 +1,10 @@
 {
-  "built_at": "2026-12-21",
+  "built_at": "2026-12-28",
   "technology": {
     "aliases": [],
-    "attention": 5.877,
+    "attention": 6.095,
     "attention_cohort": "2024",
-    "attention_raw": 59.938,
+    "attention_raw": 62.562,
     "confidence": 1.0,
     "configuration": {},
     "configuration_inapplicable": [],
@@ -259,10 +259,18 @@
         "type": "publication",
         "value": "venue=USENIX Security Symposium; peer_reviewed=true; cited_by=959; year=2025; citation_velocity=59.938",
         "value_en": null
+      },
+      {
+        "fetched_at": "2026-12-28",
+        "obtained_by": "auto",
+        "source": "https://openalex.org/W4391801218",
+        "type": "publication",
+        "value": "venue=USENIX Security Symposium; peer_reviewed=true; cited_by=1001; year=2025; citation_velocity=62.562",
+        "value_en": null
       }
     ],
     "evidence_basis": "computed",
-    "evidence_count": 14,
+    "evidence_count": 15,
     "family": "K",
     "first_published": "2024-02",
     "groups": [],
@@ -291,7 +299,7 @@
         "label_en": null,
         "status": "verified",
         "url": "https://arxiv.org/abs/2402.07867",
-        "verified_at": "2026-11-23"
+        "verified_at": "2026-12-28"
       }
     ],
     "name": "PoisonedRAG",

@@ -1,13 +1,13 @@
 {
-  "built_at": "2026-12-21",
+  "built_at": "2026-12-28",
   "technology": {
     "aliases": [
       "HybridRAG",
       "Hybrid RAG"
     ],
-    "attention": 12.689,
+    "attention": 13.11,
     "attention_cohort": null,
-    "attention_raw": 12.689,
+    "attention_raw": 13.11,
     "confidence": 1.0,
     "configuration": {
       "A1": "passage",
@@ -370,10 +370,18 @@
         "type": "publication",
         "value": "venue=International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR); peer_reviewed=true; cited_by=2652; year=2009; citation_velocity=12.689",
         "value_en": null
+      },
+      {
+        "fetched_at": "2026-12-28",
+        "obtained_by": "auto",
+        "source": "https://openalex.org/W2148972377",
+        "type": "publication",
+        "value": "venue=International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR); peer_reviewed=true; cited_by=2740; year=2009; citation_velocity=13.11",
+        "value_en": null
       }
     ],
     "evidence_basis": "computed",
-    "evidence_count": 24,
+    "evidence_count": 25,
     "family": "D",
     "first_published": "2009",
     "groups": [
@@ -406,7 +414,7 @@
         "label_en": "Cormack, Clarke, Büttcher. Reciprocal rank fusion. SIGIR 2009",
         "status": "guarded",
         "url": "https://doi.org/10.1145/1571941.1572114",
-        "verified_at": "2026-11-23"
+        "verified_at": "2026-12-28"
       },
       {
         "kind": "product",
@@ -414,7 +422,7 @@
         "label_en": "OpenSearch: hybrid search",
         "status": "verified",
         "url": "https://docs.opensearch.org/latest/vector-search/ai-search/hybrid-search/index/",
-        "verified_at": "2026-11-23"
+        "verified_at": "2026-12-28"
       },
       {
         "kind": "product",
@@ -422,7 +430,7 @@
         "label_en": "Qdrant: hybrid queries",
         "status": "verified",
         "url": "https://qdrant.tech/documentation/concepts/hybrid-queries/",
-        "verified_at": "2026-11-23"
+        "verified_at": "2026-12-28"
       }
     ],
     "name": "Standard HybridRAG",

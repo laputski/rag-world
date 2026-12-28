@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-21",
+  "built_at": "2026-12-28",
   "technology": {
     "aliases": [],
     "attention": null,
@@ -241,7 +241,7 @@
         "label_en": null,
         "status": "verified",
         "url": "https://selfrag.github.io/",
-        "verified_at": "2026-11-23"
+        "verified_at": "2026-12-28"
       },
       {
         "kind": "github",

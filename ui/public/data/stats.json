@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-21",
+  "built_at": "2026-12-28",
   "by_kind": {
     "architecture": 39,
     "attack": 2,
@@ -26,8 +26,8 @@
     "F": 8,
     "G": 23
   },
-  "evidence_total": 1429,
-  "freshest_evidence": "2026-12-21",
+  "evidence_total": 1503,
+  "freshest_evidence": "2026-12-28",
   "stale": false,
   "total": 76,
   "with_attention": 66,

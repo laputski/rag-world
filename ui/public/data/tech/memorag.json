@@ -1,10 +1,10 @@
 {
-  "built_at": "2026-12-21",
+  "built_at": "2026-12-28",
   "technology": {
     "aliases": [],
-    "attention": 16.25,
+    "attention": 16.3,
     "attention_cohort": null,
-    "attention_raw": 16.25,
+    "attention_raw": 16.3,
     "confidence": 1.0,
     "configuration": {
       "A1": "passage",
@@ -247,10 +247,18 @@
         "type": "publication",
         "value": "venue=International World Wide Web Conference (WWW); peer_reviewed=true; cited_by=325; year=2025; citation_velocity=16.25",
         "value_en": null
+      },
+      {
+        "fetched_at": "2026-12-28",
+        "obtained_by": "auto",
+        "source": "https://openalex.org/W4410089611",
+        "type": "publication",
+        "value": "venue=International World Wide Web Conference (WWW); peer_reviewed=true; cited_by=326; year=2025; citation_velocity=16.3",
+        "value_en": null
       }
     ],
     "evidence_basis": "computed",
-    "evidence_count": 14,
+    "evidence_count": 15,
     "family": "F",
     "first_published": null,
     "groups": [
@@ -285,7 +293,7 @@
         "label_en": null,
         "status": "verified",
         "url": "https://github.com/qhjqhj00/MemoRAG",
-        "verified_at": "2026-11-23"
+        "verified_at": "2026-12-28"
       },
       {
         "kind": "preprint",
